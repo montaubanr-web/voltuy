@@ -1,6 +1,14 @@
 {
- "actualizado": "2026-11-28",
+ "actualizado": "2026-11-29",
  "uruguay": [
+  {
+   "fecha": "2026-11-29",
+   "titulo": "Movilidad eléctrica: UTE y Ducsa ampliarán la red de carga en estaciones Ancap",
+   "resumen": "",
+   "fuente": "El Observador",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPVnl0aEVVZW96eUJGam5KSTZ6Y0V2RVVfU2xrRHMwVVRZWk1qVEYxUXpUbVB3VUZIQmR3djFNOUE4cFRZSzJhSFhpY0lzM18tcXZRYW1WaDJNanRVRVVPbFcxemFBQjNBdzRGYU15eC1wdm03MkZ0TUhtUnk1Z0JOR2RWLV9HZlFZOVBIRmNQTUt4NFdsLTRSbV9WR1l3VG9jQjlpNkFXQzhlWF9qT0drWlBzZ01wYVE2Q3EweEYwYkVZVC11b01lcWQwUm3SAdIBQVVfeXFMTjVUV0JaUHNTcThWcjFFbjRZcjBLMFdHaFhRWTZRcUxJWnlWdWxwVkdOQ1BoR1dmWk1mR2ZoZEJXbWVqNmhRdWpUc2dfQlRjOEo3YkhiOVhPczNadm8wZTFGSDdQT0RPd0JuMU1wNXQ2dTZuMThwQkZkeTlnUHY5b3NjVExsRWZrNTFTM0NkeVFTWkYzZDlNWHBsWlc5TlpPVTNFeTd5UDhEVU5nVkdDT1FiWUlvUnN1azRHY2FlTDg4U2RHYWRvbHlGc3RNVEZFb3Rn?oc=5",
+   "categoria": "Carga"
+  },
   {
    "fecha": "2026-11-27",
    "titulo": "Congreso de Intendentes mantendrá valores de las patentes y define cambios para autos eléctricos",
@@ -612,6 +620,14 @@
  ],
  "internacional": [
   {
+   "fecha": "2026-11-29",
+   "titulo": "Schwinn Hurricane: A fun little moto-style e-bike that won’t break the bank",
+   "resumen": "",
+   "fuente": "Electrek",
+   "url": "https://electrek.co/2026/11/28/schwinn-hurricane-a-fun-little-moto-style-e-bike-that-wont-break-the-bank/",
+   "categoria": "General"
+  },
+  {
    "fecha": "2026-11-28",
    "titulo": "IONNA’s got a 50% discount off EV charging over Thanksgiving weekend",
    "resumen": "",
@@ -634,6 +650,62 @@
    "fuente": "electrive",
    "url": "https://www.electrive.com/2026/11/28/arriva-secures-two-billion-euro-contract-for-electric-buses-in-north-holland/",
    "categoria": "General"
+  },
+  {
+   "fecha": "2026-11-28",
+   "titulo": "Hurricane-hit Georgia driver reminds us: EVERY prepper should own an EV",
+   "resumen": "",
+   "fuente": "Electrek",
+   "url": "https://electrek.co/2026/11/28/hurricane-hit-georgia-driver-reminds-us-every-prepper-should-own-an-ev/",
+   "categoria": "General"
+  },
+  {
+   "fecha": "2026-11-28",
+   "titulo": "Not sold on Tesla Powerwall? There are great battery alternatives out there [update]",
+   "resumen": "",
+   "fuente": "Electrek",
+   "url": "https://electrek.co/2026/11/28/not-sold-on-tesla-powerwall-there-are-some-great-home-battery-alternatives-out-there/",
+   "categoria": "Batería"
+  },
+  {
+   "fecha": "2026-11-28",
+   "titulo": "Harbinger scores $340M in latest funding rounds [update]",
+   "resumen": "",
+   "fuente": "Electrek",
+   "url": "https://electrek.co/2026/11/28/harbinger-scores-another-240m-in-latest-investment-round/",
+   "categoria": "General"
+  },
+  {
+   "fecha": "2026-11-28",
+   "titulo": "Volvo celebrates a half century of electric cars as Elbil turns 50",
+   "resumen": "",
+   "fuente": "Electrek",
+   "url": "https://electrek.co/2026/11/28/volvo-celebrates-a-half-century-of-electric-cars-as-elbil-turns-50/",
+   "categoria": "General"
+  },
+  {
+   "fecha": "2026-11-28",
+   "titulo": "$30,000 Ford Fathom: Inside The Structural LFP Battery That Makes It All Possible",
+   "resumen": "",
+   "fuente": "InsideEVs",
+   "url": "https://insideevs.com/news/816662/ford-fathom-lfp-prismatic-battery/",
+   "categoria": "Batería"
+  },
+  {
+   "fecha": "2026-11-28",
+   "titulo": "I've Driven Dozens Of Chinese Cars. Americans Are Missing Out On These 4 Features",
+   "resumen": "",
+   "fuente": "InsideEVs",
+   "url": "https://insideevs.com/news/816685/chinese-ev-features-wild-four/",
+   "categoria": "General"
+  },
+  {
+   "fecha": "2026-11-28",
+   "titulo": "Sany unveils autonomous electric construction machinery",
+   "resumen": "",
+   "fuente": "electrive",
+   "url": "https://www.electrive.com/2026/11/28/sany-unveils-autonomous-electric-construction-machinery/",
+   "categoria": "Lanzamiento"
   },
   {
    "fecha": "2026-11-27",
@@ -1185,70 +1257,6 @@
    "resumen": "",
    "fuente": "Electrek",
    "url": "https://electrek.co/2026/11/25/suzuki-revives-ignis-low-cost-global-ev-images/",
-   "categoria": "General"
-  },
-  {
-   "fecha": "2026-11-25",
-   "titulo": "Mammotion LUBA Mini 2 AWD robot mower $1,599 low, EGO Multi-Head string trimmer $300 low + portable area light $199, more",
-   "resumen": "",
-   "fuente": "Electrek",
-   "url": "https://electrek.co/2026/11/25/mammotion-luba-mini-2-awd-robot-mower-ego-multi-head-string-trimmer-portable-area-light-more/",
-   "categoria": "General"
-  },
-  {
-   "fecha": "2026-11-25",
-   "titulo": "EU pushes back Tesla ‘Full Self-Driving’ vote meeting again, now set for December 15",
-   "resumen": "",
-   "fuente": "Electrek",
-   "url": "https://electrek.co/2026/11/25/eu-delays-tesla-fsd-vote-december-15-tcmv/",
-   "categoria": "General"
-  },
-  {
-   "fecha": "2026-11-25",
-   "titulo": "Volkswagen’s new affordable electric SUV gets a sporty upgrade with GTI DNA",
-   "resumen": "",
-   "fuente": "Electrek",
-   "url": "https://electrek.co/2026/11/25/vws-affordable-electric-suv-sporty-upgrade-gti-dna/",
-   "categoria": "General"
-  },
-  {
-   "fecha": "2026-11-25",
-   "titulo": "NIO targets 10,000 battery swap stations and $52B in batteries by 2030",
-   "resumen": "",
-   "fuente": "Electrek",
-   "url": "https://electrek.co/2026/11/25/nio-10000-battery-swap-stations-52-billion-batteries-2030/",
-   "categoria": "Batería"
-  },
-  {
-   "fecha": "2026-11-25",
-   "titulo": "Black Friday 2026 Green Deals Hub: e-bikes, EVs, power stations, tools, appliances, and more",
-   "resumen": "",
-   "fuente": "Electrek",
-   "url": "https://electrek.co/2026/11/25/black-friday-2026-green-deals-hub-e-bikes-evs-power-stations-tools-appliances-and-more/",
-   "categoria": "General"
-  },
-  {
-   "fecha": "2026-11-25",
-   "titulo": "Electric Porsche Boxster Prototype Reviews Are Out. Here's What Critics Think",
-   "resumen": "",
-   "fuente": "InsideEVs",
-   "url": "https://insideevs.com/news/816654/electric-porsche-boxster-review-roundup/",
-   "categoria": "Test"
-  },
-  {
-   "fecha": "2026-11-25",
-   "titulo": "VW Will Pay German Drivers To Plug In Their EVs. Even If The Grid Never Uses Their Power",
-   "resumen": "",
-   "fuente": "InsideEVs",
-   "url": "https://insideevs.com/news/816775/vw-elli-plugged-in-paid/",
-   "categoria": "General"
-  },
-  {
-   "fecha": "2026-11-25",
-   "titulo": "Winter Weather Hits EV Range Hard. One Automaker Handles It Better Than Tesla",
-   "resumen": "",
-   "fuente": "InsideEVs",
-   "url": "https://insideevs.com/news/816753/ev-winter-range-loss-2026-ranking/",
    "categoria": "General"
   }
  ]

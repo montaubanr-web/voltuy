@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-28",
+ "actualizado": "2026-11-29",
  "uruguay": [
   {
    "fecha": "2026-11-20",
@@ -394,6 +394,14 @@
    "tipo": "Primer contacto"
   },
   {
+   "fecha": "2023-06-05",
+   "titulo": "Contacto en Chile: Hyundai Ioniq 5 Limited AWD Package (72,6 kWh)",
+   "medio": "Autoblog",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1qd0ZPSjRzejZDR3UxM0tncmxtSDV6NzRxWjZOeUVsbTAzNWxKblJqcDZNdGlxZzA0SG0xVWVHTThUZnNCV0Y1anNoYjJNMFVDQXY3aDBXSU96a1phSnZvWXozM0dYb0dDeEl5eXFVS3UxRnp4ajVpc2l1WGVSRTQ?oc=5",
+   "modelo_id": "hyundai-ioniq-5-limited-long-range-awd-72-6-kwh",
+   "tipo": "Primer contacto"
+  },
+  {
    "fecha": "2022-03-09",
    "titulo": "Probamos al BYD New e2: tiempo de evolucionar",
    "medio": "Autoblog",
@@ -422,6 +430,14 @@
    "titulo": "Probamos al BYD Song Pro EV: ¿eléctrico o híbrido enchufable?",
    "medio": "Autoblog",
    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOLWtDX1pNTlRjSklsS21SVVVXU1dDMV9fLWE2Y0NWU2ZOLThfS1dPSmtGT05Pbkt3ZkhZOElVNTRCZ21keUpCSUg5OHZTUkFlazkzTTVnb2I3Tk9QOWFQT2h0TDE2Q2Q1dUVKdFlBQ1R2Zzk5MndUWXl3Y2w0Y1NpN3VWVUMtbkU?oc=5",
+   "modelo_id": null,
+   "tipo": "Prueba"
+  },
+  {
+   "fecha": "2019-10-10",
+   "titulo": "Prueba: Nissan Leaf Tekna (40 kWh)",
+   "medio": "Autoblog",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBtSGZ5d3FMNXNQV3hWanhFRFBHZzdRQkl2NlBCRzdmeFU4VWJVVkxHZF9JSkxVbFh3V3JhMFFfakZWR1dtVEg1V2sxOV9QSkxWcVE0RzhST3VrZVdoM2UzNDItSjQ2U2VPalAxR3QwWUprbXpBOFMxXzcyS0c?oc=5",
    "modelo_id": null,
    "tipo": "Prueba"
   },
