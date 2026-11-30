@@ -1,7 +1,31 @@
 {
- "actualizado": "2026-11-26",
+ "actualizado": "2026-11-30",
  "nota": "Videos de YouTube (YouTube Data API). Se muestran con atribución y enlace; los datos se renuevan o borran a los 30 días.",
  "uruguay": [
+  {
+   "id": "Iu74iPArGsc",
+   "url": "https://www.youtube.com/watch?v=Iu74iPArGsc",
+   "titulo": "¿Vale la pena un ELÉCTRICO tan barato? | JMEV 2",
+   "canal": "Alexis Martinovic",
+   "fecha": "2026-11-27",
+   "miniatura": "https://i.ytimg.com/vi/Iu74iPArGsc/mqdefault.jpg",
+   "resumen": "Este es el JMEV 2, uno de los eléctricos más económicos de Uruguay, solo cuesta US$ 13.990 nomás y me animé a hacer un ...",
+   "modelo_id": null,
+   "obtenido": "2026-11-30",
+   "vistas": 11134
+  },
+  {
+   "id": "ZcZSsAxkKAI",
+   "url": "https://www.youtube.com/watch?v=ZcZSsAxkKAI",
+   "titulo": "Americas EV review, October 2026: Uruguay 53% electric, Latin America more than doubled",
+   "canal": "Road to Electric",
+   "fecha": "2026-11-27",
+   "miniatura": "https://i.ytimg.com/vi/ZcZSsAxkKAI/mqdefault.jpg",
+   "resumen": "Want a stat?",
+   "modelo_id": null,
+   "obtenido": "2026-11-30",
+   "vistas": 303
+  },
   {
    "id": "Jg6rajscWnM",
    "url": "https://www.youtube.com/watch?v=Jg6rajscWnM",
@@ -11,8 +35,20 @@
    "miniatura": "https://i.ytimg.com/vi/Jg6rajscWnM/mqdefault.jpg",
    "resumen": "Se ahorra de verdad con un auto eléctrico?",
    "modelo_id": null,
-   "obtenido": "2026-11-26",
-   "vistas": 608
+   "obtenido": "2026-11-30",
+   "vistas": 4190
+  },
+  {
+   "id": "3dXKyEgZzdg",
+   "url": "https://www.youtube.com/watch?v=3dXKyEgZzdg",
+   "titulo": "papa y su nuevo auto, un exitooo #uruguay #newcar #auto #tesla",
+   "canal": "Epi 3985",
+   "fecha": "2026-11-26",
+   "miniatura": "https://i.ytimg.com/vi/3dXKyEgZzdg/mqdefault.jpg",
+   "resumen": "papa y su nuevo auto, un exitooo .",
+   "modelo_id": null,
+   "obtenido": "2026-11-30",
+   "vistas": 292
   },
   {
    "id": "kg5GMGCaxuE",
@@ -47,8 +83,20 @@
    "miniatura": "https://i.ytimg.com/vi/ZBntMWuToQs/mqdefault.jpg",
    "resumen": "EL SECRETO DE BYD AL DESCUBIERTO!",
    "modelo_id": null,
-   "obtenido": "2026-11-26",
-   "vistas": 142
+   "obtenido": "2026-11-30",
+   "vistas": 223
+  },
+  {
+   "id": "IpBMpDG_QxA",
+   "url": "https://www.youtube.com/watch?v=IpBMpDG_QxA",
+   "titulo": "Chery Stockman Price Revealed: 469 hp Plug-In Ute Undercuts the BYD Shark 6",
+   "canal": "The Electric Viking",
+   "fecha": "2026-11-25",
+   "miniatura": "https://i.ytimg.com/vi/IpBMpDG_QxA/mqdefault.jpg",
+   "resumen": "The Chery Stockman starts at AU$53000 before on-road costs, undercutting the BYD Shark 6 at AU$58000.",
+   "modelo_id": null,
+   "obtenido": "2026-11-30",
+   "vistas": 16314
   },
   {
    "id": "LwxP0HHP-bM",
@@ -59,8 +107,8 @@
    "miniatura": "https://i.ytimg.com/vi/LwxP0HHP-bM/mqdefault.jpg",
    "resumen": "",
    "modelo_id": null,
-   "obtenido": "2026-11-26",
-   "vistas": 3
+   "obtenido": "2026-11-30",
+   "vistas": 10
   },
   {
    "id": "iKuHaTqYZFo",
@@ -83,8 +131,8 @@
    "miniatura": "https://i.ytimg.com/vi/1kZcZyTagSY/mqdefault.jpg",
    "resumen": "Suscríbete",
    "modelo_id": null,
-   "obtenido": "2026-11-26",
-   "vistas": 43621
+   "obtenido": "2026-11-30",
+   "vistas": 48718
   },
   {
    "id": "K0q1n0NSTkY",
@@ -95,107 +143,11 @@
    "miniatura": "https://i.ytimg.com/vi/K0q1n0NSTkY/mqdefault.jpg",
    "resumen": "",
    "modelo_id": null,
-   "obtenido": "2026-11-26",
-   "vistas": 8277
-  },
-  {
-   "id": "I6w1eMPwsKM",
-   "url": "https://www.youtube.com/watch?v=I6w1eMPwsKM",
-   "titulo": "Conectar | Presentación del MVP — Ingeniería de Software Ágil 1 | ORT Uruguay",
-   "canal": "Pablo Moreno",
-   "fecha": "2026-11-21",
-   "miniatura": "https://i.ytimg.com/vi/I6w1eMPwsKM/mqdefault.jpg",
-   "resumen": "Conectar Plataforma de carga colaborativa para vehículos eléctricos Conectar es un prototipo de aplicación que busca ...",
-   "modelo_id": null,
-   "obtenido": "2026-11-23",
-   "vistas": 2
-  },
-  {
-   "id": "lUb7Mj76WGc",
-   "url": "https://www.youtube.com/watch?v=lUb7Mj76WGc",
-   "titulo": "Todo para tu auto eléctrico en una sola app: evy en minuto y medio",
-   "canal": "evy · Autos eléctricos Uruguay",
-   "fecha": "2026-11-20",
-   "miniatura": "https://i.ytimg.com/vi/lUb7Mj76WGc/mqdefault.jpg",
-   "resumen": "Mapa de cargadores, comparador de modelos, biblioteca de fichas, plan de carga, Mi eléctrico ideal y evyshop, en una sola app ...",
-   "modelo_id": null,
-   "obtenido": "2026-11-26",
-   "vistas": 115
-  },
-  {
-   "id": "2Sm7SsIhNlw",
-   "url": "https://www.youtube.com/watch?v=2Sm7SsIhNlw",
-   "titulo": "El BYD Chino de $8.000 Dólares Ya Llegó a Uruguay — ¿El FIN de los Autos a Nafta?",
-   "canal": "Alerta Motor Uruguay",
-   "fecha": "2026-11-20",
-   "miniatura": "https://i.ytimg.com/vi/2Sm7SsIhNlw/mqdefault.jpg",
-   "resumen": "Suscríbete",
-   "modelo_id": null,
-   "obtenido": "2026-11-26",
-   "vistas": 10743
-  },
-  {
-   "id": "dKjdvCvtnjc",
-   "url": "https://www.youtube.com/watch?v=dKjdvCvtnjc",
-   "titulo": "¿Qué auto quieren los uruguayos? 4 de cada 10 rechazan el eléctrico",
-   "canal": "Eduardo Preve",
-   "fecha": "2026-11-19",
-   "miniatura": "https://i.ytimg.com/vi/dKjdvCvtnjc/mqdefault.jpg",
-   "resumen": "En esta edición de La Tapadita hablamos de algo que nos toca a casi todos: el auto.",
-   "modelo_id": null,
-   "obtenido": "2026-11-26",
-   "vistas": 11074
+   "obtenido": "2026-11-30",
+   "vistas": 8755
   }
  ],
  "internacional": [
-  {
-   "id": "uV8vFe9jN1I",
-   "url": "https://www.youtube.com/watch?v=uV8vFe9jN1I",
-   "titulo": "1156HP Porsche Cayenne Turbo Electric // REVIEW on AUTOBAHN",
-   "canal": "AutoTopNL",
-   "fecha": "2026-11-21",
-   "miniatura": "https://i.ytimg.com/vi/uV8vFe9jN1I/mqdefault.jpg",
-   "resumen": "GET Dragy or RaceBox 25Hz GPS performance box at our store: Measure your cars performance with ...",
-   "modelo_id": null,
-   "obtenido": "2026-11-26",
-   "vistas": 358802
-  },
-  {
-   "id": "MJkwRraj6cY",
-   "url": "https://www.youtube.com/watch?v=MJkwRraj6cY",
-   "titulo": "Mahindra XEV 9S vs MG Hector Tomahawk EV | Best 7-Seater Electric SUV Under ₹30 Lakh?",
-   "canal": "Bhaiyaji Gadi",
-   "fecha": "2026-11-19",
-   "miniatura": "https://i.ytimg.com/vi/MJkwRraj6cY/mqdefault.jpg",
-   "resumen": "Mahindra XEV 9S Pack Two Above 79 kWh vs MG Hector Tomahawk EV Essence 7-Seater: Which is the best 7-seater electric ...",
-   "modelo_id": null,
-   "obtenido": "2026-11-23",
-   "vistas": 225213
-  },
-  {
-   "id": "QgYy1rzDGYw",
-   "url": "https://www.youtube.com/watch?v=QgYy1rzDGYw",
-   "titulo": "EL LIDER DE MERCADO PHEV SE RENUEVA: MOTOR TURBO MÁS BATERIA Y MUCHAS MEJORAS - BYD SEAL U DM-I 2027",
-   "canal": "carwow.es",
-   "fecha": "2026-11-19",
-   "miniatura": "https://i.ytimg.com/vi/QgYy1rzDGYw/mqdefault.jpg",
-   "resumen": "Configura tu futuro coche aquÍ!",
-   "modelo_id": "byd-seal-awd",
-   "obtenido": "2026-11-26",
-   "vistas": 214235
-  },
-  {
-   "id": "_5v4V1hsegM",
-   "url": "https://www.youtube.com/watch?v=_5v4V1hsegM",
-   "titulo": "BMW i3 vs Mercedes C-Class Electric vs Tesla Model 3 | Shock result!",
-   "canal": "CAR magazine",
-   "fecha": "2026-11-22",
-   "miniatura": "https://i.ytimg.com/vi/_5v4V1hsegM/mqdefault.jpg",
-   "resumen": "The BMW i3 and Mercedes-Benz C-Class Electric are the Tesla Model 3s toughest challenge yet.",
-   "modelo_id": "tesla-model-3-rwd",
-   "obtenido": "2026-11-26",
-   "vistas": 204132
-  },
   {
    "id": "jT3Unieh3bU",
    "url": "https://www.youtube.com/watch?v=jT3Unieh3bU",
@@ -205,8 +157,44 @@
    "miniatura": "https://i.ytimg.com/vi/jT3Unieh3bU/mqdefault.jpg",
    "resumen": "Weve driven the new Porsche Boxster Electric!",
    "modelo_id": null,
-   "obtenido": "2026-11-26",
-   "vistas": 203225
+   "obtenido": "2026-11-30",
+   "vistas": 269810
+  },
+  {
+   "id": "FeBG1ANGZ5Q",
+   "url": "https://www.youtube.com/watch?v=FeBG1ANGZ5Q",
+   "titulo": "Don't Buy an Electric Car Before Watching This | 7 Seater Family Electric Car with 420 km Range",
+   "canal": "King Indian",
+   "fecha": "2026-11-28",
+   "miniatura": "https://i.ytimg.com/vi/FeBG1ANGZ5Q/mqdefault.jpg",
+   "resumen": "Thinking of buying an electric car?",
+   "modelo_id": null,
+   "obtenido": "2026-11-30",
+   "vistas": 249451
+  },
+  {
+   "id": "0N91R4ix7Ds",
+   "url": "https://www.youtube.com/watch?v=0N91R4ix7Ds",
+   "titulo": "₹9 Lakh Mein Maruti Suzuki IGNIS ev 2027 🇮🇳 Tata Punch EV Killer Ya Badi Galti? 🔥 Ask CarGuru",
+   "canal": "Ask CarGuru",
+   "fecha": "2026-11-26",
+   "miniatura": "https://i.ytimg.com/vi/0N91R4ix7Ds/mqdefault.jpg",
+   "resumen": "9 Lakh Mein Maruti Suzuki IGNIS ev 2027 Tata Punch EV Killer Ya Badi Galti?",
+   "modelo_id": null,
+   "obtenido": "2026-11-30",
+   "vistas": 231390
+  },
+  {
+   "id": "gwsAu8MT8yw",
+   "url": "https://www.youtube.com/watch?v=gwsAu8MT8yw",
+   "titulo": "Mercedes-Benz GLC 400 review - Luxury EV with impressive range  | First Drive | Autocar India",
+   "canal": "Autocar India",
+   "fecha": "2026-11-27",
+   "miniatura": "https://i.ytimg.com/vi/gwsAu8MT8yw/mqdefault.jpg",
+   "resumen": "Mercedes-Benz is looking to build on the success of the best-selling GLC SUV with an all-new electric version.",
+   "modelo_id": null,
+   "obtenido": "2026-11-30",
+   "vistas": 173297
   },
   {
    "id": "aIF8K2mcOjQ",
@@ -217,8 +205,32 @@
    "miniatura": "https://i.ytimg.com/vi/aIF8K2mcOjQ/mqdefault.jpg",
    "resumen": "Were on an exclusive prototype drive for Porsches first all-electric sports car, the Porsche 718 Boxster EV.",
    "modelo_id": null,
-   "obtenido": "2026-11-26",
-   "vistas": 79295
+   "obtenido": "2026-11-30",
+   "vistas": 164170
+  },
+  {
+   "id": "gaCoCykZWZo",
+   "url": "https://www.youtube.com/watch?v=gaCoCykZWZo",
+   "titulo": "The Cost of Charging an EV in 2026 | KBB",
+   "canal": "Kelley Blue Book",
+   "fecha": "2026-11-24",
+   "miniatura": "https://i.ytimg.com/vi/gaCoCykZWZo/mqdefault.jpg",
+   "resumen": "How much does it actually cost to charge an EV these days?",
+   "modelo_id": null,
+   "obtenido": "2026-11-30",
+   "vistas": 117851
+  },
+  {
+   "id": "Xqt3duJFxG4",
+   "url": "https://www.youtube.com/watch?v=Xqt3duJFxG4",
+   "titulo": "AION UT: The Electric Car That Looks After You for 8 Years!",
+   "canal": "Everything Electric CARS",
+   "fecha": "2026-11-26",
+   "miniatura": "https://i.ytimg.com/vi/Xqt3duJFxG4/mqdefault.jpg",
+   "resumen": "Roberts been out and about in the new AION UT!",
+   "modelo_id": "gac-aion-ut",
+   "obtenido": "2026-11-30",
+   "vistas": 80570
   },
   {
    "id": "oHe98_Hnrig",
@@ -231,18 +243,6 @@
    "modelo_id": null,
    "obtenido": "2026-11-26",
    "vistas": 78949
-  },
-  {
-   "id": "GqUdt-F0lDc",
-   "url": "https://www.youtube.com/watch?v=GqUdt-F0lDc",
-   "titulo": "VW ID. Cross First Drive: Is VW on a winning streak?",
-   "canal": "Electrifying",
-   "fecha": "2026-11-25",
-   "miniatura": "https://i.ytimg.com/vi/GqUdt-F0lDc/mqdefault.jpg",
-   "resumen": "Is the VW ID.",
-   "modelo_id": null,
-   "obtenido": "2026-11-26",
-   "vistas": 69021
   }
  ]
 }
