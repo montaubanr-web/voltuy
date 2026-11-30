@@ -1,6 +1,14 @@
 {
- "actualizado": "2026-11-29",
+ "actualizado": "2026-11-30",
  "uruguay": [
+  {
+   "fecha": "2026-11-30",
+   "titulo": "Qué gana una Estación de Servicio por instalar un cargador eléctrico",
+   "resumen": "",
+   "fuente": "Surtidores.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZklqUmx4VUJsT21lOGVTLUQtNExNN3I2NG9sSkRvRWpnWFo2aVRGeFpvaDlaeGwwTU5LWFEzSEJJazZQUTBaRkl0QmlEY2stV0JQQTJKd0dqZ2lNcFlVclJrT0lMblNjSjNodWJheWxVUHhHMDRWVnFNRWxkTTdsSFNkaU5zN2R5M1RoTjB5UmpiV2NIYU9SZk10cw?oc=5",
+   "categoria": "Carga"
+  },
   {
    "fecha": "2026-11-29",
    "titulo": "Movilidad eléctrica: UTE y Ducsa ampliarán la red de carga en estaciones Ancap",
@@ -56,6 +64,14 @@
    "fuente": "Rosario Finanzas",
    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdzkzN29HeVJuazVQRVBCVUFZYm1YT1RwQU5EQnZ6ZTBnck9KU3hobTFvSmNDMnctOUdVdGZra2EzUTNGU3BFeHg4ZURKYkRLSHc2ZmF4aV9jVkNMSDhGWDRDdm90OUdhWHZ1d1FmS1FYczRvem9vTFd3VlUzTnZ3QkZlVzEwSjNRUjdtWmJkYTFCeVhNYXZEZmU4Y3M2UFN1ZTJF?oc=5",
    "categoria": "General"
+  },
+  {
+   "fecha": "2026-11-26",
+   "titulo": "Chile cae al último lugar regional en electromovilidad pese a que ventas de autos enchufables crecieron 142% entre enero y octubre",
+   "resumen": "",
+   "fuente": "The Clinic",
+   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQVmxzWU1yell2aWY1ZW5CdFNKU1VDaTU5T1lGSG1kWERfS25rRWN5SS16bFZnOXpOeEJQMnhna2ppUmZOU3NlRncyeU9DU1FSZFZWTjBNN0dTQTB5a2p0azFoMFJhV0lVSE5ldUwyQnB2U24tckw5a3hjYkR5WWJJRnRPVk1tU29XeGZnLWF1ZUQ4bGxZUnBZRFJEXzkxUnVVQVpMV0I0cnZTNGlxVUhxbEpZcWtDZkVjb0xNTGNPUWlLTU5wV1ROZWZDSVFQMGV2bWNySF8wYWM1cG1EWGY0QWhvUkRKZlFmY1hTOVk4aFNmdWtPb0V2YjZR?oc=5",
+   "categoria": "Mercado"
   },
   {
    "fecha": "2026-11-25",
@@ -620,12 +636,76 @@
  ],
  "internacional": [
   {
+   "fecha": "2026-11-30",
+   "titulo": "Amazon’s giant 2026 Cyber Monday main event sale now live! Millions of deals for today only",
+   "resumen": "",
+   "fuente": "Electrek",
+   "url": "https://9to5toys.com/2026/11/30/amazon-2026-cyber-monday-sale-now-live/",
+   "categoria": "General"
+  },
+  {
+   "fecha": "2026-11-30",
+   "titulo": "Europe’s New Emissions Rule Has Something To Say About EV Batteries",
+   "resumen": "",
+   "fuente": "InsideEVs",
+   "url": "https://insideevs.com/news/817194/euro-7-standard-electric-vehicles/",
+   "categoria": "General"
+  },
+  {
    "fecha": "2026-11-29",
    "titulo": "Schwinn Hurricane: A fun little moto-style e-bike that won’t break the bank",
    "resumen": "",
    "fuente": "Electrek",
    "url": "https://electrek.co/2026/11/28/schwinn-hurricane-a-fun-little-moto-style-e-bike-that-wont-break-the-bank/",
    "categoria": "General"
+  },
+  {
+   "fecha": "2026-11-29",
+   "titulo": "Could this leaked body-on-frame 4×4 PHEV preview the next Nissan Xterra?",
+   "resumen": "",
+   "fuente": "Electrek",
+   "url": "https://electrek.co/2026/11/29/could-this-leaked-body-on-frame-4x4-phev-preview-the-next-nissan-xterra/",
+   "categoria": "General"
+  },
+  {
+   "fecha": "2026-11-29",
+   "titulo": "Survey Sunday: the long-awaited blue wave is finally here – now what?",
+   "resumen": "",
+   "fuente": "Electrek",
+   "url": "https://electrek.co/2026/11/29/survey-sunday-the-long-awaited-blue-wave-is-finally-here-now-what/",
+   "categoria": "General"
+  },
+  {
+   "fecha": "2026-11-29",
+   "titulo": "Moon mission: SANY the latest equipment brand to announce lunar ambitions",
+   "resumen": "",
+   "fuente": "Electrek",
+   "url": "https://electrek.co/2026/11/29/moon-mission-sany-the-latest-equipment-brand-to-announce-lunar-ambitions/",
+   "categoria": "General"
+  },
+  {
+   "fecha": "2026-11-29",
+   "titulo": "I thought these rearview mirror sunglasses were a gimmick. Now I can’t ride my e-bikes without them",
+   "resumen": "",
+   "fuente": "Electrek",
+   "url": "https://electrek.co/2026/11/29/i-thought-these-rearview-mirror-sunglasses-were-a-gimmick-now-i-cant-ride-my-e-bikes-without-them/",
+   "categoria": "General"
+  },
+  {
+   "fecha": "2026-11-29",
+   "titulo": "Tesla Already Ate Up 90% Of Canada's Chinese EV Import Quota",
+   "resumen": "",
+   "fuente": "InsideEVs",
+   "url": "https://insideevs.com/news/816536/tesla-china-ev-import-canada/",
+   "categoria": "General"
+  },
+  {
+   "fecha": "2026-11-29",
+   "titulo": "Alliance aims to improve charging quality for EVs in Germany",
+   "resumen": "",
+   "fuente": "electrive",
+   "url": "https://www.electrive.com/2026/11/29/broad-alliance-aims-to-improve-charging-quality-for-evs-in-germany/",
+   "categoria": "Carga"
   },
   {
    "fecha": "2026-11-28",
@@ -964,6 +1044,14 @@
    "categoria": "General"
   },
   {
+   "fecha": "2026-11-27",
+   "titulo": "Black Friday 2026 Green Deals Hub: e-bikes, EVs, power stations, tools, appliances, and more",
+   "resumen": "",
+   "fuente": "Electrek",
+   "url": "https://electrek.co/2026/11/27/black-friday-2026-green-deals-hub-e-bikes-evs-power-stations-tools-appliances-and-more/",
+   "categoria": "General"
+  },
+  {
    "fecha": "2026-11-26",
    "titulo": "If I could only use one bike lock, it’d be this: FoldyLock Elite 110 review",
    "resumen": "",
@@ -1185,78 +1273,6 @@
    "resumen": "",
    "fuente": "Electrek",
    "url": "https://electrek.co/2026/11/25/this-miniature-electric-bentley-is-ridiculously-cool-and-actually-street-legal/",
-   "categoria": "General"
-  },
-  {
-   "fecha": "2026-11-25",
-   "titulo": "ChargePoint's DC Fast Chargers Are Hitting The Ski Slopes",
-   "resumen": "",
-   "fuente": "InsideEVs",
-   "url": "https://insideevs.com/news/816728/chargepoint-kassbohrer-chargers-ski-resorts/",
-   "categoria": "Carga"
-  },
-  {
-   "fecha": "2026-11-25",
-   "titulo": "BMW Cars In The U.S. Will Soon Stop At Red Lights And Automatically Drive Off Again",
-   "resumen": "",
-   "fuente": "InsideEVs",
-   "url": "https://insideevs.com/news/816719/bmw-automatic-red-light-green-light-drive-software-update/",
-   "categoria": "General"
-  },
-  {
-   "fecha": "2026-11-25",
-   "titulo": "This BMW iX3 Drove Over 600 Miles On One Charge. The Catch? It Took Nearly 18 Hours",
-   "resumen": "",
-   "fuente": "InsideEVs",
-   "url": "https://insideevs.com/news/816707/bmw-ix3-630-miles-range-test/",
-   "categoria": "General"
-  },
-  {
-   "fecha": "2026-11-25",
-   "titulo": "Tata Group’s British battery cell factory faces delays",
-   "resumen": "",
-   "fuente": "electrive",
-   "url": "https://www.electrive.com/2026/11/25/tata-groups-british-battery-cell-factory-faces-delays/",
-   "categoria": "Batería"
-  },
-  {
-   "fecha": "2026-11-25",
-   "titulo": "Electric Porsche 718 Boxster heads for series production",
-   "resumen": "",
-   "fuente": "electrive",
-   "url": "https://www.electrive.com/2026/11/25/electric-porsche-718-boxster-heads-for-series-production/",
-   "categoria": "General"
-  },
-  {
-   "fecha": "2026-11-25",
-   "titulo": "Iveco Bus introduces new battery generation",
-   "resumen": "",
-   "fuente": "electrive",
-   "url": "https://www.electrive.com/2026/11/25/iveco-bus-introduces-new-battery-generation/",
-   "categoria": "Batería"
-  },
-  {
-   "fecha": "2026-11-25",
-   "titulo": "British EVs could soon qualify as ‘Made in Europe’",
-   "resumen": "",
-   "fuente": "electrive",
-   "url": "https://www.electrive.com/2026/11/25/british-evs-could-soon-qualify-as-made-in-europe/",
-   "categoria": "General"
-  },
-  {
-   "fecha": "2026-11-25",
-   "titulo": "BYD to acquire former Smart factory in Hambach",
-   "resumen": "",
-   "fuente": "electrive",
-   "url": "https://www.electrive.com/2026/11/25/byd-to-acquire-former-smart-factory-in-hambach/",
-   "categoria": "General"
-  },
-  {
-   "fecha": "2026-11-25",
-   "titulo": "The Suzuki Ignis is back, and this time it will be a low-cost EV sold globally [Images]",
-   "resumen": "",
-   "fuente": "Electrek",
-   "url": "https://electrek.co/2026/11/25/suzuki-revives-ignis-low-cost-global-ev-images/",
    "categoria": "General"
   }
  ]

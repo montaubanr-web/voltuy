@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-29",
+ "actualizado": "2026-11-30",
  "uruguay": [
   {
    "fecha": "2026-11-20",
@@ -311,6 +311,14 @@
    "medio": "Autoblog",
    "url": "https://www.autoblog.com.uy/2025/07/prueba-geely-ex5-max-6022-kwh.html",
    "modelo_id": "geely-ex5",
+   "tipo": "Prueba"
+  },
+  {
+   "fecha": "2025-06-27",
+   "titulo": "Prueba doble: Deepal S7 REEV (31,7 kWh) y BEV (79,97 kWh)",
+   "medio": "Autoblog",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQb1E2dGNWejFPZVlsOXdjZ21EYVIzbVRIS1lubGx1RjQ2cTNNbU9XcWMzRHluUHJMcWFoUzFBeVBHVThBLU1JMFc0NUtqTW1pRXF3Q2dyWDZ3X1htbkU4bVFjNVRiWnNuMV9BUUdaWEVCWVhNVnBadHVxUUNJbUlWZ1lydXg?oc=5",
+   "modelo_id": null,
    "tipo": "Prueba"
   },
   {
