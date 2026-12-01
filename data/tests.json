@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-30",
+ "actualizado": "2026-12-01",
  "uruguay": [
   {
    "fecha": "2026-11-20",
@@ -263,6 +263,14 @@
    "medio": "Autoblog",
    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxObEw1bHNTTmNOUnJzNVlrNzlOVUh1czQ4VW44TFI5VHdpZDZ1TEQxVTZMVUtMQ3VEMHBWRWNIRmVYMEdCX010X08tZHh3eTQ3SFFLLW5tMTBqdnVkRHU3THVUVWE2LUZNblc1eGJVdlowYWpONUU5MVNid3haWTEwSXFOQ1dkaDQ?oc=5",
    "modelo_id": null,
+   "tipo": "Prueba"
+  },
+  {
+   "fecha": "2025-12-09",
+   "titulo": "Probamos al Chevrolet Equinox EV: misma fórmula, pero ahora eléctrica",
+   "medio": "Autoblog",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPemhXU21zWDZOVXkwS29ZRVJMTDJ3akQ5NGFNVGVfTXA5WWJJanlVSVdWN2ZwaVlpRWd0VnAyQVZpcXk0Ym42SjM4LU1sOU1JUDM2d1VPR1l6ZVNrNnpMUDc2TUpTZlU2akwxVnZDbEtjcHA0NnZBcDlZNUMyR05FbzBueXhSQQ?oc=5",
+   "modelo_id": "chevrolet-equinox-ev",
    "tipo": "Prueba"
   },
   {

@@ -1,5 +1,5 @@
 {
- "fecha": "2026-11-30",
+ "fecha": "2026-12-01",
  "fuentes": {
   "importador": false,
   "mercadolibre": false,
@@ -25,11 +25,31 @@
   },
   {
    "tipo": "diferencia_referencia",
+   "id": "baw-mini-truck-box-furgon",
+   "modelo": "BAW Mini Truck Box (furgón)",
+   "actual": 14490,
+   "referencia": 11877,
+   "fuente": "https://mielectrico.uy/autos-electricos/baw-mini-truck-box-furgon"
+  },
+  {
+   "tipo": "posible_discontinuado",
+   "id": "wuling-macaron-youth",
+   "modelo": "Wuling Macaron",
+   "ultima_vez_visto": "2026-11-17"
+  },
+  {
+   "tipo": "diferencia_referencia",
    "id": "citroen-ami",
    "modelo": "Citroën Ami",
    "actual": 6990,
    "referencia": 12990,
    "fuente": "https://mielectrico.uy/autos-electricos/citroen-ami"
+  },
+  {
+   "tipo": "posible_discontinuado",
+   "id": "wuling-mini-ev",
+   "modelo": "Wuling Mini EV",
+   "ultima_vez_visto": "2026-11-17"
   },
   {
    "tipo": "diferencia_referencia",
@@ -38,6 +58,14 @@
    "actual": 12990,
    "referencia": 13990,
    "fuente": "https://mielectrico.uy/autos-electricos/changan-lumin-35kw"
+  },
+  {
+   "tipo": "diferencia_referencia",
+   "id": "jmc-jmev-ev3-50-kw",
+   "modelo": "JMC JMEV EV3 50 kW",
+   "actual": 15990,
+   "referencia": 16990,
+   "fuente": "https://mielectrico.uy/autos-electricos/jmc-jmev-ev3-50-kw"
   },
   {
    "tipo": "diferencia_referencia",
@@ -64,12 +92,24 @@
    "fuente": "https://mielectrico.uy/autos-electricos/dfsk-ec35-ev"
   },
   {
+   "tipo": "posible_discontinuado",
+   "id": "foton-ewonder-pick-up",
+   "modelo": "Foton eWonder",
+   "ultima_vez_visto": "2026-11-17"
+  },
+  {
    "tipo": "diferencia_referencia",
    "id": "keyton-q2-pick-up",
    "modelo": "Keyton Q2 Pick-up",
    "actual": 34770,
    "referencia": 25500,
    "fuente": "https://mielectrico.uy/autos-electricos/keyton-q2"
+  },
+  {
+   "tipo": "posible_discontinuado",
+   "id": "byd-dolphin-e2",
+   "modelo": "BYD Dolphin / e2",
+   "ultima_vez_visto": "2026-11-17"
   },
   {
    "tipo": "diferencia_referencia",
@@ -96,12 +136,30 @@
    "fuente": "https://mielectrico.uy/autos-electricos/mg-4-standard"
   },
   {
+   "tipo": "posible_discontinuado",
+   "id": "byd-yuan-pro-gsi-plus",
+   "modelo": "BYD Yuan Pro",
+   "ultima_vez_visto": "2026-11-17"
+  },
+  {
    "tipo": "diferencia_referencia",
    "id": "gonow-sy00",
    "modelo": "Gonow SY00",
    "actual": 35500,
    "referencia": 30990,
    "fuente": "https://mielectrico.uy/autos-electricos/gonow-sy00"
+  },
+  {
+   "tipo": "posible_discontinuado",
+   "id": "mg-zs-ev-comfort",
+   "modelo": "MG ZS EV",
+   "ultima_vez_visto": "2026-11-17"
+  },
+  {
+   "tipo": "posible_discontinuado",
+   "id": "byd-yuan-pro-dmi",
+   "modelo": "BYD Yuan Pro DM-i",
+   "ultima_vez_visto": "2026-11-17"
   },
   {
    "tipo": "diferencia_referencia",
@@ -137,6 +195,14 @@
   },
   {
    "tipo": "diferencia_referencia",
+   "id": "farizon-v6e",
+   "modelo": "Farizon V6E",
+   "actual": 37990,
+   "referencia": 34990,
+   "fuente": "https://mielectrico.uy/autos-electricos/farizon-v6e"
+  },
+  {
+   "tipo": "diferencia_referencia",
    "id": "tesla-model-y-rwd",
    "modelo": "Tesla Model Y RWD",
    "actual": 38740,
@@ -150,6 +216,22 @@
    "actual": 33990,
    "referencia": 36990,
    "fuente": "https://mielectrico.uy/autos-electricos/leapmotor-c10-reev"
+  },
+  {
+   "tipo": "diferencia_referencia",
+   "id": "maxus-edeliver-3-swb",
+   "modelo": "Maxus eDeliver 3 SWB",
+   "actual": 45567,
+   "referencia": 36990,
+   "fuente": "https://mielectrico.uy/autos-electricos/maxus-edeliver-3-swb"
+  },
+  {
+   "tipo": "diferencia_referencia",
+   "id": "mg-mg4-luxury-extended-range",
+   "modelo": "MG MG4 Luxury Extended Range",
+   "actual": 34900,
+   "referencia": 37900,
+   "fuente": "https://mielectrico.uy/autos-electricos/mg-4-luxury-extended-range"
   },
   {
    "tipo": "diferencia_referencia",
@@ -174,6 +256,20 @@
    "actual": 35990,
    "referencia": 38990,
    "fuente": "https://mielectrico.uy/autos-electricos/leapmotor-c10-160kw-at"
+  },
+  {
+   "tipo": "diferencia_referencia",
+   "id": "maxus-edeliver-3-chasis",
+   "modelo": "Maxus eDeliver 3 Chasis",
+   "actual": 50000,
+   "referencia": 38990,
+   "fuente": "https://mielectrico.uy/autos-electricos/maxus-edeliver-3-chassis"
+  },
+  {
+   "tipo": "posible_discontinuado",
+   "id": "byd-song-plus-dmi",
+   "modelo": "BYD Song Plus DM-i",
+   "ultima_vez_visto": "2026-11-17"
   },
   {
    "tipo": "diferencia_referencia",
@@ -240,6 +336,12 @@
    "fuente": "https://mielectrico.uy/autos-electricos/mini-aceman-e-classic"
   },
   {
+   "tipo": "posible_discontinuado",
+   "id": "peugeot-e-2008",
+   "modelo": "Peugeot E-2008",
+   "ultima_vez_visto": "2026-11-17"
+  },
+  {
    "tipo": "diferencia_referencia",
    "id": "zeekr-x",
    "modelo": "Zeekr X Premium 200 kW",
@@ -297,6 +399,20 @@
   },
   {
    "tipo": "diferencia_referencia",
+   "id": "zeekr-x-flagship-315-kw",
+   "modelo": "Zeekr X Flagship 315 kW",
+   "actual": 49990,
+   "referencia": 55990,
+   "fuente": "https://mielectrico.uy/autos-electricos/zeekr-x-315-kw-flagship"
+  },
+  {
+   "tipo": "posible_discontinuado",
+   "id": "mini-cooper-jcw-e",
+   "modelo": "Mini Cooper",
+   "ultima_vez_visto": "2026-11-17"
+  },
+  {
+   "tipo": "diferencia_referencia",
    "id": "maxus-edeliver-9-l3h2",
    "modelo": "Maxus eDeliver 9 L3H2",
    "actual": 76847,
@@ -350,6 +466,12 @@
    "actual": 295000,
    "referencia": 380000,
    "fuente": "https://mielectrico.uy/autos-electricos/mercedes-benz-g580"
+  },
+  {
+   "tipo": "posible_discontinuado",
+   "id": "hyundai-elexio",
+   "modelo": "Hyundai Elexio",
+   "ultima_vez_visto": "2026-11-17"
   }
  ],
  "modelos_sin_catalogar": [

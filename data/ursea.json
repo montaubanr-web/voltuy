@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-30",
+ "actualizado": "2026-12-01",
  "fuente": "URSEA · Registro de Etiquetado Vehicular",
  "url": "https://ursea.gub.uy/URSEA-web/pages/etiquetadoVehicular/productosEtiquetadoVehicular.xhtml",
  "nota": "Rendimiento homologado según norma UNIT 1130 (ciclo de ensayo estandarizado).",
@@ -3820,6 +3820,28 @@
    "consumo_kwh_100km": null,
    "autonomia_km": 71.0,
    "registro": "RV-E00661"
+  },
+  {
+   "marca": "BESTUNE",
+   "modelo": "JOYee 07 Exclusive",
+   "tipo": "PHEV",
+   "potencia_kw": 141.0,
+   "bateria_kwh": 31.0,
+   "rendimiento_km_kwh": null,
+   "consumo_kwh_100km": null,
+   "autonomia_km": 198.0,
+   "registro": "RV-E01983"
+  },
+  {
+   "marca": "BESTUNE",
+   "modelo": "JOYee 07 Premium",
+   "tipo": "PHEV",
+   "potencia_kw": 141.0,
+   "bateria_kwh": 31.0,
+   "rendimiento_km_kwh": null,
+   "consumo_kwh_100km": null,
+   "autonomia_km": 198.0,
+   "registro": "RV-E01983"
   },
   {
    "marca": "JAC",
