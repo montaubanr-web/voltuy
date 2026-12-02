@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-01",
+ "fecha": "2026-12-02",
  "fuentes": {
   "importador": false,
   "mercadolibre": false,
@@ -120,6 +120,12 @@
    "fuente": "https://mielectrico.uy/autos-electricos/foton-wonder-pickup-box"
   },
   {
+   "tipo": "posible_discontinuado",
+   "id": "mg-mgs5-comfort",
+   "modelo": "MG MGS5",
+   "ultima_vez_visto": "2026-11-18"
+  },
+  {
    "tipo": "diferencia_referencia",
    "id": "omoda-e5",
    "modelo": "Omoda E5 Comfort",
@@ -157,6 +163,12 @@
   },
   {
    "tipo": "posible_discontinuado",
+   "id": "omoda-e5-luxury-430",
+   "modelo": "Omoda E5",
+   "ultima_vez_visto": "2026-11-18"
+  },
+  {
+   "tipo": "posible_discontinuado",
    "id": "byd-yuan-pro-dmi",
    "modelo": "BYD Yuan Pro DM-i",
    "ultima_vez_visto": "2026-11-17"
@@ -184,6 +196,12 @@
    "actual": 27990,
    "referencia": 33990,
    "fuente": "https://mielectrico.uy/autos-electricos/omoda-e5-luxury"
+  },
+  {
+   "tipo": "posible_discontinuado",
+   "id": "mg-mgs5-luxury-long-range",
+   "modelo": "MG MGS5",
+   "ultima_vez_visto": "2026-11-18"
   },
   {
    "tipo": "diferencia_referencia",
@@ -380,6 +398,12 @@
    "actual": 36990,
    "referencia": 49990,
    "fuente": "https://mielectrico.uy/autos-electricos/gac-motor-hyptec"
+  },
+  {
+   "tipo": "posible_discontinuado",
+   "id": "toyota-bz4x-limited-2wd",
+   "modelo": "Toyota bZ4X",
+   "ultima_vez_visto": "2026-11-18"
   },
   {
    "tipo": "diferencia_referencia",

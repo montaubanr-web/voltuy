@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-01",
+ "actualizado": "2026-12-02",
  "uruguay": [
   {
    "fecha": "2026-11-20",
@@ -336,6 +336,14 @@
    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPdElSNk95cmlOeElXQU1ocmJrUTY5NjgxMGp3NWxta3BzeGFIX29WM0t6U2pKMDJYMnJ6MU5zZ2gzeld2NmhNWklfekF5M29ETHFNNGVSQ0o5RDc1aHR2YnFOT0FmaXRldzZiTTNCbFZpRUJHUVJhZjdRZjBOcHp1Z3F3?oc=5",
    "modelo_id": null,
    "tipo": "Prueba"
+  },
+  {
+   "fecha": "2025-05-19",
+   "titulo": "Contacto en Chile: Jeep Avenger Summit (54 kWh)",
+   "medio": "Autoblog",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPLUl1b0VROV9FSU1fcFh6Skd5WnRSMEJNY2pRanpnTlFmX1ZYbzNPVlRQQXJTcnpoMFI1X2ppY0ZMVk5aSWRzX2czQlhaT2pDOVNKR2J1eG9TVEhPNGpfN28zN3FyVndyS0k4N2d3NkhId0hvakpKVGdTc0JFYzkxYy0wcm8?oc=5",
+   "modelo_id": "jeep-avenger",
+   "tipo": "Primer contacto"
   },
   {
    "fecha": "2025-02-28",
