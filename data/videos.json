@@ -1,7 +1,31 @@
 {
- "actualizado": "2026-11-30",
+ "actualizado": "2026-12-03",
  "nota": "Videos de YouTube (YouTube Data API). Se muestran con atribución y enlace; los datos se renuevan o borran a los 30 días.",
  "uruguay": [
+  {
+   "id": "Y_hUSjIqZNc",
+   "url": "https://www.youtube.com/watch?v=Y_hUSjIqZNc",
+   "titulo": "¿Cargar tu auto eléctrico en 5 minutos? Ya llega a Uruguay ⚡ #cine #podcast #negociocreativo",
+   "canal": "Desde Cero - Podcast",
+   "fecha": "2026-12-01",
+   "miniatura": "https://i.ytimg.com/vi/Y_hUSjIqZNc/mqdefault.jpg",
+   "resumen": "Cargar el auto en 5 minutos?",
+   "modelo_id": null,
+   "obtenido": "2026-12-03",
+   "vistas": 234
+  },
+  {
+   "id": "l1WmVtc0hIc",
+   "url": "https://www.youtube.com/watch?v=l1WmVtc0hIc",
+   "titulo": "Me Compre Un Tesla. VALE LA PENA? 🇺🇾",
+   "canal": "Fabri Lemus",
+   "fecha": "2026-12-01",
+   "miniatura": "https://i.ytimg.com/vi/l1WmVtc0hIc/mqdefault.jpg",
+   "resumen": "Me compré el NUEVO TESLA MODEL Y 2027 en Uruguay!",
+   "modelo_id": null,
+   "obtenido": "2026-12-03",
+   "vistas": 10075
+  },
   {
    "id": "Iu74iPArGsc",
    "url": "https://www.youtube.com/watch?v=Iu74iPArGsc",
@@ -11,8 +35,8 @@
    "miniatura": "https://i.ytimg.com/vi/Iu74iPArGsc/mqdefault.jpg",
    "resumen": "Este es el JMEV 2, uno de los eléctricos más económicos de Uruguay, solo cuesta US$ 13.990 nomás y me animé a hacer un ...",
    "modelo_id": null,
-   "obtenido": "2026-11-30",
-   "vistas": 11134
+   "obtenido": "2026-12-03",
+   "vistas": 15377
   },
   {
    "id": "ZcZSsAxkKAI",
@@ -23,8 +47,8 @@
    "miniatura": "https://i.ytimg.com/vi/ZcZSsAxkKAI/mqdefault.jpg",
    "resumen": "Want a stat?",
    "modelo_id": null,
-   "obtenido": "2026-11-30",
-   "vistas": 303
+   "obtenido": "2026-12-03",
+   "vistas": 387
   },
   {
    "id": "Jg6rajscWnM",
@@ -35,8 +59,8 @@
    "miniatura": "https://i.ytimg.com/vi/Jg6rajscWnM/mqdefault.jpg",
    "resumen": "Se ahorra de verdad con un auto eléctrico?",
    "modelo_id": null,
-   "obtenido": "2026-11-30",
-   "vistas": 4190
+   "obtenido": "2026-12-03",
+   "vistas": 4237
   },
   {
    "id": "3dXKyEgZzdg",
@@ -47,8 +71,8 @@
    "miniatura": "https://i.ytimg.com/vi/3dXKyEgZzdg/mqdefault.jpg",
    "resumen": "papa y su nuevo auto, un exitooo .",
    "modelo_id": null,
-   "obtenido": "2026-11-30",
-   "vistas": 292
+   "obtenido": "2026-12-03",
+   "vistas": 294
   },
   {
    "id": "kg5GMGCaxuE",
@@ -83,8 +107,8 @@
    "miniatura": "https://i.ytimg.com/vi/ZBntMWuToQs/mqdefault.jpg",
    "resumen": "EL SECRETO DE BYD AL DESCUBIERTO!",
    "modelo_id": null,
-   "obtenido": "2026-11-30",
-   "vistas": 223
+   "obtenido": "2026-12-03",
+   "vistas": 228
   },
   {
    "id": "IpBMpDG_QxA",
@@ -95,8 +119,8 @@
    "miniatura": "https://i.ytimg.com/vi/IpBMpDG_QxA/mqdefault.jpg",
    "resumen": "The Chery Stockman starts at AU$53000 before on-road costs, undercutting the BYD Shark 6 at AU$58000.",
    "modelo_id": null,
-   "obtenido": "2026-11-30",
-   "vistas": 16314
+   "obtenido": "2026-12-03",
+   "vistas": 17028
   },
   {
    "id": "LwxP0HHP-bM",
@@ -107,8 +131,8 @@
    "miniatura": "https://i.ytimg.com/vi/LwxP0HHP-bM/mqdefault.jpg",
    "resumen": "",
    "modelo_id": null,
-   "obtenido": "2026-11-30",
-   "vistas": 10
+   "obtenido": "2026-12-03",
+   "vistas": 11
   },
   {
    "id": "iKuHaTqYZFo",
@@ -121,45 +145,9 @@
    "modelo_id": null,
    "obtenido": "2026-11-26",
    "vistas": 8776
-  },
-  {
-   "id": "1kZcZyTagSY",
-   "url": "https://www.youtube.com/watch?v=1kZcZyTagSY",
-   "titulo": "¿BYD Fue PILLADA en Uruguay — Todos Sabían Que Algo Andaba MAL!",
-   "canal": "Alerta Motor Uruguay",
-   "fecha": "2026-11-21",
-   "miniatura": "https://i.ytimg.com/vi/1kZcZyTagSY/mqdefault.jpg",
-   "resumen": "Suscríbete",
-   "modelo_id": null,
-   "obtenido": "2026-11-30",
-   "vistas": 48718
-  },
-  {
-   "id": "K0q1n0NSTkY",
-   "url": "https://www.youtube.com/watch?v=K0q1n0NSTkY",
-   "titulo": "Así son los NUEVOS precios CON IMESI 😬 de Tesla en Uruguay 🇺🇾 hasta 6.500 dólares más 😱",
-   "canal": "Alexis Martinovic",
-   "fecha": "2026-11-21",
-   "miniatura": "https://i.ytimg.com/vi/K0q1n0NSTkY/mqdefault.jpg",
-   "resumen": "",
-   "modelo_id": null,
-   "obtenido": "2026-11-30",
-   "vistas": 8755
   }
  ],
  "internacional": [
-  {
-   "id": "jT3Unieh3bU",
-   "url": "https://www.youtube.com/watch?v=jT3Unieh3bU",
-   "titulo": "Is THIS the most EXCITING EV ever made? Porsche Boxster Electric Review",
-   "canal": "What Car?",
-   "fecha": "2026-11-24",
-   "miniatura": "https://i.ytimg.com/vi/jT3Unieh3bU/mqdefault.jpg",
-   "resumen": "Weve driven the new Porsche Boxster Electric!",
-   "modelo_id": null,
-   "obtenido": "2026-11-30",
-   "vistas": 269810
-  },
   {
    "id": "FeBG1ANGZ5Q",
    "url": "https://www.youtube.com/watch?v=FeBG1ANGZ5Q",
@@ -169,8 +157,32 @@
    "miniatura": "https://i.ytimg.com/vi/FeBG1ANGZ5Q/mqdefault.jpg",
    "resumen": "Thinking of buying an electric car?",
    "modelo_id": null,
-   "obtenido": "2026-11-30",
-   "vistas": 249451
+   "obtenido": "2026-12-03",
+   "vistas": 398631
+  },
+  {
+   "id": "TLijnaf6gCs",
+   "url": "https://www.youtube.com/watch?v=TLijnaf6gCs",
+   "titulo": "Honda Alpha - Honda's EV is here! | First Look | Autocar India",
+   "canal": "Autocar India",
+   "fecha": "2026-12-02",
+   "miniatura": "https://i.ytimg.com/vi/TLijnaf6gCs/mqdefault.jpg",
+   "resumen": "The Honda Alpha electric SUV has made its global debut in India.",
+   "modelo_id": null,
+   "obtenido": "2026-12-03",
+   "vistas": 396205
+  },
+  {
+   "id": "Vz2wtlVF6pw",
+   "url": "https://www.youtube.com/watch?v=Vz2wtlVF6pw",
+   "titulo": "VinFast VF5 review - Nexon EV rival from Vietnam | Drive | Autocar India",
+   "canal": "Autocar India",
+   "fecha": "2026-11-30",
+   "miniatura": "https://i.ytimg.com/vi/Vz2wtlVF6pw/mqdefault.jpg",
+   "resumen": "The VinFast VF5 is coming to India in the first half of 2027 to take on the Tata Nexon, Mahindra XUV 3XO EV and Kia Syros EV.",
+   "modelo_id": null,
+   "obtenido": "2026-12-03",
+   "vistas": 236001
   },
   {
    "id": "0N91R4ix7Ds",
@@ -193,56 +205,44 @@
    "miniatura": "https://i.ytimg.com/vi/gwsAu8MT8yw/mqdefault.jpg",
    "resumen": "Mercedes-Benz is looking to build on the success of the best-selling GLC SUV with an all-new electric version.",
    "modelo_id": null,
-   "obtenido": "2026-11-30",
-   "vistas": 173297
+   "obtenido": "2026-12-03",
+   "vistas": 208199
   },
   {
-   "id": "aIF8K2mcOjQ",
-   "url": "https://www.youtube.com/watch?v=aIF8K2mcOjQ",
-   "titulo": "I Drove Porsche's First Electric Sports Car",
-   "canal": "Edmunds Cars",
-   "fecha": "2026-11-24",
-   "miniatura": "https://i.ytimg.com/vi/aIF8K2mcOjQ/mqdefault.jpg",
-   "resumen": "Were on an exclusive prototype drive for Porsches first all-electric sports car, the Porsche 718 Boxster EV.",
+   "id": "aG2AHjKMyfI",
+   "url": "https://www.youtube.com/watch?v=aG2AHjKMyfI",
+   "titulo": "TESLA CYBERCAB // REVIEW by AutoTopNL",
+   "canal": "AutoTopNL",
+   "fecha": "2026-12-01",
+   "miniatura": "https://i.ytimg.com/vi/aG2AHjKMyfI/mqdefault.jpg",
+   "resumen": "GET Dragy or RaceBox 25Hz GPS performance box at our store: Measure your cars performance with ...",
    "modelo_id": null,
-   "obtenido": "2026-11-30",
-   "vistas": 164170
+   "obtenido": "2026-12-03",
+   "vistas": 177721
   },
   {
-   "id": "gaCoCykZWZo",
-   "url": "https://www.youtube.com/watch?v=gaCoCykZWZo",
-   "titulo": "The Cost of Charging an EV in 2026 | KBB",
-   "canal": "Kelley Blue Book",
-   "fecha": "2026-11-24",
-   "miniatura": "https://i.ytimg.com/vi/gaCoCykZWZo/mqdefault.jpg",
-   "resumen": "How much does it actually cost to charge an EV these days?",
+   "id": "kaYXNXSY1vs",
+   "url": "https://www.youtube.com/watch?v=kaYXNXSY1vs",
+   "titulo": "BYD Atto 2 Owner's Review | Battery Range, Charging Cost & Features | PakWheels",
+   "canal": "PakWheels.com",
+   "fecha": "2026-12-01",
+   "miniatura": "https://i.ytimg.com/vi/kaYXNXSY1vs/mqdefault.jpg",
+   "resumen": "In this episode of PakWheels Owners Review, Suneel Munj reviews the BYD Atto 2 with owner Ali, exploring its real-world battery ...",
    "modelo_id": null,
-   "obtenido": "2026-11-30",
-   "vistas": 117851
+   "obtenido": "2026-12-03",
+   "vistas": 108331
   },
   {
-   "id": "Xqt3duJFxG4",
-   "url": "https://www.youtube.com/watch?v=Xqt3duJFxG4",
-   "titulo": "AION UT: The Electric Car That Looks After You for 8 Years!",
-   "canal": "Everything Electric CARS",
-   "fecha": "2026-11-26",
-   "miniatura": "https://i.ytimg.com/vi/Xqt3duJFxG4/mqdefault.jpg",
-   "resumen": "Roberts been out and about in the new AION UT!",
-   "modelo_id": "gac-aion-ut",
-   "obtenido": "2026-11-30",
-   "vistas": 80570
-  },
-  {
-   "id": "oHe98_Hnrig",
-   "url": "https://www.youtube.com/watch?v=oHe98_Hnrig",
-   "titulo": "4500 KMs Ownership Review🧐 New Tata Punch EV Empowered Plus S 40 KWh | All Positives & Negatives",
-   "canal": "Fuel Injected",
-   "fecha": "2026-11-23",
-   "miniatura": "https://i.ytimg.com/vi/oHe98_Hnrig/mqdefault.jpg",
-   "resumen": "Lets check out 2026 Tata Punch.EV 4500 KM Ownership Review.",
+   "id": "NsbVj7V-5PY",
+   "url": "https://www.youtube.com/watch?v=NsbVj7V-5PY",
+   "titulo": "China Testing EV Battery with Granade | Ola's BIG Comeback Plan? | Hyundai Ioniq P | EVTALKS #516",
+   "canal": "EV Gyan",
+   "fecha": "2026-11-29",
+   "miniatura": "https://i.ytimg.com/vi/NsbVj7V-5PY/mqdefault.jpg",
+   "resumen": "Welcome to EVTALKS , your weekly dose of electric vehicle news, industry updates, controversies and technology ...",
    "modelo_id": null,
-   "obtenido": "2026-11-26",
-   "vistas": 78949
+   "obtenido": "2026-12-03",
+   "vistas": 103685
   }
  ]
 }
