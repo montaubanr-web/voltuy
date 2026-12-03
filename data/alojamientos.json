@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-02",
+ "actualizado": "2026-12-03",
  "nota": "Lo arma agents/actualizar_alojamientos.py: cargadores públicos en hoteles y termas (UTE, Open Charge Map), alojamientos de OpenStreetMap con cargador propio o a menos de 300 m de uno, y altas enviadas por los propios alojamientos (verificadas).",
  "planes": [
   {
@@ -222,6 +222,22 @@
    "cargador": "UTE · hasta 43 kW",
    "acceso": "Público, a pasos",
    "distancia_m": 220,
+   "url": null,
+   "fuente": "OpenStreetMap (ODbL)",
+   "origen": "osm",
+   "destacado": false
+  },
+  {
+   "id": "osm-n4510242194",
+   "nombre": "Hotel Crown",
+   "tipo": "Hotel",
+   "localidad": "Melo",
+   "departamento": "Cerro Largo",
+   "lat": -32.3701876,
+   "lon": -54.1708521,
+   "cargador": "UTE · hasta 60 kW",
+   "acceso": "Público, a pasos",
+   "distancia_m": 300,
    "url": null,
    "fuente": "OpenStreetMap (ODbL)",
    "origen": "osm",
