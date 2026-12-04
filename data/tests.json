@@ -1,6 +1,14 @@
 {
- "actualizado": "2026-12-03",
+ "actualizado": "2026-12-04",
  "uruguay": [
+  {
+   "fecha": "2026-12-04",
+   "titulo": "Prueba: Xpeng G9 Performance AWD (94,6 kWh)",
+   "medio": "Autoblog",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNMlZfOEtJaGFDbzhrR2VjUU9EQloySmFsd3dtOXBlcjVPaTl5ZnFUbm5mdGtzQV85N21kTGR5N3BJZVUxVklveTFra1NST1NEbmFIckRvQ2JTSjhtbnlURmJnMVhNWGJabmZJT2M0YUYzU0hVUk9vdU80RVMwZTFUZ1NXU2FSUQ?oc=5",
+   "modelo_id": "xpeng-g9-performance-4x4",
+   "tipo": "Prueba"
+  },
   {
    "fecha": "2026-11-20",
    "titulo": "Prueba: Xpeng G6 Performance AWD (80,23 kWh)",
@@ -290,6 +298,14 @@
    "tipo": "Prueba"
   },
   {
+   "fecha": "2025-09-19",
+   "titulo": "Prueba: GAC Aion V (75,26 kWh)",
+   "medio": "Autoblog",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBGUXY3bDk3NGc3Y1lRMFRvQ3hyRlN4c25ockNsOHNqWWNzV2d1b1NjRm5wRzR6QkVIZFNidUxFT0loTmY1NmRJMm5CZUZkRUZFZG9RaURHeUlfalVHRGU4c3lVdzhFZ3p0b01DOEJ3Y0NmMWRuQ1E?oc=5",
+   "modelo_id": "gac-aion-v-plus",
+   "tipo": "Prueba"
+  },
+  {
    "fecha": "2025-08-29",
    "titulo": "Prueba doble: smart #1 Pure RWD (49 kWh) y Brabus AWD (66 kWh)",
    "medio": "Autoblog",
@@ -491,6 +507,15 @@
   }
  ],
  "internacional": [
+  {
+   "fecha": "2026-12-04",
+   "titulo": "VÍDEO| Prueba del Hyundai IONIQ 3: así es el nuevo eléctrico que recupera el espíritu del Veloster",
+   "medio": "El Periódico de la Energía",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOMDRycEpoVFREVWJINlpNWXR4aS05UlEyYUJGZkZrUmJhMkY4TUlmUllmSEZCOW9sSlI5ZnA3OUdRc19hMXd5dWNKTWZOS3pVc1BKUGlqUjRGYmR4aVNHaVllOHFtZ3Jhb19zUWFqNGJqc2FJbk9TVnZCNGVrSmk5QU1jVElDYktINGhPb21JQ0VZWm84?oc=5",
+   "modelo_id": null,
+   "tipo": "Prueba",
+   "pais": "España"
+  },
   {
    "fecha": "2026-11-22",
    "titulo": "Galería: prueba del BMW M3 eléctrico de preproducción",

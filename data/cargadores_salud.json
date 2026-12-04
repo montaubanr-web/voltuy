@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-03",
+ "fecha": "2026-12-04",
  "estado_fuentes": {
   "UTE": "ok",
   "Mapa interoperable de operadores": "ok",
@@ -7,20 +7,20 @@
   "OpenStreetMap": "no devolvió datos"
  },
  "por_fuente": {
-  "UTE": 216,
-  "Mapa interoperable de operadores": 114,
+  "UTE": 218,
+  "Mapa interoperable de operadores": 115,
   "Open Charge Map": 8
  },
  "por_operador": {
-  "UTE": 230,
+  "UTE": 232,
   "eOne": 34,
   "Eve Move": 20,
   "DMC Mobility": 18,
   "Evergo": 15,
   "Sin dato": 5,
   "Operador local": 3,
+  "Otro operador": 3,
   "Costa Urbana Shopping": 2,
-  "Otro operador": 2,
   "Parking MP": 2,
   "UMT EV Charge": 2,
   "Turkos": 1,
@@ -32,7 +32,7 @@
  "sin_ver": [],
  "problemas": [
   "La fuente «OpenStreetMap» no devolvió datos (se usaron sus datos del día anterior).",
-  "Redes del mapa interoperable sin nombre asignado: 35 (completar agents/fuentes/redes_interop.json)."
+  "Redes del mapa interoperable sin nombre asignado: 28, 35 (completar agents/fuentes/redes_interop.json)."
  ],
  "historial": [
   {
@@ -129,6 +129,11 @@
    "fecha": "2026-12-03",
    "total": 338,
    "puntos": 899
+  },
+  {
+   "fecha": "2026-12-04",
+   "total": 341,
+   "puntos": 917
   }
  ]
 }

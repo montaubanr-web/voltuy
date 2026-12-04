@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-03",
+ "actualizado": "2026-12-04",
  "fuente": "URSEA · Registro de Etiquetado Vehicular",
  "url": "https://ursea.gub.uy/URSEA-web/pages/etiquetadoVehicular/productosEtiquetadoVehicular.xhtml",
  "nota": "Rendimiento homologado según norma UNIT 1130 (ciclo de ensayo estandarizado).",
@@ -2811,25 +2811,25 @@
   },
   {
    "marca": "KAIYI",
-   "modelo": "E-QUTE 04/300",
-   "tipo": "BEV",
-   "potencia_kw": 55.0,
-   "bateria_kwh": 28.0,
-   "rendimiento_km_kwh": 9.0,
-   "consumo_kwh_100km": 11.1,
-   "autonomia_km": 280.0,
-   "registro": "RV-E01991"
-  },
-  {
-   "marca": "KAIYI",
-   "modelo": "E-QUTE 04/400",
+   "modelo": "E-QUTE 04 / 400",
    "tipo": "BEV",
    "potencia_kw": 55.0,
    "bateria_kwh": 41.0,
    "rendimiento_km_kwh": 9.0,
    "consumo_kwh_100km": 11.1,
    "autonomia_km": 390.0,
-   "registro": "RV-E01990"
+   "registro": "RV-E01993"
+  },
+  {
+   "marca": "KAIYI",
+   "modelo": "E-QUTE 04 / 300",
+   "tipo": "BEV",
+   "potencia_kw": 55.0,
+   "bateria_kwh": 28.0,
+   "rendimiento_km_kwh": 9.0,
+   "consumo_kwh_100km": 11.1,
+   "autonomia_km": 280.0,
+   "registro": "RV-E01992"
   },
   {
    "marca": "GEELY",
