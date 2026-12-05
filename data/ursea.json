@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-04",
+ "actualizado": "2026-12-05",
  "fuente": "URSEA · Registro de Etiquetado Vehicular",
  "url": "https://ursea.gub.uy/URSEA-web/pages/etiquetadoVehicular/productosEtiquetadoVehicular.xhtml",
  "nota": "Rendimiento homologado según norma UNIT 1130 (ciclo de ensayo estandarizado).",
@@ -2492,6 +2492,28 @@
   },
   {
    "marca": "LEAPMOTOR",
+   "modelo": "C10 BEV DESIGN",
+   "tipo": "BEV",
+   "potencia_kw": 160.0,
+   "bateria_kwh": 70.0,
+   "rendimiento_km_kwh": 6.0,
+   "consumo_kwh_100km": 16.7,
+   "autonomia_km": 477.0,
+   "registro": "RV-E01997"
+  },
+  {
+   "marca": "LEAPMOTOR",
+   "modelo": "B10 BEV LIFE",
+   "tipo": "BEV",
+   "potencia_kw": 160.0,
+   "bateria_kwh": 56.0,
+   "rendimiento_km_kwh": 7.0,
+   "consumo_kwh_100km": 14.3,
+   "autonomia_km": 442.0,
+   "registro": "RV-E01996"
+  },
+  {
+   "marca": "LEAPMOTOR",
    "modelo": "B03X BEV LIFE",
    "tipo": "BEV",
    "potencia_kw": 130.0,
@@ -2511,28 +2533,6 @@
    "consumo_kwh_100km": 12.5,
    "autonomia_km": 462.0,
    "registro": "RV-E01896"
-  },
-  {
-   "marca": "LEAPMOTOR",
-   "modelo": "C10 BEV DESIGN",
-   "tipo": "BEV",
-   "potencia_kw": 160.0,
-   "bateria_kwh": 70.0,
-   "rendimiento_km_kwh": 6.0,
-   "consumo_kwh_100km": 16.7,
-   "autonomia_km": 477.0,
-   "registro": "RV-E01847"
-  },
-  {
-   "marca": "LEAPMOTOR",
-   "modelo": "B10 BEV LIFE",
-   "tipo": "BEV",
-   "potencia_kw": 160.0,
-   "bateria_kwh": 56.0,
-   "rendimiento_km_kwh": 7.0,
-   "consumo_kwh_100km": 14.3,
-   "autonomia_km": 442.0,
-   "registro": "RV-E01846"
   },
   {
    "marca": "LEAPMOTOR",

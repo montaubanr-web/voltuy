@@ -1,18 +1,18 @@
 {
- "fecha": "2026-12-04",
+ "fecha": "2026-12-05",
  "estado_fuentes": {
   "UTE": "ok",
   "Mapa interoperable de operadores": "ok",
   "Open Charge Map": "ok",
-  "OpenStreetMap": "no devolvió datos"
+  "OpenStreetMap": "ok"
  },
  "por_fuente": {
-  "UTE": 218,
-  "Mapa interoperable de operadores": 115,
+  "UTE": 220,
+  "Mapa interoperable de operadores": 114,
   "Open Charge Map": 8
  },
  "por_operador": {
-  "UTE": 232,
+  "UTE": 233,
   "eOne": 34,
   "Eve Move": 20,
   "DMC Mobility": 18,
@@ -31,7 +31,6 @@
  },
  "sin_ver": [],
  "problemas": [
-  "La fuente «OpenStreetMap» no devolvió datos (se usaron sus datos del día anterior).",
   "Redes del mapa interoperable sin nombre asignado: 28, 35 (completar agents/fuentes/redes_interop.json)."
  ],
  "historial": [
@@ -134,6 +133,11 @@
    "fecha": "2026-12-04",
    "total": 341,
    "puntos": 917
+  },
+  {
+   "fecha": "2026-12-05",
+   "total": 342,
+   "puntos": 922
   }
  ]
 }

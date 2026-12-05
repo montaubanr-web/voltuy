@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-04",
+ "actualizado": "2026-12-05",
  "uruguay": [
   {
    "fecha": "2026-12-04",
@@ -378,6 +378,14 @@
    "tipo": "Prueba"
   },
   {
+   "fecha": "2025-01-09",
+   "titulo": "Prueba: Zeekr 001 Long Range RWD (100 kWh)",
+   "medio": "Autoblog",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQ0FNVEwzVFotbVZuWWZoZ2trcEVmYlctT1Zrd29nMjZfYURLckNSVUZtTDN2emRjSTlkLWV3UjdUZGRqU1hmSzlkcEVUbktvaTdUcEg0UGo4TU1DTFhFdlQtS0NNN0FGQ3VTZnJld0paYWtTYUdKUlBEU3I3WHQtUTNFMUZBSFE?oc=5",
+   "modelo_id": "zeekr-001-long-range-400-kw",
+   "tipo": "Prueba"
+  },
+  {
    "fecha": "2024-12-06",
    "titulo": "Prueba: Zeekr X Flagship AWD (69,05 kWh)",
    "medio": "Autoblog",
@@ -410,6 +418,22 @@
    "tipo": "Prueba"
   },
   {
+   "fecha": "2024-03-19",
+   "titulo": "Contacto: MG4 Deluxe 2WD (64 kWh)",
+   "medio": "Autoblog",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE8yaFdLc3c2SW56TmowbVA3MHFyeEsyR29jRmpkWllOcUJQbGRGMDBoRHJCM3JNZkNhbWVueWw5ZjdkME5odlk4dHgzSGRvUHIzajNfVjlRb2QtU3JVTVNHbjhVd3lWQ0VmOS1rYmp6VGJaaGhOcTZRVDlBYw?oc=5",
+   "modelo_id": "mg4",
+   "tipo": "Primer contacto"
+  },
+  {
+   "fecha": "2024-02-01",
+   "titulo": "Prueba: MG Marvel R Deluxe 2WD (70 kWh)",
+   "medio": "Autoblog",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOY1J6T0JuejhkeGMwdkE5b2RwUVpLbGZnWEdKOXdSVFplZGg4eC10NDR4Yzc5WEFId1lYTjNVcDJtRVNLQlozcHpwWXVTN0pfY1dGWTB5TXk4UnZsdGxqZWtyd1JfenduUzR0a3hjczRMa0h0UV9RZEV5Rmh0V3RXSGJ4NA?oc=5",
+   "modelo_id": null,
+   "tipo": "Prueba"
+  },
+  {
    "fecha": "2023-12-22",
    "titulo": "Prueba: BYD Seal EV520 AWD (82,56 kWh)",
    "medio": "Autoblog",
@@ -432,6 +456,14 @@
    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPcHNveHl4aG9EcnpXYUVONS1OUGZmWFdheXlnVVlNR2RhanFCVlI3LXNnVUhubUJVX3NRMW45SVYxREtzcEN6TGZtTmx2LUdvMkJEVC04OGp1Z0NMY2lVc2NZVGJIOXJINmkza1E3SnY2MUdlX1F2djBGaVVFYjJfVHRhYlVjdw?oc=5",
    "modelo_id": null,
    "tipo": "Primer contacto"
+  },
+  {
+   "fecha": "2023-07-14",
+   "titulo": "Prueba: JAC e-J7 A/T (50,1 kWh)",
+   "medio": "Autoblog",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1fM3dlNjRvVmVxQk94ZmdCYndUUk5hNFBJT0twTEZBOG1WeHhlb0Y2b19pYmZuaEZSOUVBNUxabHNIVHpOamZRSTNrZ1JxemoyZ3V6bGhTb0lNc0FRQ3BEeExZRkN4NnlaLVVXZ2tqelJsbUtkaGc?oc=5",
+   "modelo_id": null,
+   "tipo": "Prueba"
   },
   {
    "fecha": "2023-06-05",
@@ -474,6 +506,14 @@
    "tipo": "Prueba"
   },
   {
+   "fecha": "2020-02-26",
+   "titulo": "Contacto: BYD Yuan EV400 GS A/T (53,22 kWh)",
+   "medio": "Autoblog",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPTF9VSFRuaXlkWUZqaGtZUFlPcG5QbHdGcVV0UzgyU3Y4dFZxcndtUk9mc25SWEg1eVFEazVJX1VuaFJHU0FYZDFuZG9ZY0doWFJpOUtaQmRZOVlmWVMyWHBnaFFkR09FdmFEVFdmdFBGS1pyLXRDZHRsZkluTnlQTzNnRkJldw?oc=5",
+   "modelo_id": null,
+   "tipo": "Primer contacto"
+  },
+  {
    "fecha": "2019-10-10",
    "titulo": "Prueba: Nissan Leaf Tekna (40 kWh)",
    "medio": "Autoblog",
@@ -507,6 +547,15 @@
   }
  ],
  "internacional": [
+  {
+   "fecha": "2026-12-05",
+   "titulo": "Prueba: ¿Merece este Ford Mustang eléctrico llamarse así? ¿Y encima California Special?",
+   "medio": "Autofácil",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1FRS15NnM0bDZIWWVCejVWcG5EX3VnaExnb1FINnJPRmExTGF5UjdiSzdqY19SYU1STDU5WnpaRjh1a0RJVjhudWNLa3c5LU1FMGM3Mzl6MVVHNWlIcnNjQmcwWW9WbW1Wd3hJMUhUQmhIVlZIR2tROVNfbmFSUVU?oc=5",
+   "modelo_id": null,
+   "tipo": "Prueba",
+   "pais": "España"
+  },
   {
    "fecha": "2026-12-04",
    "titulo": "VÍDEO| Prueba del Hyundai IONIQ 3: así es el nuevo eléctrico que recupera el espíritu del Veloster",
