@@ -1,6 +1,14 @@
 {
- "actualizado": "2026-12-05",
+ "actualizado": "2026-12-06",
  "uruguay": [
+  {
+   "fecha": "2026-12-06",
+   "titulo": "El negocio de los cargadores para vehículos eléctricos, UTE como “juez y parte” y el déficit en el verano",
+   "resumen": "",
+   "fuente": "EL PAÍS Uruguay",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNdDA1MmVVbUF3eGxnbWhQVnAyeHJyeHhlX2U4d2VGRm1ROTdkVHI0WVFueXdXbW5WVTJQZWsxeWxWUDROalRrMEFpek5ESERCZlE5LU55R1lSSmhqMm95WERQVVRtMjlSU21iblJqYWpqV0VGUHZsUm1kd3J3aUxDV3NreHBNcXB2YWQ1S2tiVlZxZThKV29QMUFjdzFPR3NNYVUwWUh3V09KbFhQMlNFYTYyLWc1MGxLbEZ0ZEdEYlR5bE0tSjd5eDVydHB5c1dKRjJtbDJFMHFhRVhlMGtR?oc=5",
+   "categoria": "Carga"
+  },
   {
    "fecha": "2026-12-04",
    "titulo": "Electric Park: dos emprendedores uruguayos lanzan el “Airbnb” de los cargadores de autos eléctricos",
@@ -632,14 +640,6 @@
    "fuente": "EL PAÍS Uruguay",
    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQSkJocWhlVEx1RF9sX0JHWklOV0ZDX0dCMW5UYkF2VXlCcmdxSTBQSmhwQnRpdmZ4dXlvbERyakk3Qll6Vmd4S2tndTdZZXdLNzRXekpUTUMwcVBZdlF3WF83b3RNMl9peVJkNjQ4ajVxT1RxR3FETlY2SGY2NUdOc0tNeHBZVS1VVkpyWkp5Nnp4NnB1Nms3RUhhWS1oa1JpNUJUb1ptM0l3M1V0ZjV6OS1mUlNjNUFNSzd4eDVIZUZEdDdOV2x5MXhlNUhwVDlvTTB4cUhybnB1Q2dLeXZUMQ?oc=5",
    "categoria": "Normativa"
-  },
-  {
-   "fecha": "2026-11-13",
-   "titulo": "El reclamo de los estacioneros: \"Si beneficiás al que compra un Tesla, beneficiá también al que anda en un Fitito\"",
-   "resumen": "",
-   "fuente": "El Observador",
-   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQVlhzODNzcTJXaU9FTUNEWXBOVWRIN0YwOXg4YnRZZndqeFFKY0MxWjFIakhvMUV4TVlXaGFlb2Q1UkNhd1BWamg2Z20zUWpxQTQwRmw2MWtZWFdVNjRjY2tpdTA0cmU1N3RNMmpSVld6Z28tdFFGaGZyWkowZVZkTnNFeG5fdEpxOVJNM1lBa285dGpuVHk5VXZYUEYxTDZrY1d2QTlzZjIxbmJCb0M4X3J4Ym5TYTFFLW9aako4aW00blZTd25UWlc0Z0hCWUdtN1JWVHB2dmtPWktIVXBNUzExeXIzbDE4WnN3eVhqa1lydzRLUnU3cNIB_gFBVV95cUxQSjNhTEdhMEU5QnlQVEdkbFFfZExYeDYwZ1JQdVpCYXc4dmVuVFZoYVMyRC1zMk51MUI0eW1FM2hxMHVDa3pVNldOU3hxd05FV01OeFQ1S0ZhQjM4emVIX0U2czUyclI0cUl2cUhlMVRTbEVYX1R0V2hkZmMyS215REFYWWxOTUdiNkJwalhuSnE0Vkdlc2pyX2RIblkxRzlKaFRCbEY2dHRnbUdFSjRkR1NoeUJ3Snh4YVoyR0c5NzBqYkdzMDJESHF6R2lMNDhFNk9nWWlJcm9COFFfazVpdE5ZQ2hzN0F2ZmFlMEtfQnFNYjJGbjdGa1hmb0oxdw?oc=5",
-   "categoria": "General"
   }
  ],
  "internacional": [
@@ -666,6 +666,46 @@
    "fuente": "electrive",
    "url": "https://www.electrive.com/2026/12/05/volkswagen-opens-uk-orders-for-id-buzz-beach-electric-camper/",
    "categoria": "General"
+  },
+  {
+   "fecha": "2026-12-05",
+   "titulo": "Xpeng puts a bullish price on its consumer humanoid robots",
+   "resumen": "",
+   "fuente": "Electrek",
+   "url": "https://electrek.co/2026/12/05/xpeng-puts-a-bullish-price-on-its-consumer-humanoid-robots/",
+   "categoria": "Precios"
+  },
+  {
+   "fecha": "2026-12-05",
+   "titulo": "Forbidden fruit: Buick hybrid minivan gets 738 hp, 250 mile electric-only range",
+   "resumen": "",
+   "fuente": "Electrek",
+   "url": "https://electrek.co/2026/12/05/forbidden-fruit-buick-hybrid-minivan-gets-738-hp-250-mile-electric-only-range/",
+   "categoria": "General"
+  },
+  {
+   "fecha": "2026-12-05",
+   "titulo": "Why NYC is trying to ban street-legal e-bikes",
+   "resumen": "",
+   "fuente": "Electrek",
+   "url": "https://electrek.co/2026/12/05/why-nyc-is-trying-to-ban-street-legal-e-bikes/",
+   "categoria": "General"
+  },
+  {
+   "fecha": "2026-12-05",
+   "titulo": "More battery-powered locomotives headed to Union Pacific yards in 2027",
+   "resumen": "",
+   "fuente": "Electrek",
+   "url": "https://electrek.co/2026/12/05/more-battery-powered-locomotives-headed-to-union-pacific-yards-in-2027/",
+   "categoria": "Batería"
+  },
+  {
+   "fecha": "2026-12-05",
+   "titulo": "Port of Oakland gets a new charging depot – and 300 Tesla Semis to go with it",
+   "resumen": "",
+   "fuente": "Electrek",
+   "url": "https://electrek.co/2026/12/05/port-of-oakland-gets-a-new-charging-depot-and-300-tesla-semis-to-go-with-it/",
+   "categoria": "Carga"
   },
   {
    "fecha": "2026-12-04",
@@ -1228,60 +1268,20 @@
    "categoria": "General"
   },
   {
+   "fecha": "2026-12-03",
+   "titulo": "Hyundai’s next Santa Fe is coming in 2027 with a 600-mile-range EREV",
+   "resumen": "",
+   "fuente": "Electrek",
+   "url": "https://electrek.co/2026/12/03/hyundais-next-santa-fe-2027-600-mile-range-erev/",
+   "categoria": "General"
+  },
+  {
    "fecha": "2026-12-02",
    "titulo": "Fully electric cars just outsold gas cars over a year in an EU first",
    "resumen": "",
    "fuente": "Electrek",
    "url": "https://electrek.co/2026/12/01/fully-electric-cars-just-outsold-gas-cars-over-a-year-in-an-eu-first/",
    "categoria": "General"
-  },
-  {
-   "fecha": "2026-12-02",
-   "titulo": "Made in China: Mercedes’ newest C-Class EV debuts with 68 kWh battery, $30K price",
-   "resumen": "",
-   "fuente": "Electrek",
-   "url": "https://electrek.co/2026/12/01/made-in-china-mercedes-newest-c-class-ev-debuts-with-68-kwh-battery/",
-   "categoria": "Precios"
-  },
-  {
-   "fecha": "2026-12-02",
-   "titulo": "Coming to America: Janus battery-swap electric semi gets to work in the US",
-   "resumen": "",
-   "fuente": "Electrek",
-   "url": "https://electrek.co/2026/12/01/coming-to-america-first-janus-electric-semi-gets-to-work-in-the-us/",
-   "categoria": "Batería"
-  },
-  {
-   "fecha": "2026-12-02",
-   "titulo": "The 2027 Volvo EX90 Ditches The Single-Motor Version",
-   "resumen": "",
-   "fuente": "InsideEVs",
-   "url": "https://insideevs.com/news/817471/2027-volvo-ex90-ditches-single-motor/",
-   "categoria": "General"
-  },
-  {
-   "fecha": "2026-12-02",
-   "titulo": "The Lucid Gravity Just Set A New EV Range Record",
-   "resumen": "",
-   "fuente": "InsideEVs",
-   "url": "https://insideevs.com/news/817456/lucid-gravity-range-record/",
-   "categoria": "Mercado"
-  },
-  {
-   "fecha": "2026-12-02",
-   "titulo": "Audi Has Scrapped Its Cheapest EV In The U.S.",
-   "resumen": "",
-   "fuente": "InsideEVs",
-   "url": "https://insideevs.com/news/817431/audi-scrapped-cheapest-ev-us-q4-e-tron/",
-   "categoria": "General"
-  },
-  {
-   "fecha": "2026-12-02",
-   "titulo": "Leapmotor B03 launches in Europe from €23,400",
-   "resumen": "",
-   "fuente": "electrive",
-   "url": "https://www.electrive.com/2026/12/02/leapmotor-b03-launches-in-europe-from-e23400/",
-   "categoria": "Lanzamiento"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-05",
+ "actualizado": "2026-12-06",
  "uruguay": [
   {
    "fecha": "2026-12-04",
@@ -402,6 +402,30 @@
    "tipo": "Prueba"
   },
   {
+   "fecha": "2024-11-19",
+   "titulo": "Contacto: BYD Tang EV530 GS AWD (108,8 kWh)",
+   "medio": "Autoblog",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNaUhhZXc1Ul9BVklzOXZCa3FuOTJ1RzJBMkQ1dUdTT3B5czZFd0twT29mRmxWWHpCNkwzZHQ1T1JydlJoT1hUME0wYzZJQU83VHJRMkMzTXMyd0FfazJFQUZLb1dzY0lfX1NFVFVRTmNjYXlTb192RFpFZ0ktYjZ3bENZMWxoRzQ?oc=5",
+   "modelo_id": "byd-tang-gs",
+   "tipo": "Primer contacto"
+  },
+  {
+   "fecha": "2024-10-04",
+   "titulo": "Prueba: Opel e-Mokka GS Line (50 kWh)",
+   "medio": "Autoblog",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNNXY1NzFxcFRGenpBeEktRzIxUTEyMjBva2NNeXA3SFdENkZOMktqa0oxMmllcHBvN3IyVGxVejdFOVFUS2JhMGpFWkZpVHZNRnNDWlgweF96YXdyTWwyNmVCeVhMMmFtR0kyYnRLSG84NWtoSDBJRjVFN0ZGTGZOVQ?oc=5",
+   "modelo_id": null,
+   "tipo": "Prueba"
+  },
+  {
+   "fecha": "2024-08-23",
+   "titulo": "Prueba: Citroën Ami ëlectric Tonic (5,4 kWh)",
+   "medio": "Autoblog",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZExDVzdONE5YOUZ4T3hTZ2kxaDAxLVNuYWVRR3lPT19DZkNmLURsR0JNaGpGTS1ZUkFIR3BMMmVIS01aUEtweENleFNCMzRMUTM2eXVKNDJMaDNiQXFxaE5Mc3JGeGdiNGdBUzE0ZkVEc0lvSnJEdy1HaW5uUEdTMFpzeDh6dWVs?oc=5",
+   "modelo_id": "citroen-ami",
+   "tipo": "Prueba"
+  },
+  {
    "fecha": "2024-07-26",
    "titulo": "Prueba: Volvo EX30 Plus Single Engine Extended Range (E60) RWD (69 kWh)",
    "medio": "Autoblog",
@@ -448,6 +472,14 @@
    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5ZRDltWTFCU19oSkxVMXRwdWttaVV0U1drS1NKUUxTangyVkl6MmVqUHZWYzJNaDM4RXBOQWJRQk5ETTl1TGZ2c0d3Z0xvWlpsWUJNazBhbkRMdy0xQ2ViRDVfakNLeDdWX081M0tEdHozOF8wWHFfWVhTQ0NNdw?oc=5",
    "modelo_id": null,
    "tipo": "Primer contacto"
+  },
+  {
+   "fecha": "2023-08-24",
+   "titulo": "Prueba en España: BMW iX3 M Sport Impressive (80,0 kWh)",
+   "medio": "Autoblog",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1JMTRBU1ZnQ2VxMExQTkprSENOSlhHREJ2UV80cmQzWkQxZ0JlbG1DOEVzN2VqdTFIS2lSdElxRG8xTDBGcHBNRzZZanNYejc3SjNMSzhHcXdTOHMxRThSRE1pMThGTjFweWVac0hENmxUaDhuLW5iQmVkZzRudw?oc=5",
+   "modelo_id": "bmw-ix3-leading",
+   "tipo": "Prueba"
   },
   {
    "fecha": "2023-07-27",
@@ -544,6 +576,14 @@
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9JOWJiZ0JOSTlibWNSSktYSUI0QkdTSVVrTWY2Yjd0UExEYUF1Z25vRnVTck14MXhIM2daYm1YSm5ROWZHTmNQTHd0S2tZRXdnWVNjcmR2UHZScUFXdTRrWV9jTmxMUEtBX0twLW5NZEs0MktJTGdNMWNiRExqOVU?oc=5",
    "modelo_id": null,
    "tipo": "Prueba"
+  },
+  {
+   "fecha": "2017-09-23",
+   "titulo": "Resumen semanal: prueba del BYD S5, contacto Volkswagen Amarok V6, comparativa y más",
+   "medio": "Autoblog",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBCZ0F4MGV3V2ZXbXAzWUFWSmNHU21Sb1ZnM3BsRXZlbWdma0tuWFhFeUpXNURoQ2EtZU83ZVVseUhNYXREYktHWkZKZERVVnFEanFTZkVtSzBzYXVZZ3pIX3lnalRJRXIwZWpZczl1MlV5VjRNYUZQQkJMWk1RWkE?oc=5",
+   "modelo_id": null,
+   "tipo": "Primer contacto"
   }
  ],
  "internacional": [
@@ -563,6 +603,15 @@
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOMDRycEpoVFREVWJINlpNWXR4aS05UlEyYUJGZkZrUmJhMkY4TUlmUllmSEZCOW9sSlI5ZnA3OUdRc19hMXd5dWNKTWZOS3pVc1BKUGlqUjRGYmR4aVNHaVllOHFtZ3Jhb19zUWFqNGJqc2FJbk9TVnZCNGVrSmk5QU1jVElDYktINGhPb21JQ0VZWm84?oc=5",
    "modelo_id": null,
    "tipo": "Prueba",
+   "pais": "España"
+  },
+  {
+   "fecha": "2026-12-04",
+   "titulo": "Prueba de autonomía hasta agotar su batería entre el BMW i3, Tesla Model 3, Mercedes Clase C, Volkswagen ID.7 y BYD Seal",
+   "medio": "FCE",
+   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQMlVqNGpaZnhQVGR1T0NTeUEzb3FOY0ItYVp5aEF1YzJ0VEJiekhSWWNVZ05lYTRDa0pPdU1lNHlRaE5BdGFlaG85THdmM2d6SU9rZk45TW43OE03QlgyRHlRREtHaF9ieDNsRHQ2R1I4NHVObnBTYVQ0UTUtcHBzSFBRQVlzYXBsWTB2TThHOG1nTlM3RVBUQ1owYkFoVW1iRmJqZGRLTUhlY1laaGZFZjdEY1RvbnpzdWRUWWh6Rzk1UUVWWFE1QmwtNEZZUGFkVmNqdUNjRzR2T2VjcERYMkhqZ0FsQWt0ckZfeElUSzM3Yk1vUVE?oc=5",
+   "modelo_id": "tesla-model-3-rwd",
+   "tipo": "Autonomía real",
    "pais": "España"
   },
   {
