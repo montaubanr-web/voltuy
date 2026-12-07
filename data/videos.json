@@ -1,7 +1,31 @@
 {
- "actualizado": "2026-12-03",
+ "actualizado": "2026-12-07",
  "nota": "Videos de YouTube (YouTube Data API). Se muestran con atribución y enlace; los datos se renuevan o borran a los 30 días.",
  "uruguay": [
+  {
+   "id": "Wan7p6C6HQo",
+   "url": "https://www.youtube.com/watch?v=Wan7p6C6HQo",
+   "titulo": "Así te entregan un Tesla en Uruguay ⚡",
+   "canal": "Gonzalo Pereira",
+   "fecha": "2026-12-03",
+   "miniatura": "https://i.ytimg.com/vi/Wan7p6C6HQo/mqdefault.jpg",
+   "resumen": "Así fue la experiencia de recibir mi primer Tesla Model 3 en Uruguay.",
+   "modelo_id": null,
+   "obtenido": "2026-12-07",
+   "vistas": 1976
+  },
+  {
+   "id": "LTg7l9DPTgk",
+   "url": "https://www.youtube.com/watch?v=LTg7l9DPTgk",
+   "titulo": "Viajar con auto de Buenos Aires a Colonia en el buque eléctrico más grande del mundo China Zorrilla",
+   "canal": "Fórmulas y Sabores.",
+   "fecha": "2026-12-03",
+   "miniatura": "https://i.ytimg.com/vi/LTg7l9DPTgk/mqdefault.jpg",
+   "resumen": "En este video te mostramos cómo es viajar con auto de Buenos Aires a Colonia del Sacramento a bordo del China Zorrilla, ...",
+   "modelo_id": null,
+   "obtenido": "2026-12-07",
+   "vistas": 9481
+  },
   {
    "id": "Y_hUSjIqZNc",
    "url": "https://www.youtube.com/watch?v=Y_hUSjIqZNc",
@@ -11,32 +35,32 @@
    "miniatura": "https://i.ytimg.com/vi/Y_hUSjIqZNc/mqdefault.jpg",
    "resumen": "Cargar el auto en 5 minutos?",
    "modelo_id": null,
-   "obtenido": "2026-12-03",
-   "vistas": 234
+   "obtenido": "2026-12-07",
+   "vistas": 246
   },
   {
    "id": "l1WmVtc0hIc",
    "url": "https://www.youtube.com/watch?v=l1WmVtc0hIc",
-   "titulo": "Me Compre Un Tesla. VALE LA PENA? 🇺🇾",
+   "titulo": "ME COMPRÉ el NUEVO TESLA MODEL Y 2027 y es una LOCURA 😱",
    "canal": "Fabri Lemus",
    "fecha": "2026-12-01",
    "miniatura": "https://i.ytimg.com/vi/l1WmVtc0hIc/mqdefault.jpg",
    "resumen": "Me compré el NUEVO TESLA MODEL Y 2027 en Uruguay!",
-   "modelo_id": null,
-   "obtenido": "2026-12-03",
-   "vistas": 10075
+   "modelo_id": "tesla-model-y-rwd",
+   "obtenido": "2026-12-07",
+   "vistas": 20352
   },
   {
    "id": "Iu74iPArGsc",
    "url": "https://www.youtube.com/watch?v=Iu74iPArGsc",
-   "titulo": "¿Vale la pena un ELÉCTRICO tan barato? | JMEV 2",
+   "titulo": "¿Vale la pena un ELÉCTRICO tan barato? 🤔 JMEV 2",
    "canal": "Alexis Martinovic",
    "fecha": "2026-11-27",
    "miniatura": "https://i.ytimg.com/vi/Iu74iPArGsc/mqdefault.jpg",
    "resumen": "Este es el JMEV 2, uno de los eléctricos más económicos de Uruguay, solo cuesta US$ 13.990 nomás y me animé a hacer un ...",
    "modelo_id": null,
-   "obtenido": "2026-12-03",
-   "vistas": 15377
+   "obtenido": "2026-12-07",
+   "vistas": 16738
   },
   {
    "id": "ZcZSsAxkKAI",
@@ -47,8 +71,8 @@
    "miniatura": "https://i.ytimg.com/vi/ZcZSsAxkKAI/mqdefault.jpg",
    "resumen": "Want a stat?",
    "modelo_id": null,
-   "obtenido": "2026-12-03",
-   "vistas": 387
+   "obtenido": "2026-12-07",
+   "vistas": 401
   },
   {
    "id": "Jg6rajscWnM",
@@ -59,8 +83,8 @@
    "miniatura": "https://i.ytimg.com/vi/Jg6rajscWnM/mqdefault.jpg",
    "resumen": "Se ahorra de verdad con un auto eléctrico?",
    "modelo_id": null,
-   "obtenido": "2026-12-03",
-   "vistas": 4237
+   "obtenido": "2026-12-07",
+   "vistas": 4274
   },
   {
    "id": "3dXKyEgZzdg",
@@ -107,8 +131,8 @@
    "miniatura": "https://i.ytimg.com/vi/ZBntMWuToQs/mqdefault.jpg",
    "resumen": "EL SECRETO DE BYD AL DESCUBIERTO!",
    "modelo_id": null,
-   "obtenido": "2026-12-03",
-   "vistas": 228
+   "obtenido": "2026-12-07",
+   "vistas": 229
   },
   {
    "id": "IpBMpDG_QxA",
@@ -119,46 +143,22 @@
    "miniatura": "https://i.ytimg.com/vi/IpBMpDG_QxA/mqdefault.jpg",
    "resumen": "The Chery Stockman starts at AU$53000 before on-road costs, undercutting the BYD Shark 6 at AU$58000.",
    "modelo_id": null,
-   "obtenido": "2026-12-03",
-   "vistas": 17028
-  },
-  {
-   "id": "LwxP0HHP-bM",
-   "url": "https://www.youtube.com/watch?v=LwxP0HHP-bM",
-   "titulo": "Autos eléctricos Uruguay-Brasil 2023",
-   "canal": "Sasho Films",
-   "fecha": "2026-11-24",
-   "miniatura": "https://i.ytimg.com/vi/LwxP0HHP-bM/mqdefault.jpg",
-   "resumen": "",
-   "modelo_id": null,
-   "obtenido": "2026-12-03",
-   "vistas": 11
-  },
-  {
-   "id": "iKuHaTqYZFo",
-   "url": "https://www.youtube.com/watch?v=iKuHaTqYZFo",
-   "titulo": "Autos eléctricos: gobierno uruguayo negocia con shoppings y Cutcsa para ampliar la red de carga",
-   "canal": "la diaria",
-   "fecha": "2026-11-23",
-   "miniatura": "https://i.ytimg.com/vi/iKuHaTqYZFo/mqdefault.jpg",
-   "resumen": "La ministra de Industria, Energía y Minería, Fernanda Cardona, afirmó que existe un consenso entre actores públicos y privados ...",
-   "modelo_id": null,
-   "obtenido": "2026-11-26",
-   "vistas": 8776
+   "obtenido": "2026-12-07",
+   "vistas": 17952
   }
  ],
  "internacional": [
   {
-   "id": "FeBG1ANGZ5Q",
-   "url": "https://www.youtube.com/watch?v=FeBG1ANGZ5Q",
-   "titulo": "Don't Buy an Electric Car Before Watching This | 7 Seater Family Electric Car with 420 km Range",
-   "canal": "King Indian",
-   "fecha": "2026-11-28",
-   "miniatura": "https://i.ytimg.com/vi/FeBG1ANGZ5Q/mqdefault.jpg",
-   "resumen": "Thinking of buying an electric car?",
+   "id": "FhSdU1MFUps",
+   "url": "https://www.youtube.com/watch?v=FhSdU1MFUps",
+   "titulo": "I drove the LONGEST range EVs until they DIED!",
+   "canal": "carwow",
+   "fecha": "2026-12-03",
+   "miniatura": "https://i.ytimg.com/vi/FhSdU1MFUps/mqdefault.jpg",
+   "resumen": "Is the BMW i3 really the longest-range electric car on sale in the UK?",
    "modelo_id": null,
-   "obtenido": "2026-12-03",
-   "vistas": 398631
+   "obtenido": "2026-12-07",
+   "vistas": 1917865
   },
   {
    "id": "TLijnaf6gCs",
@@ -173,6 +173,30 @@
    "vistas": 396205
   },
   {
+   "id": "YjGeYoAOT-A",
+   "url": "https://www.youtube.com/watch?v=YjGeYoAOT-A",
+   "titulo": "Why the Sierra EV Is a Nightmare for Every Rival ! Fast +Practical",
+   "canal": "Biturbo Media",
+   "fecha": "2026-12-04",
+   "miniatura": "https://i.ytimg.com/vi/YjGeYoAOT-A/mqdefault.jpg",
+   "resumen": "The Tata Sierra EV is the only SUV in its segment that gives you both power and practicality QWD (Quad Wheel Drive) with a ...",
+   "modelo_id": null,
+   "obtenido": "2026-12-07",
+   "vistas": 327259
+  },
+  {
+   "id": "JyqLcp6_P-U",
+   "url": "https://www.youtube.com/watch?v=JyqLcp6_P-U",
+   "titulo": "New Honda ALPHA EV 🔋Full Details - Mini Review ✅",
+   "canal": "sansCARi sumit",
+   "fecha": "2026-12-02",
+   "miniatura": "https://i.ytimg.com/vi/JyqLcp6_P-U/mqdefault.jpg",
+   "resumen": "sanscarisumit .",
+   "modelo_id": null,
+   "obtenido": "2026-12-07",
+   "vistas": 305718
+  },
+  {
    "id": "Vz2wtlVF6pw",
    "url": "https://www.youtube.com/watch?v=Vz2wtlVF6pw",
    "titulo": "VinFast VF5 review - Nexon EV rival from Vietnam | Drive | Autocar India",
@@ -185,28 +209,16 @@
    "vistas": 236001
   },
   {
-   "id": "0N91R4ix7Ds",
-   "url": "https://www.youtube.com/watch?v=0N91R4ix7Ds",
-   "titulo": "₹9 Lakh Mein Maruti Suzuki IGNIS ev 2027 🇮🇳 Tata Punch EV Killer Ya Badi Galti? 🔥 Ask CarGuru",
-   "canal": "Ask CarGuru",
-   "fecha": "2026-11-26",
-   "miniatura": "https://i.ytimg.com/vi/0N91R4ix7Ds/mqdefault.jpg",
-   "resumen": "9 Lakh Mein Maruti Suzuki IGNIS ev 2027 Tata Punch EV Killer Ya Badi Galti?",
+   "id": "i1Ka2129-ek",
+   "url": "https://www.youtube.com/watch?v=i1Ka2129-ek",
+   "titulo": "World's Biggest Battery Pack in a Car! 😱HUMMER EV",
+   "canal": "Master Wheels",
+   "fecha": "2026-12-05",
+   "miniatura": "https://i.ytimg.com/vi/i1Ka2129-ek/mqdefault.jpg",
+   "resumen": "Worlds Biggest Battery Pack in a Car!",
    "modelo_id": null,
-   "obtenido": "2026-11-30",
-   "vistas": 231390
-  },
-  {
-   "id": "gwsAu8MT8yw",
-   "url": "https://www.youtube.com/watch?v=gwsAu8MT8yw",
-   "titulo": "Mercedes-Benz GLC 400 review - Luxury EV with impressive range  | First Drive | Autocar India",
-   "canal": "Autocar India",
-   "fecha": "2026-11-27",
-   "miniatura": "https://i.ytimg.com/vi/gwsAu8MT8yw/mqdefault.jpg",
-   "resumen": "Mercedes-Benz is looking to build on the success of the best-selling GLC SUV with an all-new electric version.",
-   "modelo_id": null,
-   "obtenido": "2026-12-03",
-   "vistas": 208199
+   "obtenido": "2026-12-07",
+   "vistas": 179315
   },
   {
    "id": "aG2AHjKMyfI",
@@ -229,20 +241,8 @@
    "miniatura": "https://i.ytimg.com/vi/kaYXNXSY1vs/mqdefault.jpg",
    "resumen": "In this episode of PakWheels Owners Review, Suneel Munj reviews the BYD Atto 2 with owner Ali, exploring its real-world battery ...",
    "modelo_id": null,
-   "obtenido": "2026-12-03",
-   "vistas": 108331
-  },
-  {
-   "id": "NsbVj7V-5PY",
-   "url": "https://www.youtube.com/watch?v=NsbVj7V-5PY",
-   "titulo": "China Testing EV Battery with Granade | Ola's BIG Comeback Plan? | Hyundai Ioniq P | EVTALKS #516",
-   "canal": "EV Gyan",
-   "fecha": "2026-11-29",
-   "miniatura": "https://i.ytimg.com/vi/NsbVj7V-5PY/mqdefault.jpg",
-   "resumen": "Welcome to EVTALKS , your weekly dose of electric vehicle news, industry updates, controversies and technology ...",
-   "modelo_id": null,
-   "obtenido": "2026-12-03",
-   "vistas": 103685
+   "obtenido": "2026-12-07",
+   "vistas": 150849
   }
  ]
 }
