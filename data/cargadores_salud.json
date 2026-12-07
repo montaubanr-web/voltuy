@@ -1,10 +1,10 @@
 {
- "fecha": "2026-12-06",
+ "fecha": "2026-12-07",
  "estado_fuentes": {
   "UTE": "ok",
   "Mapa interoperable de operadores": "ok",
   "Open Charge Map": "ok",
-  "OpenStreetMap": "ok"
+  "OpenStreetMap": "no devolvió datos"
  },
  "por_fuente": {
   "UTE": 220,
@@ -31,6 +31,7 @@
  },
  "sin_ver": [],
  "problemas": [
+  "La fuente «OpenStreetMap» no devolvió datos (se usaron sus datos del día anterior).",
   "Redes del mapa interoperable sin nombre asignado: 28, 35 (completar agents/fuentes/redes_interop.json)."
  ],
  "historial": [
@@ -141,6 +142,11 @@
   },
   {
    "fecha": "2026-12-06",
+   "total": 342,
+   "puntos": 922
+  },
+  {
+   "fecha": "2026-12-07",
    "total": 342,
    "puntos": 922
   }

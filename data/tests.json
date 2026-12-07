@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-06",
+ "actualizado": "2026-12-07",
  "uruguay": [
   {
    "fecha": "2026-12-04",
@@ -418,6 +418,14 @@
    "tipo": "Prueba"
   },
   {
+   "fecha": "2024-09-20",
+   "titulo": "Prueba: MINI Countryman E Favoured (64,6 kWh)",
+   "medio": "Autoblog",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcDkwVXFWWHBzbEZkMmVYX0l3OU1FZTltRmI5UWViT3AzZTBaeTlMYk5YUUlTYTFxUkhQR2xteUZEMWdMbzZOZk5IYmMyREp1QjNMNG5kWHl0aVVIWWI4X3FsYkN2anRSOTNnQUhvTzRNZms2cmJ2cVNvMXZiYlZBdXFBYm0?oc=5",
+   "modelo_id": "mini-countryman-e-favoured",
+   "tipo": "Prueba"
+  },
+  {
    "fecha": "2024-08-23",
    "titulo": "Prueba: Citroën Ami ëlectric Tonic (5,4 kWh)",
    "medio": "Autoblog",
@@ -503,6 +511,14 @@
    "medio": "Autoblog",
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1qd0ZPSjRzejZDR3UxM0tncmxtSDV6NzRxWjZOeUVsbTAzNWxKblJqcDZNdGlxZzA0SG0xVWVHTThUZnNCV0Y1anNoYjJNMFVDQXY3aDBXSU96a1phSnZvWXozM0dYb0dDeEl5eXFVS3UxRnp4ajVpc2l1WGVSRTQ?oc=5",
    "modelo_id": "hyundai-ioniq-5-limited-long-range-awd-72-6-kwh",
+   "tipo": "Primer contacto"
+  },
+  {
+   "fecha": "2022-11-04",
+   "titulo": "Contacto express: MINI Cooper SE Hatch 3 Door Resolute Edition A/T (32,6 kWh)",
+   "medio": "Autoblog",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQQ3NuZndSM2Y5dVNpdVNPZE9peG1SRFBHYmVEek1DcDJwX0c3d3RPM2xGTkl1cHotSW8zRFBYWkp2d2JsU0FUdHY2R2Y4eFpDR0tRdVRsWGFvY0lKVzFVRDhrYmdhQlI0dDdPRGo1R0R6Y2ZzT0VVeTl0cE1oTGhyemhiRXktLWc?oc=5",
+   "modelo_id": "mini-cooper-se",
    "tipo": "Primer contacto"
   },
   {

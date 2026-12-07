@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-06",
+ "actualizado": "2026-12-07",
  "uruguay": [
   {
    "fecha": "2026-12-06",
@@ -8,6 +8,14 @@
    "fuente": "EL PAÍS Uruguay",
    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNdDA1MmVVbUF3eGxnbWhQVnAyeHJyeHhlX2U4d2VGRm1ROTdkVHI0WVFueXdXbW5WVTJQZWsxeWxWUDROalRrMEFpek5ESERCZlE5LU55R1lSSmhqMm95WERQVVRtMjlSU21iblJqYWpqV0VGUHZsUm1kd3J3aUxDV3NreHBNcXB2YWQ1S2tiVlZxZThKV29QMUFjdzFPR3NNYVUwWUh3V09KbFhQMlNFYTYyLWc1MGxLbEZ0ZEdEYlR5bE0tSjd5eDVydHB5c1dKRjJtbDJFMHFhRVhlMGtR?oc=5",
    "categoria": "Carga"
+  },
+  {
+   "fecha": "2026-12-06",
+   "titulo": "Precios de Tesla en Argentina: cuánto cuestan el Model 3 y el Model Y frente a la región, EE. UU., China y Europa",
+   "resumen": "",
+   "fuente": "Ambito",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOU2Z0bkVNVm4tTlR3c0tPQ1p4RDNhU2VXUnF4YzZQNk1QNnJqNnN5a0YzN0c1MFg3RFdwbUxNMFVjTkJ4eGZtbVcybldtUGVtcTZSNzVRTXNtbl9raDNiUVpBUnZ0NzlWVFpsUVhyaXJqTnRSMWp4TTNNR25mVWtVNU8wWXM3X0J1TnBLaUFLS1V2a2k0NDJSY3JaSmY3ZXpOQjY5bkJpNnZsTDBOMnNnSFVTamVhMC1MQlJWcy1BNENUVDQ5dXJjR2d4M3M3Y2I2bnZtNdIB2gFBVV95cUxOakRmRTVtNTh5QTNMaDBlQlBqSHNSaEh5VF9KamxFSFljMTJYRDFrSkFDYmR0TW9STjZPVHVrQWVwV01OeWpyTGNHNDBiRWZUVmxlYWxHUVZBai0wY2MtWjFZNnlRblFMY1M3bHBXZjNwT3VPZTg1c1lBdFhxdXRsNUpvVjhCNHNkM1l4Y1Z3cWtUTmpiYVFiaS1PdnFaRTZOTGFQcmp5ZFFLM1hqcGRvd3k2V0dTZnFGeUNGVDhJY2dHRUZhOUtFXzBFbExhU0JHZHkzUmpxRGxOdw?oc=5",
+   "categoria": "Precios"
   },
   {
    "fecha": "2026-12-04",
@@ -632,17 +640,89 @@
    "fuente": "Auto Test",
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPYkdwYVM2VERsOTlzRmpobVk2TjdnNl9pVUc3bzNCYndWY280ZXRTYXFiM3dWbnBLVXNrQWppc1k5R0h1em9hVnpqVDIzVnJPQ0R5OHlKampxWEV1cGdrdm1sTlpVaUg2YWQ3aThYbm9ibWVsYl9hRmw5VDU1bjlibmU3Nmsxc3AtZHkySVpEYWs5Ni1mN3g3dVlOUVRQaXZvd09PNnMtX0JQZw?oc=5",
    "categoria": "Precios"
-  },
-  {
-   "fecha": "2026-11-13",
-   "titulo": "Intendentes retoman estudio de cambios en las patentes para 2027, con la mira en los autos eléctricos",
-   "resumen": "",
-   "fuente": "EL PAÍS Uruguay",
-   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQSkJocWhlVEx1RF9sX0JHWklOV0ZDX0dCMW5UYkF2VXlCcmdxSTBQSmhwQnRpdmZ4dXlvbERyakk3Qll6Vmd4S2tndTdZZXdLNzRXekpUTUMwcVBZdlF3WF83b3RNMl9peVJkNjQ4ajVxT1RxR3FETlY2SGY2NUdOc0tNeHBZVS1VVkpyWkp5Nnp4NnB1Nms3RUhhWS1oa1JpNUJUb1ptM0l3M1V0ZjV6OS1mUlNjNUFNSzd4eDVIZUZEdDdOV2x5MXhlNUhwVDlvTTB4cUhybnB1Q2dLeXZUMQ?oc=5",
-   "categoria": "Normativa"
   }
  ],
  "internacional": [
+  {
+   "fecha": "2026-12-07",
+   "titulo": "New GM patent extends winter range by using brakes to heat the cabin",
+   "resumen": "",
+   "fuente": "Electrek",
+   "url": "https://electrek.co/2026/12/06/new-gm-patent-extends-winter-range-by-using-brakes-to-heat-the-cabin/",
+   "categoria": "General"
+  },
+  {
+   "fecha": "2026-12-07",
+   "titulo": "BYD's Megawatt Chargers Faced -22°F Cold. They Still Charged EVs In 12 Minutes",
+   "resumen": "",
+   "fuente": "InsideEVs",
+   "url": "https://insideevs.com/news/817950/byd-flash-charger-freezing-cold-real-world-test/",
+   "categoria": "Carga"
+  },
+  {
+   "fecha": "2026-12-07",
+   "titulo": "The World’s First Autonomous Tracked EV Delivered Packages In Remote Sweden",
+   "resumen": "",
+   "fuente": "InsideEVs",
+   "url": "https://insideevs.com/news/817949/self-driving-tracked-electric-vehicle/",
+   "categoria": "General"
+  },
+  {
+   "fecha": "2026-12-07",
+   "titulo": "Half Of All Tesla EVs On The Road Were Made In China",
+   "resumen": "",
+   "fuente": "InsideEVs",
+   "url": "https://insideevs.com/news/817944/tesla-china-5-million-evs/",
+   "categoria": "General"
+  },
+  {
+   "fecha": "2026-12-07",
+   "titulo": "EU Commission seeks to avoid Brexit tariffs on EVs",
+   "resumen": "",
+   "fuente": "electrive",
+   "url": "https://www.electrive.com/2026/12/07/eu-commission-seeks-to-avoid-brexit-tariffs-on-evs/",
+   "categoria": "General"
+  },
+  {
+   "fecha": "2026-12-06",
+   "titulo": "E-quipment highlight: Einride reveals Level 4 autonomous snow tank",
+   "resumen": "",
+   "fuente": "Electrek",
+   "url": "https://electrek.co/2026/12/06/e-quipment-highlight-einride-reveals-level-4-autonomous-snow-tank/",
+   "categoria": "Lanzamiento"
+  },
+  {
+   "fecha": "2026-12-06",
+   "titulo": "Tesla now markets SpaceX’s Starlink to owners with a $99 Mini deal",
+   "resumen": "",
+   "fuente": "Electrek",
+   "url": "https://electrek.co/2026/12/06/tesla-spacex-starlink-mini-owner-offer/",
+   "categoria": "General"
+  },
+  {
+   "fecha": "2026-12-06",
+   "titulo": "Why I’d rather have a 45 lb e-bike than a 100-mile e-bike",
+   "resumen": "",
+   "fuente": "Electrek",
+   "url": "https://electrek.co/2026/12/06/why-id-rather-have-a-45-lb-e-bike-than-a-100-mile-e-bike/",
+   "categoria": "General"
+  },
+  {
+   "fecha": "2026-12-06",
+   "titulo": "Ford Is Coming For Tesla FSD. So Is Everyone Else",
+   "resumen": "",
+   "fuente": "InsideEVs",
+   "url": "https://insideevs.com/news/817923/tesla-fsd-rivals-ford-bluecruise/",
+   "categoria": "General"
+  },
+  {
+   "fecha": "2026-12-06",
+   "titulo": "Mercedes Wants Its EVs To Shoot Flames. No Gas Needed",
+   "resumen": "",
+   "fuente": "InsideEVs",
+   "url": "https://insideevs.com/news/817915/mercedes-patents-ev-exhaust-flames/",
+   "categoria": "General"
+  },
   {
    "fecha": "2026-12-05",
    "titulo": "DHL establishes India-wide EV and battery logistics network",
@@ -1201,86 +1281,6 @@
    "resumen": "",
    "fuente": "electrive",
    "url": "https://www.electrive.com/2026/12/03/zoomlion-presents-electric-cranes-and-construction-machinery/",
-   "categoria": "General"
-  },
-  {
-   "fecha": "2026-12-03",
-   "titulo": "BYD tests SAE Level 3 on public roads in China",
-   "resumen": "",
-   "fuente": "electrive",
-   "url": "https://www.electrive.com/2026/12/03/byd-tests-sae-level-3-on-public-roads-in-china/",
-   "categoria": "Test"
-  },
-  {
-   "fecha": "2026-12-03",
-   "titulo": "Miles scales back use of EVs in Hamburg carsharing fleet",
-   "resumen": "",
-   "fuente": "electrive",
-   "url": "https://www.electrive.com/2026/12/03/miles-scales-back-use-of-evs-in-hamburg-carsharing-fleet/",
-   "categoria": "General"
-  },
-  {
-   "fecha": "2026-12-03",
-   "titulo": "CATL and SAIC-GM-Wuling form battery swap partnership",
-   "resumen": "",
-   "fuente": "electrive",
-   "url": "https://www.electrive.com/2026/12/03/catl-and-saic-gm-wuling-form-battery-swap-partnership/",
-   "categoria": "Batería"
-  },
-  {
-   "fecha": "2026-12-03",
-   "titulo": "VinFast to produce electric cars in Mexico at COMPAS plant",
-   "resumen": "",
-   "fuente": "electrive",
-   "url": "https://www.electrive.com/2026/12/03/vinfast-to-produce-electric-cars-in-mexico-at-compas-plant/",
-   "categoria": "General"
-  },
-  {
-   "fecha": "2026-12-03",
-   "titulo": "Hyundai completes new EV plant in Ulsan",
-   "resumen": "",
-   "fuente": "electrive",
-   "url": "https://www.electrive.com/2026/12/03/hyundai-completes-new-ev-plant-in-ulsan/",
-   "categoria": "General"
-  },
-  {
-   "fecha": "2026-12-03",
-   "titulo": "BYD delays production at Hungary plant to 2027",
-   "resumen": "",
-   "fuente": "electrive",
-   "url": "https://www.electrive.com/2026/12/03/byd-delays-production-at-hungary-plant-to-2027/",
-   "categoria": "General"
-  },
-  {
-   "fecha": "2026-12-03",
-   "titulo": "Daimler Truck expands commercial EV service network",
-   "resumen": "",
-   "fuente": "electrive",
-   "url": "https://www.electrive.com/2026/12/03/daimler-truck-expands-commercial-ev-service-network/",
-   "categoria": "General"
-  },
-  {
-   "fecha": "2026-12-03",
-   "titulo": "Cyber Week 2026 Green Deals: EVs, e-bikes, power stations, tools, and so much more [Updated]",
-   "resumen": "",
-   "fuente": "Electrek",
-   "url": "https://electrek.co/2026/12/03/cyber-monday-2026-green-deals-evs-e-bikes-power-stations-tools-more/",
-   "categoria": "General"
-  },
-  {
-   "fecha": "2026-12-03",
-   "titulo": "Hyundai’s next Santa Fe is coming in 2027 with a 600-mile-range EREV",
-   "resumen": "",
-   "fuente": "Electrek",
-   "url": "https://electrek.co/2026/12/03/hyundais-next-santa-fe-2027-600-mile-range-erev/",
-   "categoria": "General"
-  },
-  {
-   "fecha": "2026-12-02",
-   "titulo": "Fully electric cars just outsold gas cars over a year in an EU first",
-   "resumen": "",
-   "fuente": "Electrek",
-   "url": "https://electrek.co/2026/12/01/fully-electric-cars-just-outsold-gas-cars-over-a-year-in-an-eu-first/",
    "categoria": "General"
   }
  ]
