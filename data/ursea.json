@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-07",
+ "actualizado": "2026-12-08",
  "fuente": "URSEA · Registro de Etiquetado Vehicular",
  "url": "https://ursea.gub.uy/URSEA-web/pages/etiquetadoVehicular/productosEtiquetadoVehicular.xhtml",
  "nota": "Rendimiento homologado según norma UNIT 1130 (ciclo de ensayo estandarizado).",
@@ -1422,6 +1422,28 @@
    "consumo_kwh_100km": 12.5,
    "autonomia_km": 600.0,
    "registro": "RV-E01062"
+  },
+  {
+   "marca": "DENZA",
+   "modelo": "Z9GT",
+   "tipo": "BEV",
+   "potencia_kw": 540.0,
+   "bateria_kwh": 122.0,
+   "rendimiento_km_kwh": 4.0,
+   "consumo_kwh_100km": 25.0,
+   "autonomia_km": 600.0,
+   "registro": "RV-E02000"
+  },
+  {
+   "marca": "DENZA",
+   "modelo": "BAO 3",
+   "tipo": "BEV",
+   "potencia_kw": 395.0,
+   "bateria_kwh": 81.0,
+   "rendimiento_km_kwh": 6.0,
+   "consumo_kwh_100km": 16.7,
+   "autonomia_km": 560.0,
+   "registro": "RV-E01999"
   },
   {
    "marca": "GEELY-RIDDARA",

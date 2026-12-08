@@ -1,6 +1,190 @@
 {
- "actualizado": "2026-12-07",
+ "actualizado": "2026-12-08",
  "uruguay": [
+  {
+   "fecha": "2026-12-08",
+   "titulo": "UTE y Cutcsa habilitarán 20 puntos de carga para vehículos eléctricos",
+   "resumen": "",
+   "fuente": "la diaria",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQVHp1RVF4N21na3JEUkZjSUFwRjVVbWNoaURYV0ZJX2lXaGRmc05WeVRtYk56SVgtTXRXX0E1R0g3SHJJWHd4TGNENHZ1djdwdWtyOTY0T2tJRlpSNjl0U1VnTlJoTTdTYVZ3ZVJYeUFkenNHUUNUVWx4QldreFNzbGlQV24zQkN0MHVtWG9SYUYyUjd1OVl2WkZrWkg0TWJMbkpTajJtUTVMN19rQm9EYkwxX2dMZ3NZbldmUnR1d0o2ckd3emN3NmJ30gHKAUFVX3lxTFBUenVFUXg3bWdrckRSRmNJQXBGNVVtY2hpRFhXRklfaVdoZGZzTlZ5VG1iTnpJWC1NdFdfQTVHSDdIcklYd3hMY0Q0dnV2N3B1a3I5NjRPa0lGWlI2OXRTVWdOUmhNN1NhVndlUlh5QWR6c0dRQ1RVbHhCV2t4U3NsaVBXbjNCQ3QwdW1Yb1JhRjJSN3U5WXZaRmtaSDRNYkxuSlNqMm1RNUw3X2tCb0RiTDFfZ0xnc1luV2ZSdHV3SjZyR3d6Y3c2Ync?oc=5",
+   "categoria": "Carga"
+  },
+  {
+   "fecha": "2026-12-08",
+   "titulo": "UTE y CUTCSA habilitarán 20 puntos de carga para vehículos eléctricos particulares en Montevideo",
+   "resumen": "",
+   "fuente": "Diario La R",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNT0pveFV1QUl4NE1EcTR4VUF5Z1U2UWJVU2NFNXdzaVRFRjlqOEllQXZHeUgyUkU1N2RqV0dCU2pDbXVwa2QxQkljMERsdTl1NW4zVE5hMnRjQzJlLUg4LTNHam1qNjBTQmxKQzJaVlBRWnR6em5pc01VNEMwTVNWaGRzY2ZYdTMzZG1waUt1bkR3ZUtWb19YWDByTWQ1T293dW1oeFRGaUYzWm9kOENwLXRDTlVETFV6RGlOcDZMRGtuc01JX3AtUl9VRmVhcTh5?oc=5",
+   "categoria": "Carga"
+  },
+  {
+   "fecha": "2026-12-07",
+   "titulo": "Interior y el MIEM acuerdan capacitar a Bomberos ante los riesgos de los autos eléctricos",
+   "resumen": "",
+   "fuente": "Debate Uruguay",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPekNKRk5ZUmdFazFCRy1wa0FJanIzdGE0c09FYUxPS3BSMFpNVXRTWU5pZFVjbUo0NTFuazhsR1ViVGVkNzBiZXQ1dnljZDNkZHBubGhtdGJsVmoxRnFWRWF0OXdWeTdENXBEc0dqTWNBT0xmNi1QM2ZRQVA0N1JGeVFZSGZfeFJ2LWtBZTRYa1d4WWVubnJjcWt0UEJKTVoySUdjaHJrYU5CNkJZX2xnTTdsYTBlMkNQcmctaEhwRDVtOVcyaGozQTA2ZHp3ekd0V3FWZkRBSEs2cnJIRVE?oc=5",
+   "categoria": "General"
+  },
+  {
+   "fecha": "2026-12-07",
+   "titulo": "Garlo anunció que Maldonado tendrá ocho nuevos puntos de carga para autos eléctricos",
+   "resumen": "",
+   "fuente": "FM Gente",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQYTBCY2k5QzgtT1h0TzcwaWlJd2JrbnJCWDBvekF0Y2lSS1NHSk95TXktVTRoeE0xXzdzWHhzRm5KVUdvd0lDS2V1aU1oemtJTWhQdTZ5MXR4SmU4aGsxZnZuVHQzSDZ6SUw0bERqbkM5c2YxQUp1cEpwN1RoWUJjVlFHSFdHaDJ5NEE?oc=5",
+   "categoria": "Carga"
+  },
+  {
+   "fecha": "2026-12-07",
+   "titulo": "Abrirán 20 nuevos puntos de carga eléctrica en Montevideo en predio de Cutcsa",
+   "resumen": "",
+   "fuente": "El Observador",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxObFVXQ05LZzNBaUlNdjM3MVNuYXByLVpjQUx3cmxzTFV0bDdLblRtQTh4X1lOZnRPVmZQdUI1WVlrLW4xXzJQZ21YTzhycnlSMUlkVnNMS0ZSakJ2LXhnWXg3ZUVUS1NjZENFLWZrN256RzNTMGpFdDJacHFNaEQyZFVZSG9JU0xCcXczUy1sREZxTnotYndpLXVNWEJod1VkWTRJMTdGVzFCVnQ3M2EyWkdySHNMZ9IBuwFBVV95cUxOYmlGT2FDc3dWZGJsckdmeFRNbl9NVlJsR1F0OHo2TkhnYl9Sd1lVQ3U1SHlMV3NfT2Vvb2FIdW55U09ZRVJLTzhMV3d3QjNPZWRWdDAwMEJGMTI5UUR2bF9PSXZBbjdVTC0yQTMwSTE5ZjF4UksxWnlqMEROWk1FVVBPOFczVEU3blItcm04LVI1VDBKUFN4UklTcktYOUtLeUNYb2NHV1lGTkhWR3FyRTd1aGEyX3JJMlRZ?oc=5",
+   "categoria": "Carga"
+  },
+  {
+   "fecha": "2026-12-07",
+   "titulo": "UTE duplicará la capacidad de carga para vehículos eléctricos en la costa uruguaya durante la temporada estival",
+   "resumen": "",
+   "fuente": "Debate Uruguay",
+   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNS2RramZoa3BTVHVDQlF3MEtCUkJxYWlOZWxxZUV5TmpsNnh3eUhqckJ1TnotYTd3akNSSVUzM0dWNnZYbE01OGRlX1pvQ1c0ZDVFQXhXMGZvWEFTMEp4VW14Sm43NWthdnV2NnpmYzgzejItOHlMeVF0R3B2LU5RRVFsa2JZOVVBY0RxX1VZVzY5QVpDdDUtOVg1aUoxejlfRUtDOXViNFIyaHZiRU5yNTBTQmpCYl83cllxSU40eXlKcGVETjVnWW82VzhXSXNwelEyUmRkR3Z0cmJCajBMMjA2eVh4NkJnTTNrV3FvaUkwUVJzN2FLMnRkMA?oc=5",
+   "categoria": "Carga"
+  },
+  {
+   "fecha": "2026-12-07",
+   "titulo": "Montevideo tendrá 20 nuevos puntos de carga para autos eléctricos: dónde y cómo acceder",
+   "resumen": "",
+   "fuente": "Montevideo Portal",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPT2hQN2FPckFQRG1qdFcybTJ1M3ZETmRXOWNPampZRWNsckFyQ1VuaWwxQy04U3g0VFlZVDVDbWRkbllpYmdjczhjLUl0R05fSTY4ODV0US1GdEJ4MXhDa1BVU01RMlNPZU92cmZ0dThXVGpRV0ZYcjZXRnZROTJ2TUhsLTg5ekM2eVBPeU9zbS1sYXBicE52azVuSVo4RTZnakw2MWdNQTVUbGFIT0ZPZTFNQk5QRTdoRldkeXExWnp1anp2VGlOaC0zT2VWdWvSAfMBQVVfeXFMT2UyZ0RPOXdiRFRuSl9ld3RmWjBuZzlsb01DU0pnTU5ucExmd0F0eGNSanhYbjNfUm5kR2VBQVhyOFg2Mlo1ZnpoUnAwNVFxcmg3bjBGV25QVmxBb3l5TW9xLUV6RnM3aENKc29sWVQ0ZFd5NVYwUmxFUDE3UWNRSFFicEd4RkZ0SlZqMDVPNjI5dTBiRjFTcldzb2tTR04ySkZodHA5UktheldJUDdIbjc0MmlBZWJ5NDNvS0FPczNqVGpIek9LMnlPNElIcnFYT1lNMUZLaE9DSmF4R1lPcmVENVQxVUYxSVM3Rm0yYi04UUFn?oc=5",
+   "categoria": "Carga"
+  },
+  {
+   "fecha": "2026-12-07",
+   "titulo": "Tesla y SpaceX descartan una fusión y Elon Musk pierde casi US$20 mil millones",
+   "resumen": "",
+   "fuente": "Forbes Uruguay",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNVUVsazFIcjNZNm1pYUFSRFg3cURoSk5LcmV1MXVfNUlrQ2xxY1c4aVRLQ0JhbjRZYUVwMFpDRHRKQlpmQlk2djJXZzlLNVhfTWNUUFN3bUlKUjBndS1pdm1NTjByRlE3VmdGNHB6RTk4Zm9ZcEZncXcxNUxBc3ctRU9tQTdFOEFZU0JCanptQnNNcHdkbC15Q1RkTjMxS0ViNDREMjQxRVlnelBybmNRcUMtWjBTQS11LUtYStIBwgFBVV95cUxPNmFuQnhMZThyT1FDUU9MVGh5RWdLb0hLaDJHZ0RJckdBcDNwRExhckpnN2V2dmNvc3BEQzVTdHlXUlVEajJ3MmhqV01vZ21PNU50WUx3S2UxeWR2WDFuMmRLQVl5YXJLSlZvV2M1cjR5SUlkOVJrdEpCQnIyb1AzY0FLY1ItV01kT0VuSHlhdi1KSzk5dGg2Uks4LUNaUi0zclBkWlVLOVA5S2pTRUJFdFJjbWNka1lYUm9la0VnOGRtQQ?oc=5",
+   "categoria": "General"
+  },
+  {
+   "fecha": "2026-12-07",
+   "titulo": "Interior e Industria firmaron un convenio para fortalecer la seguridad en el uso de vehículos eléctricos",
+   "resumen": "",
+   "fuente": "uy press",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxONHNGMTdqeGVGRnA3SFhzS2xMbXg2cUNuY2NydjkwLWt3OFl0M0VmSUdpb3prUUdYeXAzR1J4eGhwNTlRVG1WQ2ZfWlRUd3g5b0VvZTZEcmk2M0RrV1VRaFd6X1RUXy10eG1uM1VjSmpZWHloazh3NHplQU1qMjJCZFFIOFdLV1d4V0prSW0tWktWeFFZNzVnR3VOR0hwNzEzbU9uVHZEck9ycUpwSlNWSmhCUVdXOE91N0JFQUx2bEk4aVM5WU1DUXpjMmpRVWY5OXZuNVhIOER3dUpZUkNsRTNB?oc=5",
+   "categoria": "General"
+  },
+  {
+   "fecha": "2026-12-07",
+   "titulo": "Cuánto cuestan los Tesla Model 3 y Model Y en Argentina y cómo se comparan con los precios de otros países",
+   "resumen": "",
+   "fuente": "La Gaceta",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOVDFWMlBjZFhMM0VjQmRrWE42WXVVa0tINVZOT3d4T3A0bjNqc3B1RWN3UGtGdDRvNDBsbG5IOVNXOUxqQmRmV0dqeFdHTmRLWTRmTmJUbEMxYkVYVDdxM3FPSjNpX0MySnFnN2hON1ZkbndiTndXTVNrdnN5UnhJd2hxRmFKbWlzeS0wY1pXVU9BT0tZZVd1MGRjSEs2RWZxSlRaaHhYTlVBM2ZPdkNWajI5ZzJocHFod1lXVXNZZ1NnXzJ6ekkxV282enE1VmJJRFlpbmpn0gHbAUFVX3lxTE5fS3VhUFpBRjZtLUVmVHd1TE1NdGxuM0VJYlp5QnMyTHlRd2hOVUZBdFhIeGlMVVE3VnNzMjMzLW9WRmRyMDlvQ3VNZjdaM2NZNE04dmttQzA1MW5tR0wtRWJSeUtLRzZOd1U1c1Z5OEVYSE00S29FaUJDbUxGXzlsZ2Jrc0F4Q3Z2d0JTaEtDbk54QW5QR2JxaDVLOTNWem9aTzZEbmVxeEtXUmNaVmhmTE1DU3Y3UGIxUmVwck9qUENxU3RyTzg3OUl1d3VLSTlvWUdtN09nVTRDTQ?oc=5",
+   "categoria": "Precios"
+  },
+  {
+   "fecha": "2026-12-07",
+   "titulo": "UTE duplicará capacidad de carga de vehículos eléctricos en departamentos costeros",
+   "resumen": "",
+   "fuente": "GUB.UY",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQRWQ5VG9YRVhCd0RRb29JTlFyQVc5OUtfMEljR1pHaWFsNm0wWmJpTW1LUmxya3Jfd1FZekpveEZWeFFid2t0eUVLeUZrWXRaM3FaYVNqWmpoemdvWWI2aUZXckdyeldrdG92ZGJjZDRTb1Vwb3pkMm84NUUxMG1wMkxwMnZTX2xxRy1HdEFlbFR5Z2NLTUtTejM1SlBpRU9nQkxDd1RYT1N3TUNXOWwzdG5yT1duSnQzRElPQ2FxeXE5WkxB?oc=5",
+   "categoria": "Carga"
+  },
+  {
+   "fecha": "2026-12-07",
+   "titulo": "UTE y CUTCSA habilitan 20 nuevos puntos de carga para vehículos eléctricos particulares en Montevideo",
+   "resumen": "",
+   "fuente": "Debate Uruguay",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOOUNWQ2puTDhsQUFXV1BpYUsxeTlpTG1uZS1hc2hLUHdrU2FKc2d1UXZhVE0zcm9Od3VxdEVieExjTE5MVWpWbWdNR19Ldlo4R2dUM240SmpvQjV0dnRrY0JfWERMbmktMllZMVEycklkWFkyTW9TZWtuTWZYc1k1c0dzcFpQVWdUem81dFJpakpfeXRyS0Iyay1LeUdWejJscWNsR1JCajIxdmE1UlpVb3FMNTdUTnI1eXJrS3Vud0Z0QzVRYUFJVVJtdEhFdzVhcW5tczE3RmNma0ZreERTbHFpOENpR1JkYkNkSkZR?oc=5",
+   "categoria": "Carga"
+  },
+  {
+   "fecha": "2026-12-07",
+   "titulo": "UTE duplicará puntos de carga de vehículos eléctricos en departamentos costeros",
+   "resumen": "",
+   "fuente": "Caras y Caretas",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPUFVoZVBqcW5ldU9vWFVGdkVEMndjQ1VIRkdXc3g1TDhsNU9ING1nWjA4SUlYS002a204aThFeUVOVlVJNjJGdG9ZaTRORVJBS1JMMFBpb1NZVTAwVnNMb2VVaHpOZXF1c0J1QVI4TGFkc040RkJpRTZrWHpkVUlRRkNuWlg2UW54dm9GWGtOaHJZVlJqdXU4Y09IX2ZZSVMtSkt3VWtWUUlxaEFFU3A1UWFJRDk5aFlMSmpyZdIBwgFBVV95cUxOTTV3SVBoc0ppUWk3OF9JSnR4eGdhU1BCRS01RU1BcHhlUTJ5dmxtaGJ5a05VeE5YdUlLSW5vaVpUX09lVURZSFhXTHFpdDNBV3lhaHU5LXd0TDBXVW01RWVRUzlQVUhDNksxYmcxVUtlT2tLd25yVk1xVW03N0hEV0hDdWxwRTZ0eGlNb2lNeFVjaVJIOUV5YUd4RjBpSmtRVFVPSy1EaGhQOXlQaWJ2aUU2Z2p4djNSWUZENG5zeWhZQQ?oc=5",
+   "categoria": "Carga"
+  },
+  {
+   "fecha": "2026-12-07",
+   "titulo": "UTE ampliará la red de cargadores de vehículos eléctricos en Canelones, Maldonado y Rocha",
+   "resumen": "",
+   "fuente": "Portal Medios Públicos",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxORU9iWEdYNVdCLUNTRkttZ1o2aWZteFN3cHZKckhQay1nSjd4Yl9yU0VQd0N3bEFYWERaZEU5UHdHRTF1SzNxTVlkSDd2LWFOYjM3a0kxcEw3aktuT0Y4X01TMndiRFRNN2pSZjhudU8wQ3p4OTRsUlBMX2NyV3l3T0ZyOWw0ZjZZb2xpd1IxR1RJMzBRVEF3ZDlzUWx3RTNjZXV2cEFzY3UzajNoNEYybmVTR0VOZw?oc=5",
+   "categoria": "Carga"
+  },
+  {
+   "fecha": "2026-12-07",
+   "titulo": "Diputado Garlo (vehículos eléctricos): UTE instalará 8 nuevas estaciones de carga.",
+   "resumen": "",
+   "fuente": "Cadena del Mar",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUktVV3Q1RkNBNFo0WGExalJXNXpqcWFPUW1WM0s2V0p1MUdWU01URVRSemE2bmtIM1I5V3dFRmlacnVPSTkwSzFuaUJKZmJCMFF5ZldpdXI0ckVOMWIzVEFWVW5CM3NxR2VsRWhMLTQ2T2x5NF82ajFoMDM3QWl1Ty1heGFBcUFRSGJCQ1RsTmNiOUozcVJsQ0pYWWN0dHVJSkcydGVLbll5M0J3eWx2SEZMejc?oc=5",
+   "categoria": "Carga"
+  },
+  {
+   "fecha": "2026-12-07",
+   "titulo": "UTE y CUTCSA amplían las opciones de carga para vehículos eléctricos en Montevideo",
+   "resumen": "",
+   "fuente": "GUB.UY",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOUnN4Z1FSQzZrZVJfSjRWcmxpWGhCV3d5dDd1YWEzUzlJNEpiWVpoLTlTNS1waGI1UmlLR2JLcmVtZW5GNzk1RWFkTlBDSzA4Vjc5VlBqLVVWRzFMNUZVT2k5Ri1SdFM3ZUpBcElnUE9kRVAybWRCQk9OUHBIdkhkMkppQmhjek1iSDRaYzBXZnFsblJQbU1NRGJwaFNTaVdPU09XanB4UjRWTUtvNVFtZmlGTWhraGdpT1NJazNBd19aYzd1eVNzQzM2SEZpd0tpMlJhbXpQT0hQWFdnRl9kRXp3?oc=5",
+   "categoria": "Carga"
+  },
+  {
+   "fecha": "2026-12-07",
+   "titulo": "Cutcsa habilitará 20 puntos de carga para vehículos eléctricos particulares desde el 2 de enero",
+   "resumen": "",
+   "fuente": "Telenoche",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQRHM0Umc0SW5fTVRBeFZVSHFrRXNhV1o4cDNQQ1RkX3hzcHFJLTJzcHlhWXBZZlZXbzUyLVpFYy1KMnpqU1cyLWtxMDljYlptS3FBeUxmUy1VRGhIYzluUkxiVEk4b2hTbXUwV0VEbzhhVVJTcXZnazNJSmZwbE5SLVpDNDhJblhEdFlfVndoTDM1aUVkZnlpU0prd1Jwb3NNS2wtUG1OWnpCcHV4ZTVpeFl2dWRJclBSYzFCRHo3SmRpY29mTXfSAcsBQVVfeXFMUHNYMVpRLWEyQlp6Q3FRS3NjQlg0Y014UEpuOWFHSXdrTEcxNHRiLXlIVWs3QVdVbENPS2RKWFhKOVJ4OExQRFE1b3YyYzVBWWpPU1RoQUYtQVNtZXFoNC1lc1FxRDVkYk9sVEJTQ1FmUFJFTnIzVnh6N21yUWJRWnVReTM2eGVfWXRVQUpWdi1vRkxwYWE4bDVCUXl0NVc4N0RWcDR0a2ZSYWs4c2FpQkIzZkMyOXRZV3JUVndFWnR5ZmlHOW4tc29CTHc?oc=5",
+   "categoria": "Carga"
+  },
+  {
+   "fecha": "2026-12-07",
+   "titulo": "Cutcsa firmó un convenio con UTE para incorporar 20 cargadores eléctricos en su planta de Villa Española",
+   "resumen": "",
+   "fuente": "Radio Monte Carlo CX20 AM930",
+   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOMkVKTlQ3ZF81dWp2YjNLc21xQnNUcjRua0IydWJIUThybEEyTGw3QWVaY2dwOTRIT0lmUGRsWmNKMl9yeVRoMHFXNWx2U2cxbi1WejJuTVQ5X2NsUEoxamJmSnA3czQ4NTRZcjFkVWxEQ2kwMmQ4R2F3aWh0T2RVTE9ZbkV0UkF5RUI5NjZ3dTBxYTlTSEVrVkRpT2JNYzZKbVFEM01oLUlzaTVVNXJ3SG94S3I3anlyQTJZc1U0bUpBUmFHbmdmd3R3RTMtVU9hc3RqSzFSbE9UMHRwLUU5bWtRM1lvdktSVnJBX1BJTU9oVldE?oc=5",
+   "categoria": "Carga"
+  },
+  {
+   "fecha": "2026-12-07",
+   "titulo": "Nuevos puntos de carga para vehículos eléctricos: vecinos podrán acceder desde enero",
+   "resumen": "",
+   "fuente": "Montevideo Portal",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOWUdPMjg2Rzc1TlVIYmpCMmFlWWV5LTV2cVFQZXROaUhxN2szcDZVZ1pwckotcEowdHFVMGJ6YjNuaG1rNXBKWmhZVDd4NVluYmdPTzhqd0lLeUwxaHNjQ1l5eDJVcjZGb2hDV3RkbENFVUZldnpTMXkzbEc5WFpKMUJCUG84eWhmclNrSVNqZTJicHd1RndxcXlBdW9yMUlSenFTM3ZKZTlGbGJhX2JONmU5QzMtYzJfSUt0SUtPSGVYcEFSdlg5SHZlS1dlQU5MaGM4ai1zdUVHTHVB0gGAAkFVX3lxTFBLNjdwMGM1WDQ2VC1fNmJLZl9xVkQyZWthYUNIQmh1S3FaaTRMY1p1THQ1TnhndXk0TDFNY1l3V2FwQjY2STFuMDNreldSaDZZckU4U1J5TndSUE4tR3IxZzJPUkt5aDU4NXJWRFVROHVQMXpkSEZNUVFWSXl4dWVRVzhBV3NSTVN1UzQtM0NBa0pEWVd1dWFJMllNTk5jUEhCMG5kUGxoUTc3TWxUUmFaRF81dTFwbEtCRHMzVi1JT2x2V3VRVjZ1WnVMMjI4ZlpzajFtRFhfOXFvSFZHeURtbUZwdjJPNExzYkszcmVOcktZbU1yTk52UFFyME9LQmo?oc=5",
+   "categoria": "Carga"
+  },
+  {
+   "fecha": "2026-12-07",
+   "titulo": "Vehículos eléctricos de particulares podrán cargarse en la planta Añón de Cutcsa",
+   "resumen": "",
+   "fuente": "Durazno Digital",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOUHFQdHhhdkZGZFdZVXNXS3lVaDBNS04xejJwT2lPSFBqZmhjQlNwemZQWDdsVjE4RFlNZ2Y3Y3M1eVdJalJkMW5HVk9jZDRRQkhCY1VpSFVXb0s5U1pBVFdZT0FrQkhQTHZxUTRETmZLek5aaHFlbktCMkFEdXlVTGg5alNiUQ?oc=5",
+   "categoria": "Carga"
+  },
+  {
+   "fecha": "2026-12-07",
+   "titulo": "Vehículos eléctricos podrán cargarse en la planta Añón de Cutcsa",
+   "resumen": "",
+   "fuente": "Revista CERO",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPU2xaRno0aE1hQ3pLNmJKMXVyeFZVa2hqUFBHMGk3M3BTVGtEX3FLWm9admJjZElsTUx3cGFBQjNqS3lDUE9mV0VVQTJKN3gwd1hNUHZzeHZ0VkxBdzdFb2dZVzNEZ1pDQ0lIUnA1a1lHcHBObXZJMXIxNm1kWGp6eVVqLW5sREd2d0FycnZ2OFBQeHhn?oc=5",
+   "categoria": "Carga"
+  },
+  {
+   "fecha": "2026-12-07",
+   "titulo": "UTE duplicará capacidad de carga eléctrica en Maldonado para el verano",
+   "resumen": "",
+   "fuente": "Revista CERO",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOOGNuWDNlN3VkcmxueFBHVGhQdDU4angzNlczbWFOVE1JRFRhejRzRE8xT05aOVJ5bDRyR29qanZGbzNYZW84YlVGdDhOd0xrbVNZQ2VNWm1WWXA2RTNxNTNxZnpCanpXYzB6LWVNeTRKUk84bU4yRjNxNm9MRjdqQUM4MmF4cGdNQjVIblNLbDNsZw?oc=5",
+   "categoria": "Carga"
+  },
+  {
+   "fecha": "2026-12-07",
+   "titulo": "Confirman instalación de ocho nuevos puntos de carga para vehículos eléctricos en Maldonado, incluidos Piriápolis y Pan de Azúcar",
+   "resumen": "",
+   "fuente": "Semanario La Prensa",
+   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOUGgtMzhwSEZlQTRzNHVxZGtNc0lETWJtSHBOdkZtWHNNZVBfMEFxVENpR1NoWDYtQjdFc0NIZ1Z6RFhoRS0tdUxnQVFLMlJpNEZLUXNZSVQ2NG5jbGdabUJmZWZ1TDdlaGplNVpfTlVnaWNWN2hVTXZxNC1DTkwyY0JnRHg0ci13Z0FhN2tpU2hmWFFOcmFQVEtqclhjRjZJSTVZMFhWNkZOSFVUQ0FQYU5kcEE0aEoxbU1taUhPRHBISjU0emdQVkRjOW5FelI5bFBvUXo3X2hNTzdveWVYejhxV0xSSm9keHo3VmJnVTU?oc=5",
+   "categoria": "Carga"
+  },
   {
    "fecha": "2026-12-06",
    "titulo": "El negocio de los cargadores para vehículos eléctricos, UTE como “juez y parte” y el déficit en el verano",
@@ -456,193 +640,49 @@
    "fuente": "Autoblog Uruguay",
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5VVVpXODMycGRFT0NXRDJYR1FrUmVMZ0dkd3M2N05KY0sxLVpHOGtMYU0zVzNrb1IySE1oUHU2RWszWVhIVkRjYkFoblZkSWxuOWM1Z0hXMDM5YmMzVEE1b3otdEd6LTQ?oc=5",
    "categoria": "Normativa"
-  },
-  {
-   "fecha": "2026-11-18",
-   "titulo": "Tesla busca conductores en Uruguay para calibrar su sistema Full Self-Driving (Supervisado)",
-   "resumen": "",
-   "fuente": "Autoblog Uruguay",
-   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE94SjJuY1UxVHF1a211dE1aNG03bHYwWm5nQkp0dHdObnJnM1NJZVVfMC1tLU4xOTU5a1BPSzRrVXhYd19Qdmt6VV9n?oc=5",
-   "categoria": "General"
-  },
-  {
-   "fecha": "2026-11-18",
-   "titulo": "Una falla informática en UTE expuso un riesgo para las estaciones que suman cargadores eléctricos",
-   "resumen": "",
-   "fuente": "Surtidores LATAM",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPQWdKaE5GUlZVc2FLckcxeHVPVHEwbm9MaTZqckVOUDFVclE4SU5acEF3cUJCNTR4djZIbXdNdENVbjhmaktfdWliWElwUTFFbHp4NW5fYW9zMFRQRVptaEpoZGtmemxURHFDNGhtOHZlbzJ0VG85cTZOVl9GX0hMbG13cFh2RTBYa3d2VXFkQ0s?oc=5",
-   "categoria": "Carga"
-  },
-  {
-   "fecha": "2026-11-17",
-   "titulo": "Boom de autos eléctricos: se vendieron 78 cero kilómetro por día en los primeros diez meses de 2026",
-   "resumen": "",
-   "fuente": "El Observador",
-   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNOGcxSF9fdFdJV1huN29nb1JfZ0tWNWwxQ1UtaDI4MDRia3FBTDUzeU04cEYyZHBOQXpIbEJodHNmTHFTSmd4OFNjQWktdU5xQ1daSEQxS2hOa0pqV3FleFpLSmxQTDRLTllveFlMNGdmOUFtVnd5OTFJMW80R1N2bjN1ZllJN1FwRldKbUx6UFpxblNVQldRc2dDR1FfcURJTF8waTdoNmFET2loT3Z6eWNvVzBLaWhXTk1fYU5JUzJmOUJVM01VZWlRM0hEMkpmaVVaOEZvcVZrTTd4ZTQ0?oc=5",
-   "categoria": "Mercado"
-  },
-  {
-   "fecha": "2026-11-17",
-   "titulo": "Tesla confirmó cuándo comenzará a vender sus autos eléctricos en Argentina: qué modelos llegan y cuánto costarían",
-   "resumen": "",
-   "fuente": "RoadShow",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQeC1ERFpnVzNlbjRVQ2NXUXVwdWU5WlBLbG92ZC01X0VEdDh4TnlQQV81cTRNbGRYajlnU3kxb3FEMmNhUTdlRENYSXotMFFyNnZYTTJTdThXVld5R2NhTnJVM0x3emY3bXdOVjJMUTQ3SFVDcnNsakZkTi1ELWF6LVpEdVk5LWxEQUUyRjZRRGVxb05YelNER290UWNfOTcyUDZsa2NMNXZOQVBoZTFISEF1OFBRVUE2NE9qa21yRm1VdTdyWkRXQ1NJVnJ5bWtxTVNRbG5CYWo?oc=5",
-   "categoria": "General"
-  },
-  {
-   "fecha": "2026-11-17",
-   "titulo": "La llegada de un nuevo embarque de autos Tesla reafirma la fortaleza el sector en el Uruguay",
-   "resumen": "",
-   "fuente": "Ambito",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPLWx5dHJvM0RSdzk3YU1VTUJNOXFvUmJfSHdNbUh0ZnJocEJhQ0VWMDJrM1l2NW04SWJPcm1lMnlNTmVPMmlUa3Y0Yzg1MkYyS1lqdlIwdldiTDZKTzRVQnpicU9VV3d3M3h6eGFEUDlIY2FnNnFUQnZ6aWtfQUJLSl9HY1NuS1kwQ2puUElYMTh1NEYwX0JSZVMwbGZ1Tm5BQ0RNTVV6YUh0ek15WWx0el9NNG9TQdIBuwFBVV95cUxOTmZiZWkyM3F4Q0lUTWdHMmRnWEdhakVuVWh4R3k2TnRnUWdXbGFGUDFoTFRrYVNLZFNWNGpmLVc0dWhMSXdJSVJMRk1CRlVQQllEVGViOFphYjBIanJhWWFYVFlKTUdKdDhWTjFiaFZMZzZvLUFrbDRXM0hOQWYwcUdmMjh0aURON0NBNkZKZ3ItRGt6SXJ3YW1oZG05UDRMakRkQ0RoR0N3S0RzYVRpc1VmdVRkSWUta1Jn?oc=5",
-   "categoria": "General"
-  },
-  {
-   "fecha": "2026-11-17",
-   "titulo": "Autos eléctricos desbordan el puerto: recibirá 73.000 vehículos durante el segundo semestre",
-   "resumen": "",
-   "fuente": "Caras y Caretas",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOYmU0VjJJd0VsaEZRN3NwUUFrY3dIbF9SQkxNSG5kYS1pYkVHQTc1QkJKTHhmSm1MOXUyc1FPcU1GOUpqaDRxY0R2dVJFODJGdFlGeW1fVk0tMGh2MXJzeGFEWnk1dWlybE93YWJuOThWTEpCZ2FsS1dlcVZYX3otcUVyYVQ2WkNsc1M2bHFmZUdnUnpBX3k1Y3Frc01jYVZ4cGFMUHRfNmxVTHhyT0xCbFpwcjIwbzJiSk85LUwxZUNTWlEzaE5PSUIwdnFGbXRD0gHQAUFVX3lxTE5iZTRWMkl3RWxoRlE3c3BRQWtjd0hsX1JCTE1IbmRhLWliRUdBNzVCQkpMeGZKbUw5dTJzUU9xTUY5SmpoNHFjRHZ1UkU4MkZ0WUZ5bV9WTS0waHYxcnN4YURaeTV1aXJsT3dhYm45OFZMSkJnYWxLV2VxVlhfei1xRXJhVDZaQ2xzUzZscWZlR2dSekFfeTVjcWtzTWNhVnhwYUxQdF82bFVMeHJPTEJsWnByMjBvMmJKTzktTDFlQ1NaUTNoTk9JQjB2cUZtdEM?oc=5",
-   "categoria": "Mercado"
-  },
-  {
-   "fecha": "2026-11-17",
-   "titulo": "Explota la comercialización de autos eléctricos: se vendieron más de 23500 cero quilómetro entre enero y octubre",
-   "resumen": "",
-   "fuente": "uy press",
-   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQWGpOSFJjajg2clNBOWJwTmZRVlhPWlZHcjQ0SnhHVjZmN0NnaHlpaHh6X3hPMC1oYlhOZ0NMbERidjhBNGxfZGpwUGMyYXZseFpIMlVYSFpSSW9TNDY0TFlwU2FRWWVGZFdsX1dTNVdfRWprWEZ3TU9ndVBRa0R1NUhVRmdCeTdoTV9TRmFDUTk4RkZTU2FPWFNuVDcydzlvcnplRV9PRm10VUV1cVNsRWJIZnU2UWdJVFQ0N3FSY3c2d0dTVi1oaUlXdmVmNjRDQ0dQdk9TaGZpUDVQc2xCem5OS2tEaE5B?oc=5",
-   "categoria": "Mercado"
-  },
-  {
-   "fecha": "2026-11-16",
-   "titulo": "Intendentes congelan patente 2027 para autos a combustión: ¿qué pasa con los eléctricos?",
-   "resumen": "",
-   "fuente": "Montevideo Portal",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQSEo0U2JDOVZpZ1hwbEdMVXNJbXpQUUIyMHJoeXR4Ylg0b3hIZU5XdlpFZFp1SkhTd1o4TTBDMTV0VTdLUy1MN0hXOU50YzFid1JmOUloWld2aXhwck5qWllmMGlGVlZLb2VhdW8ydllzc0Q5aFNpUG45QXFVcFVGWW5uZG1SVmlrQ3Jmc2hvZXJpTWJjenJFUnVOd2V6VFdTQ293V0pQLVRicjg5Y1U3eENDTnBwY3R0ZmhseVQ0QWNKa0F1VzJPODVqYUR1b1VU0gH0AUFVX3lxTFBxUXBmaWZZNE4wTElnQ2lidFZEUDY1TGRsYVVZRzk4NG5Hb25mRXJaSHVVUFEtLW9pcGtwby01SXdWdTBPd09DZzFhOHhUajNlUTNqMkVOLVNScGVhVHlQdUd4czZKNXlHd2MwMXFpUHZBcU03Z2MzT0tibGNLRkdTOVMtSngxSnNMM3Q4eUVrRmxCR21JX1gxbE54dE80SUdFWDhvOXVTT2h6Tm9iTzQyQmZmeVl5NFVnQjJwQWhHOUxLVFphTlNGX1VuY2ZSYnF2QXJjRDhkSmtiYW9UNmNZd2hLZE5YbHhueXJsZ1NTQ3VVQkw?oc=5",
-   "categoria": "Normativa"
-  },
-  {
-   "fecha": "2026-11-16",
-   "titulo": "Intendentes acordaron las patentes para 2027: sin ajustes para los vehículos a combustión y nuevas franjas para los eléctricos",
-   "resumen": "",
-   "fuente": "la diaria",
-   "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOaVRaaXJQYWF2YWVfdXFWdFd6cENFcUpPbXV4YlJfa2FNRkVjUmxFT2RyZUNCZE9hSHlMaG0xU1BEMVBjQVp1ZE9fMVRXMHpBX3NHTkpsLW9CMFpVUHVlcWU0WlUzSEVycGRqai1xTWh2MV8xUTV4RHVHT051aUJoNERZMjFOUFhJOVFPSDBxSk5HbUtnbDBIRk5fZEQwTFVFbWhJOGFzcnlXMGJvVlhZRG1pUEQ5R21ZZ3Vub0NoeFdpekMtdjl4dUJxZWU4emhENWs2QzB6bU5DZldRZHpYOHBkNmRoZ3REWk82ZW9IaS1vNzR3RnJuSVg1cjcyNXU2QS1tNUlvQdIBlwJBVV95cUxPZUpwUTVvZGh2ZGpCTkw1b2FKQmpFZXhyYXdmTjI4b1VwZzczc2VYTWQyZjBHcmRMUzdXM3ZNV0QxcFRzNXRxOVgwcC1odldnNHJtQnc4U0oxcDl3YTZVTVhQTEZNa01XRHdHYnRkZl91Rmt4eTdTQk11ekVaRU90Z1V1UFFhS0VkbHAxUzhjdG5SdGtYeUlFaXc2a2pLdmZnZGdBR2pVTDN6VEh5NDRJZUlYNll1RnE4NUlsdVRvcFg4V3VhVkdzSUlERkRVWlQxcE1SVGI5MDhPYWl6OUdQVjhWQ3BHVW5mUHg5OVF6YUpEejlJTUNPWHZvU2dwbUQ3MGRZVzYyXzVjVEZZdnktNFBlNWkwUFk?oc=5",
-   "categoria": "Normativa"
-  },
-  {
-   "fecha": "2026-11-16",
-   "titulo": "La llegada de autos eléctricos desborda el Puerto de Montevideo y obliga a abrir predios de emergencia",
-   "resumen": "",
-   "fuente": "Ambito",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQNTNiRXhaR2xOR04wSGwxMGtUcFc5d2hwY1FJNGQydm1XUHJJNXo2YjFUTXpNQmV4WHJJYndDTkk3OHIzbEF5OWlyOEF6QTRkUVlvWHlhS0VnUFVUU0ZOTXRQdWJPMWpTdXI0cnBpNGlwM29xaURzTGZhNWpaWWFvLUNPeGZLS3hnYkQ3b25idThHX1NrRDczY09BdVBmNERoTF9Vb0gyNjR5a3VVeGhkdzAyX2ZCNE05OFFObHh2TF9YbnJrNkR5RmlYb9IB0AFBVV95cUxONjdhV0lWWnQ3X2phT2dDNks1eFJ2VmQxOEhFZGF5THg3YjhwMGhkSFBHelNVMGI5X2dHa19lNXhOM0VLSjlCeVQ4NXFOdHVRVm1HNV91ZGstaVhSWHdXN0xuMjJaWTFqQWF2UHp0ZWFmakx6MktiYnV3YjR0QVMxOHAtdmhuUEt0Rkx4Vndybm9WYWdnRnZxZ1IxWlpJMTZ1aWxjV2NZV1JoRWxjQU82UEZPWndla2RoNDlkLTQ1aVpBbnJMbWQzclNvSUJPbWUx?oc=5",
-   "categoria": "Mercado"
-  },
-  {
-   "fecha": "2026-11-16",
-   "titulo": "Patente 2027: intendentes mantienen valores para autos a combustión y aumentarán los de eléctricos más caros",
-   "resumen": "",
-   "fuente": "EL PAÍS Uruguay",
-   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOZzBzYzZhcDJFcTVKRlJVSHpXUFkyc21iN0V4X295OEIxYmdnazRRTlJabXA1dml2NV9TZkREMVU5Mm0wLXRJNS1hMWQ3YTNBdVYtamNQcHNzVi1xZzJfZEVhNnhheHdkMS1VdWptVVRaSWROWlVLT3ktSlF0UWxZUmZlMWFmcjNxeUY2SHJfRkxxbE45R0kydWoyRy05R0ZjdGFLN2EwTE5vZ1EybF9BNE9taHQwQm1EU19UNDFwdzUzLU5Sb29NRjBOM3J6VTlsSkpXTy1GakM5Q1VFXy13OVkwaERockJTYUE?oc=5",
-   "categoria": "Normativa"
-  },
-  {
-   "fecha": "2026-11-16",
-   "titulo": "Tesla desembarca en Argentina: acuerdo con YPF, proyecto para un mega data center en la Patagonia y competencia feroz con China",
-   "resumen": "",
-   "fuente": "diariolavanguardia.com",
-   "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNSURNeUVQRlFaMGwtN00wcVlRaVhzZTdkc2lpR3lwZERGZjUwdHJKVDJJN0JieTJGMlpjX1JNdmFud2M1cVo4OXhMcHhUaTBBNG85dktWREdaUzc2ZUR4aTRSLVRwemNBdk5XVHkxcTUzLVJDM2lwWV80ZHJVb2hBUVl5TDRaU003d3NndnAzNm1YY0loOFc0elVsc0xxRGJlU1B4OFllc0NZZ1AyWWVxRkJGQVlQY3pwckV6XzlsSVRfY2dPR1dGcTF5SzlNbjNQbzdvVU1WNHJheV9tOVVXT0Y3eTJWWHcxWktUaWFqYTRGUTUzUU1IdmVGa1QzUTB4dDUwbEw3QlRiQQ?oc=5",
-   "categoria": "General"
-  },
-  {
-   "fecha": "2026-11-15",
-   "titulo": "Una falla tecnológica paralizó la red de carga para vehículos eléctricos de UTE en todo el país",
-   "resumen": "",
-   "fuente": "El Telégrafo",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQZXU4bXdjSWtEOUc2cXhLQWx2TzhtM2t2UEZxTUgyZ1JWTm5UcVJLMnBJQ25tamI2a3BvdzJ2TWFFamdfYkxPUWUyZXY0d0hHNU55WjVCSE9vR3hEQ0lNZjlZQnRlX2hVNkFKa3NfZ0h6N3hqcGpfM3VkNmdLSFloYVlzNzNzLWwtNHgwdm1GMFNIbUxRX0VKYUxoODlCdXVkOENmeWtDQmpRRUJtUzJlR2d1eGpfYTF3Ylplb1ROd2ZuSUFQeWgwbmQxZmM?oc=5",
-   "categoria": "Carga"
-  },
-  {
-   "fecha": "2026-11-15",
-   "titulo": "Falla en sistema de UTE dejó fuera de servicio cargadores para vehículos eléctricos en todo el país",
-   "resumen": "",
-   "fuente": "San José Ahora",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQNnBkOHVUSjZtd0h3N1R5UGtZLTBMbnhEcW5ULXJmRGlfQVRXODVuVFBWZndyZjBVd3ZBVDY5MnFhcklRZVprcTcyc2FPUy1CdlV5LXhZNGx5b0RVY0dfOFpuVUpMTlpHOVdoSWQtYklKWGFsc2VZWDZwVV92RWVGUDEweDZfUFNZNFFNdjVCcEJwZ04yYU8xOXRuYmRETWJsMmZBS2VQaU1FcHpNT3VheGNIVXBGV3k3dmRWUFIydHk1cHBxT0V1anAtdjBKcE9vVERNYnFR?oc=5",
-   "categoria": "Carga"
-  },
-  {
-   "fecha": "2026-11-14",
-   "titulo": "Una falla informática dejó fuera de servicio los cargadores eléctricos de UTE en todo Uruguay",
-   "resumen": "",
-   "fuente": "Ambito",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPWXRJdFNmSDJ3UjYtLTB4N0JKR1NJNC1uRUZBY0ljSEhqT0h2emN3LWpzSzZWcjJ4bEJudDd1NHdYVUs3d2lRMWQwVHlWb3VNbFpaVGdwX1lVSFRNQ08ySGZMM3k2aURjbVhFNF9HZ3VaVWIxSEZkUjh4cWFjUEZYcHgwT1BiTUJRWk4xZVNYNkRLRFZNODl2SnFFOUtXNU91R0ktNW1Dcm05bHJKeEpsWWhrYjJOTEnSAbwBQVVfeXFMUFg2SVVZRW0yTTNPRGhDWlFMdnBFeF9QWERicEN4THhxUkZydFJTbTRyUWpPR2EtWW51NFFNajJVUE5iZnJqblhmSmxoMlVHTU52RV9mQTZCVkJFbUZfUnBfVTlTWkt2ZUJKX2E1UlVLYkhYNS0zUXNFRUR6ZW5WT3BxQkRQbUdWMmhvbjdwSjVCdGExb2hTczdmblpJZjh2alY1M2hCZFhzcVV1aFNzajlSSDJ5QmtIMVdiOF8?oc=5",
-   "categoria": "Carga"
-  },
-  {
-   "fecha": "2026-11-14",
-   "titulo": "Comprar un Tesla en Argentina: desde cuándo se podrán encargar lo autos eléctricos de Elon Musk y qué modelos llegarán al país",
-   "resumen": "",
-   "fuente": "Infobae",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxONkptMkdURDhseTFRcEVWc3JWWUloQ1VDclJoaGx0NHVDdEFGeGxUUXB1VlFmS29QMDRuMzZvZGd3MUpwQUE2YzR2MkY3V1Uwb3dvWVRKVmtYOW80YkU2MEtqemhjQzZXNTUxUThNa3Mxb19lQ2xacjdPMFc5YzhQeXVTYTItaXZURzdaNDB2Vk8ydklZVlBZMWJYVmo1ZnMwZTZNZVgyUndjT0FncG9MUmlSU2U5N3NKSjU2VkQ4Q0ZmZ9IB3AFBVV95cUxNZjVyLTk5STNGVW1seG5QUVdWQUNSWWZjM0w4TEkyT1EtTlJvSjViMGR2Zk1ObTFiTmljMGRiMU5jTDBTY0cxWEJSeDFlZndjQ004Nk9vTWNjYV93dlFNSFNsRnVFcWw5R1kzZHZhOEpkd1czY0V6M1UzYkRHNUl0ZTgxYm5fWGh1eDlDaC1vUlhNVXU0TGZaYUxGdE05eXlIYnJvcDZpb1VGNlE5LUpFV1ljYXc2dlpCQ1FjMmVIUXF2SHU0V01YWUNDTkI1eGxiSWI3cmt0bDl2bEpW?oc=5",
-   "categoria": "General"
-  },
-  {
-   "fecha": "2026-11-14",
-   "titulo": "Falla informática afectó red de cargadores eléctricos de UTE en el país",
-   "resumen": "",
-   "fuente": "Uruguay Al Día",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYVRZa2tQVlgxMkotZF85TXh4a3dBLVlLekZ3cmxrVG1OMzJpby0xMURwT2U4QnNfRWthY0hfbGRqRHBGbk5lam4wem1fUzdLWjhpODNTN0lfdEJUeEpyU3N3b3oxTlpSRXdYWEJIQkhIYVVSaXUtdGg4YXpsVGd4X3djNHZhV01BeDN5cW5Ldlc0b19EaUJma3BoUHBpZnNXeWc?oc=5",
-   "categoria": "Carga"
-  },
-  {
-   "fecha": "2026-11-14",
-   "titulo": "Una falla afectó a casi todos los puntos de carga del país para vehículos eléctricos",
-   "resumen": "",
-   "fuente": "Montevideo Portal",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOUlRJamFkLTQ2QWNxeDAtWmpIWnF1cVRaYUVtTS10X2J4LVZ5enF2WDZPcC04djN5T0pVc2xLYngzaEY1ZlRmMFlZdHZCdHhFbmZlVWtEdTl3WUE3T1lOZFR3MVNOdmdPTEFvLUdHaGM5am5WT3pEVG1vRDZCa2UzQWhUV0g2UmVyNzh1X2lqRzR4a3hfc2IwT2xCSWRjX2ZycmdVN1RiR2JqV29zTmhXa0N4RWRMSGpDSHNyeWctMTVnZVFpOTJ4MEhGaG3SAfABQVVfeXFMT2w3Q3BsS0o4cmctVjhtZXNhSnZXNnZzYzNZN0FrOFFjRDdQUW9iODJ3ZUh6T2xocnJueXZveDAzYVZlXzVINUVkd0dhTTMxS3o5dTMwQlBxN1N0SmRGNFhEdzBFY3VPbUdFWGpjSmlzOVJNNThjMUo2UGlPMjFhOC1GWVVZb0tLQ2NDNGNKUlpoemp1cHlLVjUwOVhRSFBlbGJqUDZjZ1hrVGRDVnU4QXQxLUpSb0ltWFdxYzNFVDI3R29lR3NXc2ktTXZuaEY5ZWJSLWpXeW9KNGJhSkd1dlA5RGxYM2hCMXA4VDdPSGVn?oc=5",
-   "categoria": "Carga"
-  },
-  {
-   "fecha": "2026-11-14",
-   "titulo": "Falla provocó caída temporal de la red de cargadores para vehículos eléctricos: el comunicado de UTE",
-   "resumen": "",
-   "fuente": "EL PAÍS Uruguay",
-   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOaklzbDdLdGFsSFZEdW5NaGROVlYxVlRwMmkzTEd5dkJvS0laUVQ3MXA1Y1NGaGd6di1rZzRSaGFraXZKSXFmQ3F2c0FCSlM0NnVad3VqYldSSV93cEhabWtqeTZUcm1JQlpMNzFXNlNrOGVZWG9XWE1ocGVBTkZSUTNhZGtOM1FYMDdJMHgzb0dlaHR4Z3I1QlY3RXFTR3M1QTloMVVLZWMxT0JFcjNwRUhHNjFqR3p6MDEydXFQWWVKVUlPRFNFV1Q1LWxlYmRkYUVDWS1TczB2QkNTVEdQZw?oc=5",
-   "categoria": "Carga"
-  },
-  {
-   "fecha": "2026-11-14",
-   "titulo": "Movilidad eléctrica (Uruguay): Cayó el sistema de carga de UTE y se registran fallas en casi todo el país.",
-   "resumen": "",
-   "fuente": "Cadena del Mar",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQbzJPb0RYVHZWSThpTEd5RXlFNk53SWRORWpaN1hHX095VUV5UHZzZFJWanNtLTUtaVB3NHZRZnhnLUlES3UwSVR0Y1dUXzJLTTBoLTNFYWowSXAzbVdwRlZHUURoN0FKcDJkQkdHeUlSOTVTdHU2VDJGcXZNaE5oa3FONGhzVGx6U2NsdEtlODRxeHFWRnBUREVEOTlBbTZEOHNTeHRXMkZjc1BWazBHZ2VhVjY1Z1k0UHZPeGgyZDhmb29yMnYyMUN0alBzR2pfWHdJZDdyZDQ?oc=5",
-   "categoria": "Carga"
-  },
-  {
-   "fecha": "2026-11-14",
-   "titulo": "Una actualización de Windows afectó la red de cargadores eléctricos de UTE - Carmelo Portal",
-   "resumen": "",
-   "fuente": "Carmelo Portal",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPandKeU9Na1FUVURxbTNOM3R1LW15dk5KNThYSWlpbGVDeTNUSWxhZ1FtM001RU9KcUxoTkR2X0dpZUhabFZHM05ta3FzLUtxRWxJTldUUDA1ZXVNdjVHeXlEY2UwRm1GaXBfTGp0VVFGRXBzbFpPSlhCTUNCbnVrb0pSdFRCbVJfazdPSTJVckRETWh4WXNubzdsYzV6NHhmalZDMTh3QlE0SjZzNW5TaDAySWQzUdIBtgFBVV95cUxPandKeU9Na1FUVURxbTNOM3R1LW15dk5KNThYSWlpbGVDeTNUSWxhZ1FtM001RU9KcUxoTkR2X0dpZUhabFZHM05ta3FzLUtxRWxJTldUUDA1ZXVNdjVHeXlEY2UwRm1GaXBfTGp0VVFGRXBzbFpPSlhCTUNCbnVrb0pSdFRCbVJfazdPSTJVckRETWh4WXNubzdsYzV6NHhmalZDMTh3QlE0SjZzNW5TaDAySWQzUQ?oc=5",
-   "categoria": "Carga"
-  },
-  {
-   "fecha": "2026-11-14",
-   "titulo": "Movilidad eléctrica (Uruguay): Se restableció el sistema de UTE y la red de cargadores volvió a operar con normalidad.",
-   "resumen": "",
-   "fuente": "Cadena del Mar",
-   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNcGFRcHdibWtnQldrcTEtLV9FTFFFMmlmUlFrd0V6M2pkTXBJMDNFcWYzUS1tbmxPRFk2Q3AzUmt1RS16bHgzV0M3RHNEWEREcEdYNndSUDFUdC00cnd1Y19rclRtNzFLTHJLeE01bWVMaHF5b1ZHX2xRQm54M0RlRWVPdGI5enNxTTJWVmFOcEJxUEI0RmwtdV9iYXRPZ040ZnVjYTYwX0NHd29YaWloVnVtUVVyalFwVGVCR0cwUUYzQm8zM051RkZHc0h6WGZBTHRXeGtzcjA2NkR3Qm9MN0hQYW1hVEtq?oc=5",
-   "categoria": "Carga"
-  },
-  {
-   "fecha": "2026-11-14",
-   "titulo": "Llega Tesla: cuándo se podrán pedir los modelos confirmados y ¿hay precios?",
-   "resumen": "",
-   "fuente": "Auto Test",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPYkdwYVM2VERsOTlzRmpobVk2TjdnNl9pVUc3bzNCYndWY280ZXRTYXFiM3dWbnBLVXNrQWppc1k5R0h1em9hVnpqVDIzVnJPQ0R5OHlKampxWEV1cGdrdm1sTlpVaUg2YWQ3aThYbm9ibWVsYl9hRmw5VDU1bjlibmU3Nmsxc3AtZHkySVpEYWs5Ni1mN3g3dVlOUVRQaXZvd09PNnMtX0JQZw?oc=5",
-   "categoria": "Precios"
   }
  ],
  "internacional": [
+  {
+   "fecha": "2026-12-08",
+   "titulo": "US solar just hit 300 GW. It could double in five years.",
+   "resumen": "",
+   "fuente": "Electrek",
+   "url": "https://electrek.co/2026/12/07/us-solar-just-hit-300-gw-it-could-double-in-five-years/",
+   "categoria": "General"
+  },
+  {
+   "fecha": "2026-12-08",
+   "titulo": "VW Developed EV Tech For China. Its Electric Golf Could Use It Too",
+   "resumen": "",
+   "fuente": "InsideEVs",
+   "url": "https://insideevs.com/news/818048/vw-golf-ev-china-tech/",
+   "categoria": "General"
+  },
+  {
+   "fecha": "2026-12-08",
+   "titulo": "The 2027 BMW i3 Costs Less Than A Comparable Gas-Powered 3 Series",
+   "resumen": "",
+   "fuente": "InsideEVs",
+   "url": "https://insideevs.com/news/818050/bmw-i3-electric-cheaper-comparable-3-series/",
+   "categoria": "General"
+  },
+  {
+   "fecha": "2026-12-08",
+   "titulo": "This Tesla Tuner Wants To Give The Cybertruck Portal Axles",
+   "resumen": "",
+   "fuente": "InsideEVs",
+   "url": "https://insideevs.com/news/818035/tesla-cybertruck-portal-axles-unplugged-performance/",
+   "categoria": "General"
+  },
+  {
+   "fecha": "2026-12-08",
+   "titulo": "‘Operation Clear-Cut’: Works Council hits back at Audi’s cost-cutting drive",
+   "resumen": "",
+   "fuente": "electrive",
+   "url": "https://www.electrive.com/2026/12/08/operation-clear-cut-works-council-hits-back-at-audis-cost-cutting-drive/",
+   "categoria": "General"
+  },
   {
    "fecha": "2026-12-07",
    "titulo": "New GM patent extends winter range by using brakes to heat the cabin",
@@ -681,6 +721,246 @@
    "resumen": "",
    "fuente": "electrive",
    "url": "https://www.electrive.com/2026/12/07/eu-commission-seeks-to-avoid-brexit-tariffs-on-evs/",
+   "categoria": "General"
+  },
+  {
+   "fecha": "2026-12-07",
+   "titulo": "Britain backs 12 big batteries and a pumped hydro comeback",
+   "resumen": "",
+   "fuente": "Electrek",
+   "url": "https://electrek.co/2026/12/07/britain-backs-12-big-batteries-and-a-pumped-hydro-comeback/",
+   "categoria": "General"
+  },
+  {
+   "fecha": "2026-12-07",
+   "titulo": "BMW is ditching the iX for something much better",
+   "resumen": "",
+   "fuente": "Electrek",
+   "url": "https://electrek.co/2026/12/07/bmw-ditching-ix-for-something-much-better/",
+   "categoria": "General"
+  },
+  {
+   "fecha": "2026-12-07",
+   "titulo": "House votes this week on 15-year ban on Chinese cars, even US-built ones",
+   "resumen": "",
+   "fuente": "Electrek",
+   "url": "https://electrek.co/2026/12/07/house-vote-chinese-car-ban-connected-vehicle-security-act/",
+   "categoria": "General"
+  },
+  {
+   "fecha": "2026-12-07",
+   "titulo": "BYD proves its Flash Charging tech is a game-changer, even with a frozen EV at -22°F [Video]",
+   "resumen": "",
+   "fuente": "Electrek",
+   "url": "https://electrek.co/2026/12/07/byd-proves-flash-charging-game-changer-22-f-video/",
+   "categoria": "Carga"
+  },
+  {
+   "fecha": "2026-12-07",
+   "titulo": "Bluetti Christmas Sale: 900Wh Na(Sodium) power station exclusive $759, Aventon e-bikes from $1,699 for December, more",
+   "resumen": "",
+   "fuente": "Electrek",
+   "url": "https://electrek.co/2026/12/07/bluetti-christmas-sale-900wh-nasodium-power-station-aventon-e-bikes-holiday-sale-more/",
+   "categoria": "General"
+  },
+  {
+   "fecha": "2026-12-07",
+   "titulo": "These 10 EVs have had the biggest price cuts over the past year",
+   "resumen": "",
+   "fuente": "Electrek",
+   "url": "https://electrek.co/2026/12/07/10-evs-biggest-price-cuts-over-past-year/",
+   "categoria": "Precios"
+  },
+  {
+   "fecha": "2026-12-07",
+   "titulo": "BMW’s new i3 beats nearly every other EV with 468 miles of EPA range — except this one",
+   "resumen": "",
+   "fuente": "Electrek",
+   "url": "https://electrek.co/2026/12/07/bmw-i3-beats-nearly-every-other-ev-with-468-miles-of-epa-range/",
+   "categoria": "General"
+  },
+  {
+   "fecha": "2026-12-07",
+   "titulo": "Bad day for big oil as big EVs save Fortescue 500,000 gallons of diesel PER DAY",
+   "resumen": "",
+   "fuente": "Electrek",
+   "url": "https://electrek.co/2026/12/07/bad-day-for-big-oil-as-big-evs-save-fortescue-500000-gallons-of-diesel-per-day/",
+   "categoria": "General"
+  },
+  {
+   "fecha": "2026-12-07",
+   "titulo": "Tesla’s ‘Full Self-Driving’ goes viral in China after launch but for the wrong reasons",
+   "resumen": "",
+   "fuente": "Electrek",
+   "url": "https://electrek.co/2026/12/07/tesla-fsd-china-debut-pillars-red-lights-lawyers/",
+   "categoria": "Lanzamiento"
+  },
+  {
+   "fecha": "2026-12-07",
+   "titulo": "Volkswagen’s first EV on the SSP platform won’t be the Golf after all, but there’s more to it",
+   "resumen": "",
+   "fuente": "Electrek",
+   "url": "https://electrek.co/2026/12/07/volkswagens-first-ev-ssp-wont-be-golf-after-all/",
+   "categoria": "General"
+  },
+  {
+   "fecha": "2026-12-07",
+   "titulo": "Tesla (TSLA) stock crashes 10% as SpaceX merger talks collapse",
+   "resumen": "",
+   "fuente": "Electrek",
+   "url": "https://electrek.co/2026/12/07/tesla-tsla-stock-crashes-spacex-merger-talks-end/",
+   "categoria": "General"
+  },
+  {
+   "fecha": "2026-12-07",
+   "titulo": "Don’t miss out on Climate XChange’s huge EV giveaway in its 11th Annual Raffle",
+   "resumen": "",
+   "fuente": "Electrek",
+   "url": "https://electrek.co/2026/12/07/dont-miss-out-on-climate-xchanges-huge-ev-giveaway-in-its-11th-annual-raffle/",
+   "categoria": "General"
+  },
+  {
+   "fecha": "2026-12-07",
+   "titulo": "First Drive: Lucid’s 1070hp Gravity GT-S is a gorgeous supercar family hauler",
+   "resumen": "",
+   "fuente": "Electrek",
+   "url": "https://electrek.co/2026/12/07/first-drive-lucids-1070hp-gravity-gt-s-is-a-gorgeous-supercar-family-hauler/",
+   "categoria": "Test"
+  },
+  {
+   "fecha": "2026-12-07",
+   "titulo": "Chevrolet Bolt Maintenance Guide: What Needs Servicing And What Doesn’t",
+   "resumen": "",
+   "fuente": "InsideEVs",
+   "url": "https://insideevs.com/news/816881/chevrolet-bolt-maintenance-guide/",
+   "categoria": "General"
+  },
+  {
+   "fecha": "2026-12-07",
+   "titulo": "Tesla And SpaceX Aren't Merging After All",
+   "resumen": "",
+   "fuente": "InsideEVs",
+   "url": "https://insideevs.com/news/817998/tesla-spacex-merger-dead-sec/",
+   "categoria": "General"
+  },
+  {
+   "fecha": "2026-12-07",
+   "titulo": "The First Three Years Of Owning An EV Can Be Expensive For One Big Reason: Study",
+   "resumen": "",
+   "fuente": "InsideEVs",
+   "url": "https://insideevs.com/news/817993/ev-resale-data-study-germany/",
+   "categoria": "General"
+  },
+  {
+   "fecha": "2026-12-07",
+   "titulo": "GM Thinks Heat From EV Brakes Could Boost Winter Range",
+   "resumen": "",
+   "fuente": "InsideEVs",
+   "url": "https://insideevs.com/news/817983/gm-ev-brake-heat-recovery/",
+   "categoria": "General"
+  },
+  {
+   "fecha": "2026-12-07",
+   "titulo": "Honda integrates four charging networks into app ahead of first Indian EV launch",
+   "resumen": "",
+   "fuente": "electrive",
+   "url": "https://www.electrive.com/2026/12/07/honda-integrates-four-charging-networks-into-app-ahead-of-first-indian-ev-launch/",
+   "categoria": "Carga"
+  },
+  {
+   "fecha": "2026-12-07",
+   "titulo": "NIO significantly boosts sales and revenue as it approaches profitability",
+   "resumen": "",
+   "fuente": "electrive",
+   "url": "https://www.electrive.com/2026/12/07/nio-significantly-boosts-sales-and-revenue-as-it-approaches-profitability/",
+   "categoria": "Mercado"
+  },
+  {
+   "fecha": "2026-12-07",
+   "titulo": "Mini chief takes up seat on Porsche sales board",
+   "resumen": "",
+   "fuente": "electrive",
+   "url": "https://www.electrive.com/2026/12/07/mini-chief-takes-up-seat-on-porsche-sales-board/",
+   "categoria": "Mercado"
+  },
+  {
+   "fecha": "2026-12-07",
+   "titulo": "Electra introduces voice assistant for charging trip planning",
+   "resumen": "",
+   "fuente": "electrive",
+   "url": "https://www.electrive.com/2026/12/07/electra-introduces-voice-assistant-for-charging-trip-planning/",
+   "categoria": "Carga"
+  },
+  {
+   "fecha": "2026-12-07",
+   "titulo": "BMW iX apparently facing the end of production",
+   "resumen": "",
+   "fuente": "electrive",
+   "url": "https://www.electrive.com/2026/12/07/bmw-ix-apparently-facing-the-end-of-production/",
+   "categoria": "General"
+  },
+  {
+   "fecha": "2026-12-07",
+   "titulo": "Moya opens charging corridor for electric trucks in Poland",
+   "resumen": "",
+   "fuente": "electrive",
+   "url": "https://www.electrive.com/2026/12/07/moya-opens-charging-corridor-for-electric-trucks-in-poland/",
+   "categoria": "Carga"
+  },
+  {
+   "fecha": "2026-12-07",
+   "titulo": "Oxfordshire invests £8.8 in electric buses and fleet upgrades",
+   "resumen": "",
+   "fuente": "electrive",
+   "url": "https://www.electrive.com/2026/12/07/oxfordshire-invests-8-8-in-electric-buses-and-fleet-upgrades/",
+   "categoria": "General"
+  },
+  {
+   "fecha": "2026-12-07",
+   "titulo": "New funding rules for truck charging stations in France",
+   "resumen": "",
+   "fuente": "electrive",
+   "url": "https://www.electrive.com/2026/12/07/new-funding-rules-for-truck-charging-stations-in-france/",
+   "categoria": "Carga"
+  },
+  {
+   "fecha": "2026-12-07",
+   "titulo": "Châteauroux launches operation of autonomous electric shuttles",
+   "resumen": "",
+   "fuente": "electrive",
+   "url": "https://www.electrive.com/2026/12/07/chateauroux-launches-operation-of-autonomous-electric-shuttles/",
+   "categoria": "Lanzamiento"
+  },
+  {
+   "fecha": "2026-12-07",
+   "titulo": "PEM Motion advances fuel cell range extender for trucks",
+   "resumen": "",
+   "fuente": "electrive",
+   "url": "https://www.electrive.com/2026/12/07/pem-motion-advances-fuel-cell-range-extender-for-trucks/",
+   "categoria": "General"
+  },
+  {
+   "fecha": "2026-12-07",
+   "titulo": "Battery prices rise by five per cent in 2026",
+   "resumen": "",
+   "fuente": "electrive",
+   "url": "https://www.electrive.com/2026/12/07/battery-prices-rise-by-five-per-cent-in-2026/",
+   "categoria": "Precios"
+  },
+  {
+   "fecha": "2026-12-07",
+   "titulo": "Cyberattack on LG Energy Solution sees battery production grind to a halt",
+   "resumen": "",
+   "fuente": "electrive",
+   "url": "https://www.electrive.com/2026/12/07/cyberattack-on-lg-energy-solution-sees-battery-production-grind-to-a-halt/",
+   "categoria": "Batería"
+  },
+  {
+   "fecha": "2026-12-07",
+   "titulo": "Mercedes pledges billions to German plants",
+   "resumen": "",
+   "fuente": "electrive",
+   "url": "https://www.electrive.com/2026/12/07/mercedes-pledges-billions-to-german-plants/",
    "categoria": "General"
   },
   {
@@ -1001,286 +1281,6 @@
    "resumen": "",
    "fuente": "Electrek",
    "url": "https://electrek.co/2026/12/03/this-retro-electric-motorcycle-packs-65-mph-performance-into-a-lightweight-affordable-package/",
-   "categoria": "General"
-  },
-  {
-   "fecha": "2026-12-03",
-   "titulo": "The Slate Truck Is Getting An Optional Solar Tonneau Cover",
-   "resumen": "",
-   "fuente": "InsideEVs",
-   "url": "https://insideevs.com/news/817376/slate-truck-solar-tonneau-cover/",
-   "categoria": "General"
-  },
-  {
-   "fecha": "2026-12-03",
-   "titulo": "BMW And Mini Bring Native Apple Music Integration To Two Million Vehicles",
-   "resumen": "",
-   "fuente": "InsideEVs",
-   "url": "https://insideevs.com/news/817652/bmw-mini-native-apple-music-app/",
-   "categoria": "General"
-  },
-  {
-   "fecha": "2026-12-03",
-   "titulo": "Hyundai's New $2 Billion EV Factory Can Build 200,000 Cars Per Year",
-   "resumen": "",
-   "fuente": "InsideEVs",
-   "url": "https://insideevs.com/news/817632/hyundai-motor-new-ev-factory-ulsan-korea-output/",
-   "categoria": "General"
-  },
-  {
-   "fecha": "2026-12-03",
-   "titulo": "Ford’s BlueCruise Driving Assist System Hits 1 Billion Hands-Free Miles",
-   "resumen": "",
-   "fuente": "InsideEVs",
-   "url": "https://insideevs.com/news/817616/ford-bluecruise-1-billion-miles-hands-free/",
-   "categoria": "General"
-  },
-  {
-   "fecha": "2026-12-03",
-   "titulo": "Tesla Robotaxis Have Surpassed 10 Million Autonomous Miles",
-   "resumen": "",
-   "fuente": "InsideEVs",
-   "url": "https://insideevs.com/news/817581/tesla-robotaxi-10-million-miles/",
-   "categoria": "General"
-  },
-  {
-   "fecha": "2026-12-03",
-   "titulo": "Milence brings new truck charging hubs online in France",
-   "resumen": "",
-   "fuente": "electrive",
-   "url": "https://www.electrive.com/2026/12/03/milence-brings-new-truck-charging-hubs-online-in-france/",
-   "categoria": "Carga"
-  },
-  {
-   "fecha": "2026-12-03",
-   "titulo": "IKEA and Maersk electrify container transport in Spain",
-   "resumen": "",
-   "fuente": "electrive",
-   "url": "https://www.electrive.com/2026/12/03/ikea-and-maersk-electrify-container-transport-in-spain/",
-   "categoria": "General"
-  },
-  {
-   "fecha": "2026-12-03",
-   "titulo": "MAN Germany chief: Strong service network key to competing with Chinese truck makers",
-   "resumen": "",
-   "fuente": "electrive",
-   "url": "https://www.electrive.com/2026/12/03/man-germany-chief-strong-service-network-key-to-competing-with-chinese-truck-makers/",
-   "categoria": "General"
-  },
-  {
-   "fecha": "2026-12-03",
-   "titulo": "Enphase’s Texas home battery pilot offers $2,100 in bill credits",
-   "resumen": "",
-   "fuente": "Electrek",
-   "url": "https://electrek.co/2026/12/03/enphase-texas-home-battery-pilot-offers-2100-in-bill-credits/",
-   "categoria": "Batería"
-  },
-  {
-   "fecha": "2026-12-03",
-   "titulo": "Toyota adds a $1,000 discount and 0% APR to its bigger bZ Woodland electric SUV",
-   "resumen": "",
-   "fuente": "Electrek",
-   "url": "https://electrek.co/2026/12/03/toyota-adds-1000-discount-0-apr-to-bigger-electric-suv/",
-   "categoria": "General"
-  },
-  {
-   "fecha": "2026-12-03",
-   "titulo": "Capital One is offering 25% back on an Electrify America charge",
-   "resumen": "",
-   "fuente": "Electrek",
-   "url": "https://electrek.co/2026/12/03/capital-one-is-offering-25-back-on-an-electrify-america-charge/",
-   "categoria": "General"
-  },
-  {
-   "fecha": "2026-12-03",
-   "titulo": "Musk promises Tesla HW3 owners a discount, not the self-driving they paid for",
-   "resumen": "",
-   "fuente": "Electrek",
-   "url": "https://electrek.co/2026/12/03/tesla-hw3-discount-musk-shareholder-meeting-fsd/",
-   "categoria": "General"
-  },
-  {
-   "fecha": "2026-12-03",
-   "titulo": "Chevy’s newest EV is an entry-level electric hatch called Joy [Images]",
-   "resumen": "",
-   "fuente": "Electrek",
-   "url": "https://electrek.co/2026/12/03/chevys-newest-ev-entry-level-hatch-called-joy-images/",
-   "categoria": "General"
-  },
-  {
-   "fecha": "2026-12-03",
-   "titulo": "Musk leaves door open to saving Tesla Cybertruck after pushback",
-   "resumen": "",
-   "fuente": "Electrek",
-   "url": "https://electrek.co/2026/12/03/musk-cybertruck-door-open-shareholder-meeting/",
-   "categoria": "General"
-  },
-  {
-   "fecha": "2026-12-03",
-   "titulo": "Tesla is losing its Fremont racism trial, and damages are uncapped",
-   "resumen": "",
-   "fuente": "Electrek",
-   "url": "https://electrek.co/2026/12/03/tesla-fremont-racism-trial-tentative-ruling-standard-operating-procedure/",
-   "categoria": "General"
-  },
-  {
-   "fecha": "2026-12-03",
-   "titulo": "Volvo cuts its cheapest EX90 for 2027, pushing prices over $81,000",
-   "resumen": "",
-   "fuente": "Electrek",
-   "url": "https://electrek.co/2026/12/03/volvo-cuts-cheapest-ex90-for-2027-pushing-prices-over-81000/",
-   "categoria": "Precios"
-  },
-  {
-   "fecha": "2026-12-03",
-   "titulo": "EcoFlow Cyber Week Sale offers 5kWh TITAN 5000 station at $3,039 low, Anker S4 4-cam kit + display $1,140 low, EGO, more",
-   "resumen": "",
-   "fuente": "Electrek",
-   "url": "https://electrek.co/2026/12/03/ecoflow-cyber-week-sale-titan-5000-station-anker-s4-4-cam-kit-display-ego-more/",
-   "categoria": "General"
-  },
-  {
-   "fecha": "2026-12-03",
-   "titulo": "BYD reaffirms Hungary EV factory, but production slips to 2027",
-   "resumen": "",
-   "fuente": "Electrek",
-   "url": "https://electrek.co/2026/12/03/byd-hungary-szeged-factory-slips-2027/",
-   "categoria": "General"
-  },
-  {
-   "fecha": "2026-12-03",
-   "titulo": "Ford wants to make hands-free driving cheaper, starting with the $30,000 Fathom EV pickup",
-   "resumen": "",
-   "fuente": "Electrek",
-   "url": "https://electrek.co/2026/12/03/ford-hands-free-driving-cheaper-starting-with-30000-fathom-ev-pickup/",
-   "categoria": "General"
-  },
-  {
-   "fecha": "2026-12-03",
-   "titulo": "Tesla reportedly kills AI4.5 chip, leaving cars with no next computer",
-   "resumen": "",
-   "fuente": "Electrek",
-   "url": "https://electrek.co/2026/12/03/tesla-ai4-5-chip-cancelled-no-next-car-computer/",
-   "categoria": "General"
-  },
-  {
-   "fecha": "2026-12-03",
-   "titulo": "Hyundai’s new ‘mother’ EV plant can build 200,000 EVs a year, starting with the Genesis GV90",
-   "resumen": "",
-   "fuente": "Electrek",
-   "url": "https://electrek.co/2026/12/03/hyundais-new-mother-ev-plant-can-build-200000-evs-a-year-starting-with-genesis-gv90/",
-   "categoria": "General"
-  },
-  {
-   "fecha": "2026-12-03",
-   "titulo": "Musk’s bitcoin bet at Tesla and SpaceX is starting to look like a bad idea",
-   "resumen": "",
-   "fuente": "Electrek",
-   "url": "https://electrek.co/2026/12/03/musk-bitcoin-tesla-spacex-crash-bad-idea/",
-   "categoria": "General"
-  },
-  {
-   "fecha": "2026-12-03",
-   "titulo": "America Is Getting Closer To Banning Chinese Cars Until At Least 2042",
-   "resumen": "",
-   "fuente": "InsideEVs",
-   "url": "https://insideevs.com/news/817701/chinese-car-ban-vote-us/",
-   "categoria": "General"
-  },
-  {
-   "fecha": "2026-12-03",
-   "titulo": "Tesla Will Sell 'A Few' Cybercabs This Month, Elon Musk Says",
-   "resumen": "",
-   "fuente": "InsideEVs",
-   "url": "https://insideevs.com/news/817725/tesla-cybercab-a-few-sales-this-month/",
-   "categoria": "General"
-  },
-  {
-   "fecha": "2026-12-03",
-   "titulo": "Toyota Could Walk Away From A Self-Driving Chip Its Suppliers Spent Millions Developing: Report",
-   "resumen": "",
-   "fuente": "InsideEVs",
-   "url": "https://insideevs.com/news/817702/toyota-ev-self-driving-chip/",
-   "categoria": "General"
-  },
-  {
-   "fecha": "2026-12-03",
-   "titulo": "Some Guy In Denver Has Been Egging Waymo's Robotaxis For Months",
-   "resumen": "",
-   "fuente": "InsideEVs",
-   "url": "https://insideevs.com/news/817680/waymo-eggs-denver-colorado-police/",
-   "categoria": "General"
-  },
-  {
-   "fecha": "2026-12-03",
-   "titulo": "How Much Range Does A 7-Year-Old EV Lose? Here’s What Owners Say",
-   "resumen": "",
-   "fuente": "InsideEVs",
-   "url": "https://insideevs.com/news/817700/used-ev-owners-range-loss/",
-   "categoria": "General"
-  },
-  {
-   "fecha": "2026-12-03",
-   "titulo": "Ford's Next-Generation Hands-Free System Could Take On Tesla FSD. It Starts With The Fathom",
-   "resumen": "",
-   "fuente": "InsideEVs",
-   "url": "https://insideevs.com/news/817587/ford-fathom-next-generation-hands-free-blue-cruise/",
-   "categoria": "General"
-  },
-  {
-   "fecha": "2026-12-03",
-   "titulo": "The Renault 5 EV Is Built In France. It May Not Count As ‘Made In Europe’",
-   "resumen": "",
-   "fuente": "InsideEVs",
-   "url": "https://insideevs.com/news/817667/eu-made-evs-new-rules/",
-   "categoria": "General"
-  },
-  {
-   "fecha": "2026-12-03",
-   "titulo": "Stellantis CEO elected as new ACEA president",
-   "resumen": "",
-   "fuente": "electrive",
-   "url": "https://www.electrive.com/2026/12/03/stellantis-ceo-elected-as-new-acea-president/",
-   "categoria": "General"
-  },
-  {
-   "fecha": "2026-12-03",
-   "titulo": "130 new EVs for New Mexico pay-per-mile fleet scheme",
-   "resumen": "",
-   "fuente": "electrive",
-   "url": "https://www.electrive.com/2026/12/03/130-new-evs-for-new-mexico-pay-per-mile-fleet-scheme/",
-   "categoria": "General"
-  },
-  {
-   "fecha": "2026-12-03",
-   "titulo": "Honda enters Indian electric car market with the Alpha EV",
-   "resumen": "",
-   "fuente": "electrive",
-   "url": "https://www.electrive.com/2026/12/03/honda-enters-indian-electric-car-market-with-the-alpha-ev/",
-   "categoria": "General"
-  },
-  {
-   "fecha": "2026-12-03",
-   "titulo": "MG IM5 test drive: 553 kW and 268 km/h for €58,990",
-   "resumen": "",
-   "fuente": "electrive",
-   "url": "https://www.electrive.com/2026/12/03/mg-im5-test-drive-553-kw-and-268-km-h-for-e58990/",
-   "categoria": "Test"
-  },
-  {
-   "fecha": "2026-12-03",
-   "titulo": "Kempower powers 68 fast chargers across new Quebec network",
-   "resumen": "",
-   "fuente": "electrive",
-   "url": "https://www.electrive.com/2026/12/03/kempower-powers-68-fast-chargers-across-new-quebec-network/",
-   "categoria": "Carga"
-  },
-  {
-   "fecha": "2026-12-03",
-   "titulo": "Zoomlion presents electric cranes and construction machinery",
-   "resumen": "",
-   "fuente": "electrive",
-   "url": "https://www.electrive.com/2026/12/03/zoomlion-presents-electric-cranes-and-construction-machinery/",
    "categoria": "General"
   }
  ]
