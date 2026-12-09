@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-08",
+ "actualizado": "2026-12-09",
  "uruguay": [
   {
    "fecha": "2026-12-04",
@@ -522,6 +522,14 @@
    "tipo": "Primer contacto"
   },
   {
+   "fecha": "2022-06-24",
+   "titulo": "Prueba: Audi RS e-tron GT quattro (93,4 kWh)",
+   "medio": "Autoblog",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVWJYcm1ET0dCMFBmcFFjbVctN01BVDBsVmE2WERSUkc0NnQ2bnVHSzFqeDV1ZzVpOE9JWWUyMWZCeDZCQ294Y0dkUFlHQU03TWFwTWxBT2M2Nkh1VVhRMlVlc1V0YVJWZk5qYXRIdFVFY2wxNjJnWmtCSEk3QTFTMFZkdFhEcm9k?oc=5",
+   "modelo_id": null,
+   "tipo": "Prueba"
+  },
+  {
    "fecha": "2022-03-09",
    "titulo": "Probamos al BYD New e2: tiempo de evolucionar",
    "medio": "Autoblog",
@@ -603,6 +611,24 @@
   }
  ],
  "internacional": [
+  {
+   "fecha": "2026-12-08",
+   "titulo": "Nissan Micra eléctrico a prueba: ha vuelto y mejor que nunca",
+   "medio": "www.movilidadelectrica.es",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQYmEwRkVKWWlxdDdTVHpVMHVBUHZoanZITXZCbGV4RHpuOXdMQ01vYnZpSkt4QVpQVEt3YnhUZTloaC1xOUxHVmFfZmVrWGRhVFB5MlRKLW5sYVJIRDBNb19Va2t0OVpjN0V6eVFISWc4ZnkwMy1ZNzl5cnpQbkFyQ28xa3lVc3RlblV1NzVXWWs0di1xVTd5ZEVmaHZYTHJtZEpaWQ?oc=5",
+   "modelo_id": null,
+   "tipo": "Prueba",
+   "pais": "España"
+  },
+  {
+   "fecha": "2026-12-08",
+   "titulo": "Prueba BYD Seal AWD, una berlina eléctrica para disfrutar al volante",
+   "medio": "El Economista",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNWFExNDFaTGhNVzZBdmh5bTJXeEVJS3VkRDN2RUpQNUhRRHJUb0dZMkJqWE1HbWg3SndWUmRIM29DaFNGUlNjdEJ2YkF0SXdKWWk3R0ZxNE5FeVJ1SlpJQjN4TnVmbG9kOHNhZ1NJVVZrUEVYZ3lGQy1hQnF1akk4UWcyamU0OGR1eEd2Z2lXZUxmbTFOMXNzZVM1a2s3QVlvTm82Mi1heW5IS0xuQ1dJMF8tTG5qNXN3dlo0dFlHWUh2d1hhN0xucjlB0gG0AUFVX3lxTE1DNmhKMEY0YTRiVVIxS2hqQ25SMjRGakt4OWlERzFHd3hyd0VxWGllYzVEXzZZR2w1aWhUUW12WUxIcjJ5ZzBDaldYNDdCMFpHcENJT0w4WHMtbTI3ZkVTSmcwQklDTUJQTG5xaENoY3JpZDNEVHNhbmE1TlRUekhLLUJvbTJ3OFNNS1NPUHdiT2t2emkzQzc3ei1paTUxQWdsd2sxc3plYjc0bVlVRW42Tkxrbg?oc=5",
+   "modelo_id": "byd-seal-awd",
+   "tipo": "Prueba",
+   "pais": "España"
+  },
   {
    "fecha": "2026-12-05",
    "titulo": "Prueba: ¿Merece este Ford Mustang eléctrico llamarse así? ¿Y encima California Special?",
