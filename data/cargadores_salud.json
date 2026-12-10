@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-09",
+ "fecha": "2026-12-10",
  "estado_fuentes": {
   "UTE": "ok",
   "Mapa interoperable de operadores": "ok",
@@ -8,11 +8,11 @@
  },
  "por_fuente": {
   "UTE": 222,
-  "Mapa interoperable de operadores": 115,
+  "Mapa interoperable de operadores": 116,
   "Open Charge Map": 8
  },
  "por_operador": {
-  "UTE": 235,
+  "UTE": 236,
   "eOne": 34,
   "Eve Move": 21,
   "DMC Mobility": 18,
@@ -29,7 +29,9 @@
   "E.M.U.S.": 1,
   "NES Charge": 1
  },
- "sin_ver": [],
+ "sin_ver": [
+  "Rocha - Oficina de Turismo"
+ ],
  "problemas": [
   "Redes del mapa interoperable sin nombre asignado: 28, 35 (completar agents/fuentes/redes_interop.json)."
  ],
@@ -158,6 +160,11 @@
    "fecha": "2026-12-09",
    "total": 345,
    "puntos": 936
+  },
+  {
+   "fecha": "2026-12-10",
+   "total": 346,
+   "puntos": 945
   }
  ]
 }
