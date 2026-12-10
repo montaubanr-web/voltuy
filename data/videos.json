@@ -1,7 +1,19 @@
 {
- "actualizado": "2026-12-07",
+ "actualizado": "2026-12-10",
  "nota": "Videos de YouTube (YouTube Data API). Se muestran con atribución y enlace; los datos se renuevan o borran a los 30 días.",
  "uruguay": [
+  {
+   "id": "cIXBnBvI4OI",
+   "url": "https://www.youtube.com/watch?v=cIXBnBvI4OI",
+   "titulo": "Uruguay's Electric Turn: 70% EVs & Hybrids by 2026! ⚡🚗 #shorts",
+   "canal": "Clean Titans",
+   "fecha": "2026-12-09",
+   "miniatura": "https://i.ytimg.com/vi/cIXBnBvI4OI/mqdefault.jpg",
+   "resumen": "Uruguay is becoming the top destination for electric vehicles in Latin America.",
+   "modelo_id": null,
+   "obtenido": "2026-12-10",
+   "vistas": 27
+  },
   {
    "id": "Wan7p6C6HQo",
    "url": "https://www.youtube.com/watch?v=Wan7p6C6HQo",
@@ -11,8 +23,8 @@
    "miniatura": "https://i.ytimg.com/vi/Wan7p6C6HQo/mqdefault.jpg",
    "resumen": "Así fue la experiencia de recibir mi primer Tesla Model 3 en Uruguay.",
    "modelo_id": null,
-   "obtenido": "2026-12-07",
-   "vistas": 1976
+   "obtenido": "2026-12-10",
+   "vistas": 2080
   },
   {
    "id": "LTg7l9DPTgk",
@@ -23,8 +35,8 @@
    "miniatura": "https://i.ytimg.com/vi/LTg7l9DPTgk/mqdefault.jpg",
    "resumen": "En este video te mostramos cómo es viajar con auto de Buenos Aires a Colonia del Sacramento a bordo del China Zorrilla, ...",
    "modelo_id": null,
-   "obtenido": "2026-12-07",
-   "vistas": 9481
+   "obtenido": "2026-12-10",
+   "vistas": 36718
   },
   {
    "id": "Y_hUSjIqZNc",
@@ -35,8 +47,8 @@
    "miniatura": "https://i.ytimg.com/vi/Y_hUSjIqZNc/mqdefault.jpg",
    "resumen": "Cargar el auto en 5 minutos?",
    "modelo_id": null,
-   "obtenido": "2026-12-07",
-   "vistas": 246
+   "obtenido": "2026-12-10",
+   "vistas": 262
   },
   {
    "id": "l1WmVtc0hIc",
@@ -71,8 +83,8 @@
    "miniatura": "https://i.ytimg.com/vi/ZcZSsAxkKAI/mqdefault.jpg",
    "resumen": "Want a stat?",
    "modelo_id": null,
-   "obtenido": "2026-12-07",
-   "vistas": 401
+   "obtenido": "2026-12-10",
+   "vistas": 488
   },
   {
    "id": "Jg6rajscWnM",
@@ -133,18 +145,6 @@
    "modelo_id": null,
    "obtenido": "2026-12-07",
    "vistas": 229
-  },
-  {
-   "id": "IpBMpDG_QxA",
-   "url": "https://www.youtube.com/watch?v=IpBMpDG_QxA",
-   "titulo": "Chery Stockman Price Revealed: 469 hp Plug-In Ute Undercuts the BYD Shark 6",
-   "canal": "The Electric Viking",
-   "fecha": "2026-11-25",
-   "miniatura": "https://i.ytimg.com/vi/IpBMpDG_QxA/mqdefault.jpg",
-   "resumen": "The Chery Stockman starts at AU$53000 before on-road costs, undercutting the BYD Shark 6 at AU$58000.",
-   "modelo_id": null,
-   "obtenido": "2026-12-07",
-   "vistas": 17952
   }
  ],
  "internacional": [
@@ -161,16 +161,16 @@
    "vistas": 1917865
   },
   {
-   "id": "TLijnaf6gCs",
-   "url": "https://www.youtube.com/watch?v=TLijnaf6gCs",
-   "titulo": "Honda Alpha - Honda's EV is here! | First Look | Autocar India",
-   "canal": "Autocar India",
-   "fecha": "2026-12-02",
-   "miniatura": "https://i.ytimg.com/vi/TLijnaf6gCs/mqdefault.jpg",
-   "resumen": "The Honda Alpha electric SUV has made its global debut in India.",
-   "modelo_id": null,
-   "obtenido": "2026-12-03",
-   "vistas": 396205
+   "id": "aHqemlOoeMA",
+   "url": "https://www.youtube.com/watch?v=aHqemlOoeMA",
+   "titulo": "BYD Ti7 Review – BANNED in the EU, but is it better than a DEFENDER?",
+   "canal": "What Car?",
+   "fecha": "2026-12-07",
+   "miniatura": "https://i.ytimg.com/vi/aHqemlOoeMA/mqdefault.jpg",
+   "resumen": "The BYD Ti7 has been banned from sale in the EU after Land Rover claimed its a slavish imitation of the Defender but you can ...",
+   "modelo_id": "byd-han-gs-700-fwd",
+   "obtenido": "2026-12-10",
+   "vistas": 709286
   },
   {
    "id": "YjGeYoAOT-A",
@@ -181,32 +181,44 @@
    "miniatura": "https://i.ytimg.com/vi/YjGeYoAOT-A/mqdefault.jpg",
    "resumen": "The Tata Sierra EV is the only SUV in its segment that gives you both power and practicality QWD (Quad Wheel Drive) with a ...",
    "modelo_id": null,
-   "obtenido": "2026-12-07",
-   "vistas": 327259
+   "obtenido": "2026-12-10",
+   "vistas": 401376
   },
   {
-   "id": "JyqLcp6_P-U",
-   "url": "https://www.youtube.com/watch?v=JyqLcp6_P-U",
-   "titulo": "New Honda ALPHA EV 🔋Full Details - Mini Review ✅",
-   "canal": "sansCARi sumit",
-   "fecha": "2026-12-02",
-   "miniatura": "https://i.ytimg.com/vi/JyqLcp6_P-U/mqdefault.jpg",
-   "resumen": "sanscarisumit .",
+   "id": "m1wB2DVKxhg",
+   "url": "https://www.youtube.com/watch?v=m1wB2DVKxhg",
+   "titulo": "Tesla’s 2026 Shareholder Meeting: Every Major Reveal in 8 Minutes",
+   "canal": "CNET",
+   "fecha": "2026-12-03",
+   "miniatura": "https://i.ytimg.com/vi/m1wB2DVKxhg/mqdefault.jpg",
+   "resumen": "Catch up on everything revealed so far at Teslas 2026 annual shareholder meeting, including Elon Musk leaving the door open to ...",
    "modelo_id": null,
-   "obtenido": "2026-12-07",
-   "vistas": 305718
+   "obtenido": "2026-12-10",
+   "vistas": 329248
   },
   {
-   "id": "Vz2wtlVF6pw",
-   "url": "https://www.youtube.com/watch?v=Vz2wtlVF6pw",
-   "titulo": "VinFast VF5 review - Nexon EV rival from Vietnam | Drive | Autocar India",
-   "canal": "Autocar India",
-   "fecha": "2026-11-30",
-   "miniatura": "https://i.ytimg.com/vi/Vz2wtlVF6pw/mqdefault.jpg",
-   "resumen": "The VinFast VF5 is coming to India in the first half of 2027 to take on the Tata Nexon, Mahindra XUV 3XO EV and Kia Syros EV.",
+   "id": "v3ARZCwB3nA",
+   "url": "https://www.youtube.com/watch?v=v3ARZCwB3nA",
+   "titulo": "BYD Ti7 - Try NOT to want one.",
+   "canal": "Cars Uncovered ",
+   "fecha": "2026-12-07",
+   "miniatura": "https://i.ytimg.com/vi/v3ARZCwB3nA/mqdefault.jpg",
+   "resumen": "Lets go hotfoots it off to the studio for a sneak peek at BYDs first seven-seater in the UK, the ...",
    "modelo_id": null,
-   "obtenido": "2026-12-03",
-   "vistas": 236001
+   "obtenido": "2026-12-10",
+   "vistas": 310784
+  },
+  {
+   "id": "BkhYDEFnrns",
+   "url": "https://www.youtube.com/watch?v=BkhYDEFnrns",
+   "titulo": "Cheapest Luxury EV 😳 but how? | Mahindra XEV 9e STILUXE all details ",
+   "canal": "King Indian",
+   "fecha": "2026-12-08",
+   "miniatura": "https://i.ytimg.com/vi/BkhYDEFnrns/mqdefault.jpg",
+   "resumen": "Mahindra XEV 9e STILUXE is here, and this time Mahindra is bringing luxury electric SUV ownership within reach with BaaS ...",
+   "modelo_id": null,
+   "obtenido": "2026-12-10",
+   "vistas": 252952
   },
   {
    "id": "i1Ka2129-ek",
@@ -217,32 +229,20 @@
    "miniatura": "https://i.ytimg.com/vi/i1Ka2129-ek/mqdefault.jpg",
    "resumen": "Worlds Biggest Battery Pack in a Car!",
    "modelo_id": null,
-   "obtenido": "2026-12-07",
-   "vistas": 179315
+   "obtenido": "2026-12-10",
+   "vistas": 245093
   },
   {
-   "id": "aG2AHjKMyfI",
-   "url": "https://www.youtube.com/watch?v=aG2AHjKMyfI",
-   "titulo": "TESLA CYBERCAB // REVIEW by AutoTopNL",
-   "canal": "AutoTopNL",
-   "fecha": "2026-12-01",
-   "miniatura": "https://i.ytimg.com/vi/aG2AHjKMyfI/mqdefault.jpg",
-   "resumen": "GET Dragy or RaceBox 25Hz GPS performance box at our store: Measure your cars performance with ...",
+   "id": "1-SiY5tl5rs",
+   "url": "https://www.youtube.com/watch?v=1-SiY5tl5rs",
+   "titulo": "My EV home charging nightmare is FINALLY over!",
+   "canal": "Just Have a Think",
+   "fecha": "2026-12-06",
+   "miniatura": "https://i.ytimg.com/vi/1-SiY5tl5rs/mqdefault.jpg",
+   "resumen": "After two years owning an electric vehicle with no driveway to park it on, I can now FINALLY charge my car at home thanks to a ...",
    "modelo_id": null,
-   "obtenido": "2026-12-03",
-   "vistas": 177721
-  },
-  {
-   "id": "kaYXNXSY1vs",
-   "url": "https://www.youtube.com/watch?v=kaYXNXSY1vs",
-   "titulo": "BYD Atto 2 Owner's Review | Battery Range, Charging Cost & Features | PakWheels",
-   "canal": "PakWheels.com",
-   "fecha": "2026-12-01",
-   "miniatura": "https://i.ytimg.com/vi/kaYXNXSY1vs/mqdefault.jpg",
-   "resumen": "In this episode of PakWheels Owners Review, Suneel Munj reviews the BYD Atto 2 with owner Ali, exploring its real-world battery ...",
-   "modelo_id": null,
-   "obtenido": "2026-12-07",
-   "vistas": 150849
+   "obtenido": "2026-12-10",
+   "vistas": 189817
   }
  ]
 }
