@@ -1,6 +1,22 @@
 {
- "actualizado": "2026-12-10",
+ "actualizado": "2026-12-11",
  "uruguay": [
+  {
+   "fecha": "2026-12-11",
+   "titulo": "En Uruguay se vende un vehículo eléctrico cada 13 minutos: el nuevo récord y una propuesta para el Antel Arena",
+   "resumen": "",
+   "fuente": "EL PAÍS Uruguay",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNZl9BblN5NV9fdFdSQUwtUGdDdFFEXzUzOXFFNmZmYk9ROEVnYVVxLW5VWExtX2dvZmw5NV9rREt0YVdOSEpwYS1ZZ1BsT056WVJseEo0OTNocWdkcEJBcXBQUWk0cjZKOWNFcjBfZWJET053QnJwN2VFMU83SkIycnp6cW1td2kzM0FmMGZJSXhCekRyMnk3Vld0Z2tvZExBY1FiLV91YjI0LXF6MUprUVN4Nk9oN0FiSnBiOTR0UkprLU1aSzZyODI2MlY4ZGZSR3JLSzJxM2FLYUx3WkRFRXVRV1BxYkxw?oc=5",
+   "categoria": "Mercado"
+  },
+  {
+   "fecha": "2026-12-11",
+   "titulo": "UTE y Cutcsa firmaron un convenio con el objetivo de ampliar la red de carga de vehículos eléctricos",
+   "resumen": "",
+   "fuente": "Crónicas Económicas",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQRll3Y1FoUEd1eDhkVGVFVGRUcmw5VTRGY19iTEF1Wi16RG41aEtPdG53X3U2aTg0R3Rqc1pQMmhFc0dFeGlncEtxZG9LUFhON1BKb282bUh4NXllaWIzOUY5bGJUcHBrUDJyUThQbmtlYW9hUFE0Vk1TZ2pjUUZwOXA0bDRhb0NpWmg4TlBQbWcwMXdlV1hVRk9RYkxDUWpzUWFmZmxUQnNSajhRRDlSVXR4MkJNQklBcURFZUoyQzVicjN5UHRuTkVseWE0clkyLUVXSjJR?oc=5",
+   "categoria": "Carga"
+  },
   {
    "fecha": "2026-12-10",
    "titulo": "¿Es legal revender energía para cargar autos eléctricos? Lo que dice una app, la ley y la Ursea",
@@ -8,6 +24,14 @@
    "fuente": "El Observador",
    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPSnhSRFZXWkI1Wi1RVURXRjJkN1VwWFNnb3JPRnhCcURMcnVCWmkyaXcwOWRubHZzM09rcmJtT253SmpieHRmN2tyT29BSG5jek1FUFRmMnlFWDEwT2g2eTMxX0gwUEtTajFsWHhjWkwtczJkZFR1U1pPdUNua2w5aDh1MjNaVVdhU1VQWHd3eWFaM3lxTUFrRGpRbWxsRHY5bWE0ZktKdXlPZzlXV2lnZndTeEdhSUxYdGM4T1pVLUFnNjRHWk5DcXRfWlRmcW5QSjR1SVVUZ2NkMGQ5OHlVSXpza9IB6AFBVV95cUxPYmloTkgwRU1tbzB0b25LMmE3NVZaWkwzVDNqUUFaMGQycEhfbnllVVFrZzFKSF9aWDhPVmJudjlqbWFXaXYwN3RyeG9PSGxPYmc1elFwbDZMQzdSTmZMb1k4NEZLeXdVbEhaZi1UX3JYT3ZWNVRvYjNHNmJIb1lDT08waVYya0trZjB5aURqQ1lkcG95OGkwWUl6NFlZcjVDejlIUTB6X21IN3Q1eDRwZjB2d0dDVm81clNRbVNKTy1hWTZzVjJydHpMOXFDcGRkR0lzc29Sb3VuNDNoSnBPOW5CLXJsN2N2?oc=5",
    "categoria": "Normativa"
+  },
+  {
+   "fecha": "2026-12-10",
+   "titulo": "UTE inaugura tres nuevos puntos de carga para vehículos eléctricos en el este: dónde estarán ubicados",
+   "resumen": "",
+   "fuente": "EL PAÍS Uruguay",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNWFQwbFFHWko1a3RMVk5PUmNtT3ZZUURWUzk1N1RWaEJueEdUQ3JidXdudEF2Q0R5b2o3cVpLTDJ0emU2VUdSNjlWSGhjLXpXY3dBX2lrVGdseHVNLUptOWFVWHotWUdDUVMzWER1WHJLaGpjWW90RWlBeDRZRTIwVWp2WHViZ250ek5FN2l3SEhMU3hfZ0pfQzZNREc5MzRJRFltNWRkRkRHMFFXMWlIakc1X3NvbTdGRGliSHRabXd1RUlKdG5xaTdDaFMzeVNqRy03c0xFYXZHMDVYbkI5YkxB?oc=5",
+   "categoria": "Carga"
   },
   {
    "fecha": "2026-12-09",
@@ -616,33 +640,57 @@
    "fuente": "Caras y Caretas",
    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdG5yQnljdFBKOG83YzRiZEdGWlpFLXN4NFMxaGR0ZjExV0dRS1FFdDlFajZNeVQwY2xxTFdrMVNKZEdoYkN5OWNCNW1XVWllOW5mNGhuTUVFY1FreERwbExQWjVfQTlNNzltTkU1aWdtLTNqQ3ZVN25naUttQWIwcWNNLW1Xemtla2t2U1dRRV8tZzRpeHFXNko1cjBKZGhmd2ZncGpnVy1kNUZQdURnR0lKZVRFNWtMTlHSAb8BQVVfeXFMTkgxbmQxUGF6ZUUxQ3VSVnZ4ZXgwR05wcTFqaVl6ckE2RnpMTW84dklzOV9pc0tULXVKVHZEYlVRaFdRLVhoUHVBWW5GTmJHM2xJVXZNSC1tdzc4aXFCakNBTEVtLXFqaUZCR1VUcWpEbVY0R3BZeDdxbGVSaEJZdGFxRVJYQXNiTG04Y2RmTXl1N3d4V2dfSURBSFgxU0YtMUpaUThWVG9FbHNsUnlQOWdUTnhNU283dHN3OERkNFk?oc=5",
    "categoria": "General"
-  },
-  {
-   "fecha": "2026-11-21",
-   "titulo": "Enchufes para vehículos eléctricos y el depósito de garantía para nuevos medidores, en la agenda de la Cooperativa y el Centro de Comercio",
-   "resumen": "",
-   "fuente": "Elentrerios",
-   "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPTUlVbnVkenAwMnhmNFUxWEVyWEZVRFYxY3R3bjdLY0ZaU0dTZF9TbTJkYTM1S1JFNXdQUjl2SHlYVnNlSXRFWERNb2FGdGh1TWZXaG5xNUNnTVNGdm05QzdoLW9HeVNMbkFJakM3NXE0bHZzaUpkYmY3b3NQUnQxTXN3eE1uZmo0Tkd2aTl1Vk81TDM4Y2FETGRvOGN2TzdNcXVxdmlEMFRhYlI0VHdnRW5PWFhLdzZMOWN0WDQwazZuNkNtbEx0YWIydXNOS0YtQlY1MW9Ub2hpLUJaa2UzRThCbVBqcko5MTk4Mk9ldXJOVTJHVDBJNU9ua3NjQVdSelFQZ1F0ODB5S0p6?oc=5",
-   "categoria": "General"
-  },
-  {
-   "fecha": "2026-11-20",
-   "titulo": "UTE ofrece una tarifa que permite ahorrar hasta 80% en el consumo de electricidad: cómo funciona",
-   "resumen": "",
-   "fuente": "El Observador",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQV1FJSVlRbWhYaF8yTC0tVWxyZVFKT2hBaVRxVUlCVFVaYm93TDVaTkZqMHdtUW40NE54ZE9sQ1JTZHBVa0MxNFhyYWZPU2U5LWtGM2tZSFZqYldHTmYyQWh4b0hmblVHLWFvdFNHeDdtZXVGQ2pWX0hzTXhaUHpZSENJejZWejhuQjdwZ3pRNVJKeUx0OTlQUkZTUmdHeUxDcEthcmZSVk9wZ2ZsUDJwS2xtSnd0SG1LSGxpdElwS0RrZWZWdXfSAcsBQVVfeXFMTVVZcFpPN29jeEVQcnZoRWlNSEdmRlJndXprZnFJa1dFb0ZLTnB4Qy1SdlR4VG12VF9FV29LTFBiRHR0MWFTRXh2MXBZaTNDQVpKc0pMbjc0SmxXcVBNNEZaeHNCTEJxX2FudG9XQlBkOWVVanRVX1Nwb0hKTEFvMVFBYWwxckRhSWRZUmZjMFpoeUx5UmpUOXZzSENwTWVDRWlXdXF6NGY5MDNEcHpwOElUdnJWNVZOTDNzUGt2Y05FaEVNbENSU1ZVT1E?oc=5",
-   "categoria": "General"
-  },
-  {
-   "fecha": "2026-11-20",
-   "titulo": "Unos 4.000 Tesla en cuatro meses: lo que pasó en Uruguay anticipa lo que viene en la Argentina",
-   "resumen": "",
-   "fuente": "Forbes Argentina",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWEt4QVBLU2lYOGY3a2QzQ0dnVk9pSnZiZmJtUEVLMkpaZ3Y1MDdfd1RmdzNubXVRMmthZFcxRjlveXhOOUZmVnduWTJrRGM1NURBRlJ5dl9VMUJsQVJ6QzJUblJ3T2pFSDE0bVJ1VG1ISldOYkdFNGw0bTlzWG9iOHBBQ2o1MkNMUTFYRUZKTENjZzJnV19JNHliX0xXclo5bS1mZlFkazVIeG5COXpBRkZVTkx4UmE0cDhGdmlR0gHDAUFVX3lxTE5Oc25BRjRYOElSZGFlMWhDaEoxUGlmcnBMZHlDenNBakQ5ZHNrOWpHaE9hSEtRLW5oNDJrR19WNGFzSC1NUE44QW0xRzhzNWNKY184d2t6b1ZpYU05WWtHWGZJdkFlbWkyWUYtTEotR3hhdmkwOGZ5OVhlcGstTXJ2ZTl4OEh0akJISzJsN2xldFZGRGlnTXhuZW1zMDVsdnBBa0JUN2ZUYmdlLUZvWm56SGFoZjdBQThWR09paUktbnVuaw?oc=5",
-   "categoria": "General"
   }
  ],
  "internacional": [
+  {
+   "fecha": "2026-12-11",
+   "titulo": "Tesla Launches Driverless Cybercab Rides In Miami",
+   "resumen": "",
+   "fuente": "InsideEVs",
+   "url": "https://insideevs.com/news/818487/tesla-cybercab-robotaxi-miami-launch/",
+   "categoria": "Lanzamiento"
+  },
+  {
+   "fecha": "2026-12-11",
+   "titulo": "The Most Expensive Tesla Model Y Just Got Even More Expensive",
+   "resumen": "",
+   "fuente": "InsideEVs",
+   "url": "https://insideevs.com/news/818478/tesla-model-y-l-price-increase/",
+   "categoria": "General"
+  },
+  {
+   "fecha": "2026-12-11",
+   "titulo": "Tesla’s Best Argument For FSD Is How Everybody Else Drives",
+   "resumen": "",
+   "fuente": "InsideEVs",
+   "url": "https://insideevs.com/news/818469/tesla-fsd-compilation-video-europe/",
+   "categoria": "General"
+  },
+  {
+   "fecha": "2026-12-11",
+   "titulo": "The Most Powerful Skoda Kodiaq Ever Is A Plug-In Hybrid That Can Fast-Charge",
+   "resumen": "",
+   "fuente": "InsideEVs",
+   "url": "https://insideevs.com/news/818457/skoda-kodiaq-plug-in-hybrid-most-powerful/",
+   "categoria": "General"
+  },
+  {
+   "fecha": "2026-12-11",
+   "titulo": "Electric motorcycle manufacturer LiveWire files for bankruptcy",
+   "resumen": "",
+   "fuente": "electrive",
+   "url": "https://www.electrive.com/2026/12/11/electric-motorcycle-manufacturer-livewire-files-for-bankruptcy/",
+   "categoria": "General"
+  },
+  {
+   "fecha": "2026-12-11",
+   "titulo": "China: record 2 million BEVs and PHEVs sold in a single month",
+   "resumen": "",
+   "fuente": "electrive",
+   "url": "https://www.electrive.com/2026/12/11/china-record-2-million-bevs-and-phevs-sold-in-a-single-month/",
+   "categoria": "Mercado"
+  },
   {
    "fecha": "2026-12-10",
    "titulo": "Global EV sales hit a 2026 high as plug-in hybrids stumble",
@@ -681,6 +729,246 @@
    "resumen": "",
    "fuente": "electrive",
    "url": "https://www.electrive.com/2026/12/10/daimler-truck-concludes-practical-trials-of-genh2-hydrogen-truck/",
+   "categoria": "General"
+  },
+  {
+   "fecha": "2026-12-10",
+   "titulo": "US wind power jumped 9.4% – here’s what to expect in 2027",
+   "resumen": "",
+   "fuente": "Electrek",
+   "url": "https://electrek.co/2026/12/10/us-wind-power-jumped-9-4-percent-what-to-expect-in-2027/",
+   "categoria": "General"
+  },
+  {
+   "fecha": "2026-12-10",
+   "titulo": "BYD is overhauling the Dolphin with ‘cutting-edge’ technology",
+   "resumen": "",
+   "fuente": "Electrek",
+   "url": "https://electrek.co/2026/12/10/byd-overhauling-dolphin-with-cutting-edge-technology/",
+   "categoria": "General"
+  },
+  {
+   "fecha": "2026-12-10",
+   "titulo": "This new no-defrost heat pump can heat down to −31F (−35C)",
+   "resumen": "",
+   "fuente": "Electrek",
+   "url": "https://electrek.co/2026/12/10/this-new-no-defrost-heat-pump-can-heat-down-to-%e2%88%9231f-%e2%88%9235c/",
+   "categoria": "General"
+  },
+  {
+   "fecha": "2026-12-10",
+   "titulo": "BMW’s new i3 is getting a wagon sibling — Here’s an early look",
+   "resumen": "",
+   "fuente": "Electrek",
+   "url": "https://electrek.co/2026/12/10/bmws-new-i3-getting-wagon-sibling-early-look/",
+   "categoria": "General"
+  },
+  {
+   "fecha": "2026-12-10",
+   "titulo": "Banning Chinese EVs won’t save US auto, merely hasten its demise",
+   "resumen": "",
+   "fuente": "Electrek",
+   "url": "https://electrek.co/2026/12/10/house-passes-bill-to-make-cars-more-expensive-hasten-us-autos-demise/",
+   "categoria": "General"
+  },
+  {
+   "fecha": "2026-12-10",
+   "titulo": "Heybike offers up to $858 Christmas e-bike savings + exclusive lows from $799, Anker SoloCam E42 4K solar camera/kits, more",
+   "resumen": "",
+   "fuente": "Electrek",
+   "url": "https://electrek.co/2026/12/10/heybike-christmas-sale-e-bike-anker-solocam-e42-4k-solar-camera-more/",
+   "categoria": "General"
+  },
+  {
+   "fecha": "2026-12-10",
+   "titulo": "BYD launches its controversial ‘Defender clone’ in the UK at a cheaper price",
+   "resumen": "",
+   "fuente": "Electrek",
+   "url": "https://electrek.co/2026/12/10/byd-launches-controversial-defender-clone-cheaper-price-uk/",
+   "categoria": "Precios"
+  },
+  {
+   "fecha": "2026-12-10",
+   "titulo": "Tesla loses California robotaxi secrecy fight, but the rules don’t even apply to it yet",
+   "resumen": "",
+   "fuente": "Electrek",
+   "url": "https://electrek.co/2026/12/10/tesla-loses-california-robotaxi-secrecy-fight-cpuc/",
+   "categoria": "General"
+  },
+  {
+   "fecha": "2026-12-10",
+   "titulo": "This luxury brand isn’t giving up on its lower-priced models — they are just going electric",
+   "resumen": "",
+   "fuente": "Electrek",
+   "url": "https://electrek.co/2026/12/10/luxury-brand-isnt-giving-up-on-lower-priced-evs/",
+   "categoria": "Precios"
+  },
+  {
+   "fecha": "2026-12-10",
+   "titulo": "Meet the Geely E5, the first affordable Chinese EV coming to Canada in 2027",
+   "resumen": "",
+   "fuente": "Electrek",
+   "url": "https://electrek.co/2026/12/10/geely-e5-canada-2027-affordable-chinese-ev/",
+   "categoria": "General"
+  },
+  {
+   "fecha": "2026-12-10",
+   "titulo": "Even Elon Musk’s SpaceX wouldn’t pay up for Tesla (TSLA) stock",
+   "resumen": "",
+   "fuente": "Electrek",
+   "url": "https://electrek.co/2026/12/10/elon-musk-spacex-wouldnt-pay-up-tesla-tsla-stock/",
+   "categoria": "General"
+  },
+  {
+   "fecha": "2026-12-10",
+   "titulo": "Renault to sell Geely, Zeekr, and Lynk & Co cars in Brazil, Korea, Argentina",
+   "resumen": "",
+   "fuente": "Electrek",
+   "url": "https://electrek.co/2026/12/10/renault-geely-zeekr-lynk-co-distribution-brazil-korea-argentina/",
+   "categoria": "General"
+  },
+  {
+   "fecha": "2026-12-10",
+   "titulo": "Harley-Davidson’s electric motorcycle company LiveWire just filed for bankruptcy, but there’s more",
+   "resumen": "",
+   "fuente": "Electrek",
+   "url": "https://electrek.co/2026/12/10/harley-davidsons-electric-motorcycle-company-livewire-just-filed-for-bankruptcy-but-theres-more/",
+   "categoria": "General"
+  },
+  {
+   "fecha": "2026-12-10",
+   "titulo": "Uber EV drivers can now fast-charge without leaving the app",
+   "resumen": "",
+   "fuente": "Electrek",
+   "url": "https://electrek.co/2026/12/10/uber-ev-drivers-can-now-fast-charge-without-leaving-the-app/",
+   "categoria": "General"
+  },
+  {
+   "fecha": "2026-12-10",
+   "titulo": "Uber Is Putting EV Charging Features Right In Its Driver App",
+   "resumen": "",
+   "fuente": "InsideEVs",
+   "url": "https://insideevs.com/news/818424/uber-electric-ea-partnership-discount/",
+   "categoria": "Carga"
+  },
+  {
+   "fecha": "2026-12-10",
+   "titulo": "Chinese Auto Giant Geely Picks E5 SUV for Canadian Debut",
+   "resumen": "",
+   "fuente": "InsideEVs",
+   "url": "https://insideevs.com/news/818387/geely-e5-canada-launch-2027/",
+   "categoria": "Lanzamiento"
+  },
+  {
+   "fecha": "2026-12-10",
+   "titulo": "Why The Back Seats In This Little EV Face The Wrong Way",
+   "resumen": "",
+   "fuente": "InsideEVs",
+   "url": "https://insideevs.com/news/818350/prism-central-battery-rear-facing/",
+   "categoria": "General"
+  },
+  {
+   "fecha": "2026-12-10",
+   "titulo": "Vietnam: TMT Group and Grab partner to deploy 5,000 electric taxis",
+   "resumen": "",
+   "fuente": "electrive",
+   "url": "https://www.electrive.com/2026/12/10/vietnam-tmt-group-and-grab-partner-to-deploy-5000-electric-taxis/",
+   "categoria": "General"
+  },
+  {
+   "fecha": "2026-12-10",
+   "titulo": "BYD brings Flash Charging to Norway",
+   "resumen": "",
+   "fuente": "electrive",
+   "url": "https://www.electrive.com/2026/12/10/byd-brings-flash-charging-to-norway/",
+   "categoria": "Carga"
+  },
+  {
+   "fecha": "2026-12-10",
+   "titulo": "Honda appoints youngest CEO in over 50 years",
+   "resumen": "",
+   "fuente": "electrive",
+   "url": "https://www.electrive.com/2026/12/10/honda-appoints-youngest-ceo-in-over-50-years/",
+   "categoria": "General"
+  },
+  {
+   "fecha": "2026-12-10",
+   "titulo": "Eve Energy unveils 100C battery cell for motorsports",
+   "resumen": "",
+   "fuente": "electrive",
+   "url": "https://www.electrive.com/2026/12/10/eve-energy-unveils-100c-battery-cell-for-motorsports/",
+   "categoria": "Lanzamiento"
+  },
+  {
+   "fecha": "2026-12-10",
+   "titulo": "BMW shares insights into Gen6 battery development",
+   "resumen": "",
+   "fuente": "electrive",
+   "url": "https://www.electrive.com/2026/12/10/bmw-shares-insights-into-gen6-battery-development/",
+   "categoria": "Mercado"
+  },
+  {
+   "fecha": "2026-12-10",
+   "titulo": "Subaru E-Outback test drive: from tarmac to trails",
+   "resumen": "",
+   "fuente": "electrive",
+   "url": "https://www.electrive.com/2026/12/10/subaru-e-outback-test-drive-from-tarmac-to-trails/",
+   "categoria": "Test"
+  },
+  {
+   "fecha": "2026-12-10",
+   "titulo": "German government aims to simplify autonomous driving for regular operations",
+   "resumen": "",
+   "fuente": "electrive",
+   "url": "https://www.electrive.com/2026/12/10/german-government-aims-to-simplify-autonomous-driving-for-regular-operations/",
+   "categoria": "General"
+  },
+  {
+   "fecha": "2026-12-10",
+   "titulo": "Rivian unveils D2 robotaxi for Uber",
+   "resumen": "",
+   "fuente": "electrive",
+   "url": "https://www.electrive.com/2026/12/10/rivian-unveils-d2-robotaxi-for-uber/",
+   "categoria": "Lanzamiento"
+  },
+  {
+   "fecha": "2026-12-10",
+   "titulo": "Cyberattack on LG Energy Solution raises questions about centralised plant control",
+   "resumen": "",
+   "fuente": "electrive",
+   "url": "https://www.electrive.com/2026/12/10/cyberattack-on-lg-energy-solution-raises-questions-about-centralised-plant-control/",
+   "categoria": "General"
+  },
+  {
+   "fecha": "2026-12-10",
+   "titulo": "EU states postpone decision on relaxing combustion engine phase-out",
+   "resumen": "",
+   "fuente": "electrive",
+   "url": "https://www.electrive.com/2026/12/10/eu-states-postpone-decision-on-relaxing-combustion-engine-phase-out/",
+   "categoria": "General"
+  },
+  {
+   "fecha": "2026-12-10",
+   "titulo": "Audi Q4 successor: dispute over commitments for Zwickau and Neckarsulm",
+   "resumen": "",
+   "fuente": "electrive",
+   "url": "https://www.electrive.com/2026/12/10/audi-q4-successor-dispute-over-commitments-for-zwickau-and-neckarsulm/",
+   "categoria": "General"
+  },
+  {
+   "fecha": "2026-12-10",
+   "titulo": "Solaris secures order for 26 electric buses from Los Angeles",
+   "resumen": "",
+   "fuente": "electrive",
+   "url": "https://www.electrive.com/2026/12/10/solaris-secures-order-for-26-electric-buses-from-los-angeles/",
+   "categoria": "General"
+  },
+  {
+   "fecha": "2026-12-10",
+   "titulo": "Must the electric truck wait for grid expansion?",
+   "resumen": "",
+   "fuente": "electrive",
+   "url": "https://www.electrive.com/2026/12/10/must-the-electric-truck-wait-for-grid-expansion/",
    "categoria": "General"
   },
   {
@@ -993,294 +1281,6 @@
    "resumen": "",
    "fuente": "InsideEVs",
    "url": "https://insideevs.com/news/818048/vw-golf-ev-china-tech/",
-   "categoria": "General"
-  },
-  {
-   "fecha": "2026-12-08",
-   "titulo": "The 2027 BMW i3 Costs Less Than A Comparable Gas-Powered 3 Series",
-   "resumen": "",
-   "fuente": "InsideEVs",
-   "url": "https://insideevs.com/news/818050/bmw-i3-electric-cheaper-comparable-3-series/",
-   "categoria": "General"
-  },
-  {
-   "fecha": "2026-12-08",
-   "titulo": "This Tesla Tuner Wants To Give The Cybertruck Portal Axles",
-   "resumen": "",
-   "fuente": "InsideEVs",
-   "url": "https://insideevs.com/news/818035/tesla-cybertruck-portal-axles-unplugged-performance/",
-   "categoria": "General"
-  },
-  {
-   "fecha": "2026-12-08",
-   "titulo": "‘Operation Clear-Cut’: Works Council hits back at Audi’s cost-cutting drive",
-   "resumen": "",
-   "fuente": "electrive",
-   "url": "https://www.electrive.com/2026/12/08/operation-clear-cut-works-council-hits-back-at-audis-cost-cutting-drive/",
-   "categoria": "General"
-  },
-  {
-   "fecha": "2026-12-08",
-   "titulo": "Mitsubishi’s new EV is even more expensive to lease than a Tesla Model Y",
-   "resumen": "",
-   "fuente": "Electrek",
-   "url": "https://electrek.co/2026/12/08/mitsubishis-new-ev-more-expensive-lease-than-tesla-model-y/",
-   "categoria": "General"
-  },
-  {
-   "fecha": "2026-12-08",
-   "titulo": "Tesla’s 2026 Holiday Update bundles FSD v15, Grok for older Model 3/Y",
-   "resumen": "",
-   "fuente": "Electrek",
-   "url": "https://electrek.co/2026/12/08/tesla-2026-holiday-update-fsd-v15-grok-intel/",
-   "categoria": "General"
-  },
-  {
-   "fecha": "2026-12-08",
-   "titulo": "IONNA brings discounted charging and Plug & Charge to Stellantis EVs",
-   "resumen": "",
-   "fuente": "Electrek",
-   "url": "https://electrek.co/2026/12/08/ionna-brings-discounted-charging-plug-charge-stellantis-evs/",
-   "categoria": "Carga"
-  },
-  {
-   "fecha": "2026-12-08",
-   "titulo": "EcoFlow Christmas Sale offers 50% power station discounts + bonus savings from $229, Lectric e-bikes up to $822 off, Segway, more",
-   "resumen": "",
-   "fuente": "Electrek",
-   "url": "https://electrek.co/2026/12/08/ecoflow-christmas-sale-power-station-lectric-e-bikes-segway-more/",
-   "categoria": "General"
-  },
-  {
-   "fecha": "2026-12-08",
-   "titulo": "The Lexus TZ is on sale for under $65,000, but the long-range version costs more",
-   "resumen": "",
-   "fuente": "Electrek",
-   "url": "https://electrek.co/2026/12/08/lexus-tz-on-sale-under-65000-long-range-version-costs-more/",
-   "categoria": "General"
-  },
-  {
-   "fecha": "2026-12-08",
-   "titulo": "StepRanger Pro 60V review: This electric utility cart is way more useful (and fun!) than I expected",
-   "resumen": "",
-   "fuente": "Electrek",
-   "url": "https://electrek.co/2026/12/08/stepranger-pro-60v-review-this-electric-utility-cart-is-way-more-useful-and-fun-than-i-expected/",
-   "categoria": "Test"
-  },
-  {
-   "fecha": "2026-12-08",
-   "titulo": "Toyota’s first extended-range EV is almost here, and it’s called the Highlander 9X",
-   "resumen": "",
-   "fuente": "Electrek",
-   "url": "https://electrek.co/2026/12/08/toyota-readies-highlander-9x-first-extended-range-ev/",
-   "categoria": "General"
-  },
-  {
-   "fecha": "2026-12-08",
-   "titulo": "Ferrari CEO says Luce’s launch colors led to the design backlash",
-   "resumen": "",
-   "fuente": "Electrek",
-   "url": "https://electrek.co/2026/12/08/ferrari-ceo-luce-ev-wrong-color-launch/",
-   "categoria": "Lanzamiento"
-  },
-  {
-   "fecha": "2026-12-08",
-   "titulo": "Tesla flirts with Airstream on an electric RV, but don’t hold your breath",
-   "resumen": "",
-   "fuente": "Electrek",
-   "url": "https://electrek.co/2026/12/08/tesla-airstream-electric-rv-robovan-musk/",
-   "categoria": "General"
-  },
-  {
-   "fecha": "2026-12-08",
-   "titulo": "Nice: Santa set to deliver gifts in a custom electric semi truck",
-   "resumen": "",
-   "fuente": "Electrek",
-   "url": "https://electrek.co/2026/12/08/nice-santa-set-to-deliver-gifts-in-a-custom-electric-semi-truck/",
-   "categoria": "General"
-  },
-  {
-   "fecha": "2026-12-08",
-   "titulo": "The Mercedes-AMG C 53 Electric Is A 671-HP Rocket",
-   "resumen": "",
-   "fuente": "InsideEVs",
-   "url": "https://insideevs.com/news/818128/c53-amg-launch-ev-sedan/",
-   "categoria": "General"
-  },
-  {
-   "fecha": "2026-12-08",
-   "titulo": "The EV Price Revolution Is Coming Sooner Than You Think: Study",
-   "resumen": "",
-   "fuente": "InsideEVs",
-   "url": "https://insideevs.com/news/818100/ev-purchase-price-parity/",
-   "categoria": "Precios"
-  },
-  {
-   "fecha": "2026-12-08",
-   "titulo": "Ferrari’s First EV Had A Rough Debut. Its CEO Thinks The Color Didn't Help",
-   "resumen": "",
-   "fuente": "InsideEVs",
-   "url": "https://insideevs.com/news/818092/ferrari-luce-blue-wrong-color/",
-   "categoria": "Lanzamiento"
-  },
-  {
-   "fecha": "2026-12-08",
-   "titulo": "Tesla Loses Another Senior Executive As Battery Production Chief Departs: Report",
-   "resumen": "",
-   "fuente": "InsideEVs",
-   "url": "https://insideevs.com/news/818076/tesla-battery-production-chief-exits/",
-   "categoria": "Batería"
-  },
-  {
-   "fecha": "2026-12-08",
-   "titulo": "UK pricing revealed for Lexus TZ eSUV",
-   "resumen": "",
-   "fuente": "electrive",
-   "url": "https://www.electrive.com/2026/12/08/uk-pricing-revealed-for-lexus-tz-esuv/",
-   "categoria": "Lanzamiento"
-  },
-  {
-   "fecha": "2026-12-08",
-   "titulo": "Volkswagen showcases ID. Era 9X in Vietnam ahead of imminent launch",
-   "resumen": "",
-   "fuente": "electrive",
-   "url": "https://www.electrive.com/2026/12/08/volkswagen-showcases-id-era-9x-in-vietnam-ahead-of-imminent-launch/",
-   "categoria": "Lanzamiento"
-  },
-  {
-   "fecha": "2026-12-08",
-   "titulo": "Hydrogen fuel cell trucks: H2Haul project draws to an end after eight years",
-   "resumen": "",
-   "fuente": "electrive",
-   "url": "https://www.electrive.com/2026/12/08/hydrogen-fuel-cell-trucks-h2haul-project-draws-to-an-end-after-eight-years/",
-   "categoria": "General"
-  },
-  {
-   "fecha": "2026-12-08",
-   "titulo": "Milence lowers charging prices in Germany and France",
-   "resumen": "",
-   "fuente": "electrive",
-   "url": "https://www.electrive.com/2026/12/08/milence-lowers-charging-prices-in-germany-and-france/",
-   "categoria": "Carga"
-  },
-  {
-   "fecha": "2026-12-08",
-   "titulo": "Michigan gets approval to invest remaining $51m in EV charging network",
-   "resumen": "",
-   "fuente": "electrive",
-   "url": "https://www.electrive.com/2026/12/08/michigan-gets-approval-to-invest-remaining-51m-in-ev-charging-network/",
-   "categoria": "Carga"
-  },
-  {
-   "fecha": "2026-12-08",
-   "titulo": "Polektra takes over Designwerk’s mobile DC chargers",
-   "resumen": "",
-   "fuente": "electrive",
-   "url": "https://www.electrive.com/2026/12/08/polektra-takes-over-designwerks-mobile-dc-chargers/",
-   "categoria": "Carga"
-  },
-  {
-   "fecha": "2026-12-08",
-   "titulo": "Einride to help expand PostNord electric truck fleet",
-   "resumen": "",
-   "fuente": "electrive",
-   "url": "https://www.electrive.com/2026/12/08/einride-to-help-expand-postnord-electric-truck-fleet/",
-   "categoria": "General"
-  },
-  {
-   "fecha": "2026-12-08",
-   "titulo": "Flying taxi developer Autoflight unveils new passenger cabin",
-   "resumen": "",
-   "fuente": "electrive",
-   "url": "https://www.electrive.com/2026/12/08/flying-taxi-developer-autoflight-unveils-new-passenger-cabin/",
-   "categoria": "Lanzamiento"
-  },
-  {
-   "fecha": "2026-12-08",
-   "titulo": "EU research project to explore LMFP battery technology",
-   "resumen": "",
-   "fuente": "electrive",
-   "url": "https://www.electrive.com/2026/12/08/eu-research-project-to-explore-lmfp-battery-technology/",
-   "categoria": "Batería"
-  },
-  {
-   "fecha": "2026-12-08",
-   "titulo": "Lithium de France plant to launch production in 2028",
-   "resumen": "",
-   "fuente": "electrive",
-   "url": "https://www.electrive.com/2026/12/08/lithium-de-france-plant-to-launch-production-in-2028/",
-   "categoria": "Lanzamiento"
-  },
-  {
-   "fecha": "2026-12-08",
-   "titulo": "Toyota to expand electric Hilux production to Argentina",
-   "resumen": "",
-   "fuente": "electrive",
-   "url": "https://www.electrive.com/2026/12/08/toyota-to-expand-electric-hilux-production-to-argentina/",
-   "categoria": "General"
-  },
-  {
-   "fecha": "2026-12-08",
-   "titulo": "Canada will not reduce EV incentives in 2027 after all",
-   "resumen": "",
-   "fuente": "electrive",
-   "url": "https://www.electrive.com/2026/12/08/canada-will-not-reduce-ev-incentives-in-2027-after-all/",
-   "categoria": "General"
-  },
-  {
-   "fecha": "2026-12-08",
-   "titulo": "BYD likely to build new battery plant in Brazil",
-   "resumen": "",
-   "fuente": "electrive",
-   "url": "https://www.electrive.com/2026/12/08/byd-likely-to-build-new-battery-plant-in-brazil/",
-   "categoria": "Batería"
-  },
-  {
-   "fecha": "2026-12-07",
-   "titulo": "New GM patent extends winter range by using brakes to heat the cabin",
-   "resumen": "",
-   "fuente": "Electrek",
-   "url": "https://electrek.co/2026/12/06/new-gm-patent-extends-winter-range-by-using-brakes-to-heat-the-cabin/",
-   "categoria": "General"
-  },
-  {
-   "fecha": "2026-12-07",
-   "titulo": "BYD's Megawatt Chargers Faced -22°F Cold. They Still Charged EVs In 12 Minutes",
-   "resumen": "",
-   "fuente": "InsideEVs",
-   "url": "https://insideevs.com/news/817950/byd-flash-charger-freezing-cold-real-world-test/",
-   "categoria": "Carga"
-  },
-  {
-   "fecha": "2026-12-07",
-   "titulo": "The World’s First Autonomous Tracked EV Delivered Packages In Remote Sweden",
-   "resumen": "",
-   "fuente": "InsideEVs",
-   "url": "https://insideevs.com/news/817949/self-driving-tracked-electric-vehicle/",
-   "categoria": "General"
-  },
-  {
-   "fecha": "2026-12-07",
-   "titulo": "Half Of All Tesla EVs On The Road Were Made In China",
-   "resumen": "",
-   "fuente": "InsideEVs",
-   "url": "https://insideevs.com/news/817944/tesla-china-5-million-evs/",
-   "categoria": "General"
-  },
-  {
-   "fecha": "2026-12-07",
-   "titulo": "EU Commission seeks to avoid Brexit tariffs on EVs",
-   "resumen": "",
-   "fuente": "electrive",
-   "url": "https://www.electrive.com/2026/12/07/eu-commission-seeks-to-avoid-brexit-tariffs-on-evs/",
-   "categoria": "General"
-  },
-  {
-   "fecha": "2026-12-07",
-   "titulo": "Britain backs 12 big batteries and a pumped hydro comeback",
-   "resumen": "",
-   "fuente": "Electrek",
-   "url": "https://electrek.co/2026/12/07/britain-backs-12-big-batteries-and-a-pumped-hydro-comeback/",
    "categoria": "General"
   }
  ]

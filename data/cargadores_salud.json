@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-10",
+ "fecha": "2026-12-11",
  "estado_fuentes": {
   "UTE": "ok",
   "Mapa interoperable de operadores": "ok",
@@ -7,8 +7,8 @@
   "OpenStreetMap": "ok"
  },
  "por_fuente": {
-  "UTE": 222,
-  "Mapa interoperable de operadores": 116,
+  "UTE": 221,
+  "Mapa interoperable de operadores": 117,
   "Open Charge Map": 8
  },
  "por_operador": {
@@ -29,9 +29,7 @@
   "E.M.U.S.": 1,
   "NES Charge": 1
  },
- "sin_ver": [
-  "Rocha - Oficina de Turismo"
- ],
+ "sin_ver": [],
  "problemas": [
   "Redes del mapa interoperable sin nombre asignado: 28, 35 (completar agents/fuentes/redes_interop.json)."
  ],
@@ -165,6 +163,11 @@
    "fecha": "2026-12-10",
    "total": 346,
    "puntos": 945
+  },
+  {
+   "fecha": "2026-12-11",
+   "total": 346,
+   "puntos": 946
   }
  ]
 }

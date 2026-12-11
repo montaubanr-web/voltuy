@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-10",
+ "actualizado": "2026-12-11",
  "uruguay": [
   {
    "fecha": "2026-12-04",
@@ -418,6 +418,14 @@
    "tipo": "Prueba"
   },
   {
+   "fecha": "2024-09-23",
+   "titulo": "Probamos al BYD Yuan Pro: dinastía que conquista océanos",
+   "medio": "Autoblog",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPd1ZIa25HemFQelRwc1ZCQUpuNkctbXdBVDBfVTRTMkx5bG1PREtPMEpjX3gtMjRVYm5PT19mTVByY0dyYll0d3NmVU9VOE1xTGFSOVVSc1plTnVyOWMxbkYzb0l0Uk9kZmRIWEg4NUI3ek9hM1A1eC1wajFlOXVmd1o4amE?oc=5",
+   "modelo_id": "byd-yuan-pro-gs",
+   "tipo": "Prueba"
+  },
+  {
    "fecha": "2024-09-20",
    "titulo": "Prueba: MINI Countryman E Favoured (64,6 kWh)",
    "medio": "Autoblog",
@@ -568,6 +576,14 @@
    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPTF9VSFRuaXlkWUZqaGtZUFlPcG5QbHdGcVV0UzgyU3Y4dFZxcndtUk9mc25SWEg1eVFEazVJX1VuaFJHU0FYZDFuZG9ZY0doWFJpOUtaQmRZOVlmWVMyWHBnaFFkR09FdmFEVFdmdFBGS1pyLXRDZHRsZkluTnlQTzNnRkJldw?oc=5",
    "modelo_id": null,
    "tipo": "Primer contacto"
+  },
+  {
+   "fecha": "2020-02-06",
+   "titulo": "Prueba: BYD Tang DM GS DCT AWD PHEV",
+   "medio": "Autoblog",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZlVhUGtiRUtQRjNQbENGTXlJM3I2M2JES01rWFJ6TnhRVXkxLW5LeEU0UkpHMlN6VW5ydHRNQmZPelFORmV6VkY4cFppQkE3SVpCUm85NTdPdk5kYXgzYjJXYkhPSVNjVkZNWGtaNEJ2U0UxTkxic09EaHd6QlBZMw?oc=5",
+   "modelo_id": null,
+   "tipo": "Prueba"
   },
   {
    "fecha": "2019-10-10",
