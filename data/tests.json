@@ -1,6 +1,14 @@
 {
- "actualizado": "2026-12-11",
+ "actualizado": "2026-12-12",
  "uruguay": [
+  {
+   "fecha": "2026-12-11",
+   "titulo": "Prueba: Nevo Q05 Elite (51,9 kWh)",
+   "medio": "Autoblog",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBKN3BlVkVXVzFCRThsZVUxX08xZDdwdC1RMUo4dkRzNXB4UFlwSWo3V3hyZWlTSjNHeElzWWZBWVNxRmlHMERESk1KV2RuamdtREFGMkFsUUJzek5wUTItYllpaUtmM2xTNUYycGVwdm1JWm1SZmVWclB3?oc=5",
+   "modelo_id": null,
+   "tipo": "Prueba"
+  },
   {
    "fecha": "2026-12-04",
    "titulo": "Prueba: Xpeng G9 Performance AWD (94,6 kWh)",
@@ -627,6 +635,15 @@
   }
  ],
  "internacional": [
+  {
+   "fecha": "2026-12-11",
+   "titulo": "Prueba Lotus Eletre X H550: un SUV híbrido enchufable que se gana a pulso «llamarse Lotus», con 315 km de autonomía eléctrica y un precio decisivo",
+   "medio": "Autonocion.com",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1QblY4SW42WC1WaFlLV0Nha3Ficm41cnMtRXprS0NxN3BxaTB0LUdwZ3hiVzFnWEY1R2lWVGdKMkpuUVRtbm5oX3hNYXEyQW00M0otank1eTFURmJFMkJmcHhNRFY?oc=5",
+   "modelo_id": null,
+   "tipo": "Autonomía real",
+   "pais": "España"
+  },
   {
    "fecha": "2026-12-08",
    "titulo": "Nissan Micra eléctrico a prueba: ha vuelto y mejor que nunca",
