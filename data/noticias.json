@@ -1,6 +1,22 @@
 {
- "actualizado": "2026-12-12",
+ "actualizado": "2026-12-13",
  "uruguay": [
+  {
+   "fecha": "2026-12-12",
+   "titulo": "Vehículos eléctricos: UTE amplió su red de carga ante un aumento del 80% en la demanda",
+   "resumen": "",
+   "fuente": "Montevideo Portal",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNTWJXUEFFRDhQbmlqam5LTFJiN0xEY1RxS0J1aW5NdWFwcmk0Uk1WdHZwM1JWRGQzN2JFMzU5ZWpsSndLYU85Tk9tR2pOQzJKSW11SU9IaldsZkZpX3VQMFpJWVpfYVUycU9BUUVtQW9qdFdmSHhiMFBLZDVGX0w5S3NMUVlpM0p4MFlrVG5LT1RvODgtdU8yVWw2dWQ0YmVvVGtCTkR4NlFtNjFHWlRnLXRObGcxYjZQa0N0OUczcGM1cjZ5dDJRTm9BNHXSAfABQVVfeXFMTldxaVlFVFhVRmtLRVU1SVF2Y3RpeUtqUnBDREZaQkpFU2JXaWlDbFpKb1lwOVhDRHQwZGNMSnJMRENQT0ZSVmFJOTNINllKa0NJZW9oOXRCazhvQlVpZF9TdUk3MGRHWkN0TnYwOXJndXFFT09LeHp3Q0IxMzJtRHoxOEU1SHdJaDNpWDE0QWM1LXJxOEY3UGhuZHphYWVBU3BtcWItcU9PZXpDNEJwaEV0MkpHU25VeDNlbk9SWktnWWpELXAwbHotRTlvQ05WUmpHTnRYSDkwcEV1Sjdub3pNME9NRnd1bHNuSG1JR2Nf?oc=5",
+   "categoria": "Carga"
+  },
+  {
+   "fecha": "2026-12-12",
+   "titulo": "UTE duplica la red de carga eléctrica en el Este y proyecta 1.000 puntos a nivel nacional",
+   "resumen": "",
+   "fuente": "Debate Uruguay",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNdTlRci1CYmd0SVluTTAtSXdJMDBkT1NYNC00Tmg5QXBaaUE0eEtzMUtOa2ViSVJQejVTV0I4ZXNUbDJHM3NyUzlqbUppYkIwYWhsclh2YlhNYk9SaUt2MFVsUV9WNS11TlBvclpaTm5ocnR4YXdDXzNyTlFfeHVxb0ZJY05tcnU1Z3VvbVBxWHk3RDlORGRUX3hMWjlSdm1FX2hwY2E0azZuWWkzTURTUU5rT1lqTEJqNWdhSXhiYTdZWFNDaGVNUldvU0FTVzNxMmxyZ0R4WGQ5dmk4VHc?oc=5",
+   "categoria": "Carga"
+  },
   {
    "fecha": "2026-12-11",
    "titulo": "En Uruguay se vende un vehículo eléctrico cada 13 minutos: el nuevo récord y una propuesta para el Antel Arena",
@@ -64,6 +80,14 @@
    "fuente": "Cadena del Mar",
    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOSDQ0WUNXazJnSG1rR0NrZG5hY21ObFExNjNLTTlwZG84cmdNRG8xeXN4LWFXUlQ4QmFJU01SMHV0MkpVWVpUMTlNZXRIX2w1MllsTTNHdW1YcjY5N245TzU0NXh0YjhhQUJ6WlN0UnJPakRQVUtPQ21XcjgtNS04d1JfYTJQenU1bFNKN3FlbmV2WGpRMTV0WFgwUjNURmhZQUhBeENzZWpMYlV3QXQzcW0wbFpkZno5Zzcxc3hNRTNJeS1jdlQ0?oc=5",
    "categoria": "General"
+  },
+  {
+   "fecha": "2026-12-11",
+   "titulo": "UTE ampliará un 50% su red de carga para vehículos eléctricos en Maldonado",
+   "resumen": "",
+   "fuente": "Punta News",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE16ZHpmVnEweUNOS3RRcjEyd204MG14bjNUc3JMU2xKR3dVX0xQUDlWXzRlY2tieTR2TkpCU09CQTAya19MUDNneWlqUThQNmhrNWVaSUFQa212bExF?oc=5",
+   "categoria": "Carga"
   },
   {
    "fecha": "2026-12-10",
@@ -616,30 +640,6 @@
    "fuente": "The Clinic",
    "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQVmxzWU1yell2aWY1ZW5CdFNKU1VDaTU5T1lGSG1kWERfS25rRWN5SS16bFZnOXpOeEJQMnhna2ppUmZOU3NlRncyeU9DU1FSZFZWTjBNN0dTQTB5a2p0azFoMFJhV0lVSE5ldUwyQnB2U24tckw5a3hjYkR5WWJJRnRPVk1tU29XeGZnLWF1ZUQ4bGxZUnBZRFJEXzkxUnVVQVpMV0I0cnZTNGlxVUhxbEpZcWtDZkVjb0xNTGNPUWlLTU5wV1ROZWZDSVFQMGV2bWNySF8wYWM1cG1EWGY0QWhvUkRKZlFmY1hTOVk4aFNmdWtPb0V2YjZR?oc=5",
    "categoria": "Mercado"
-  },
-  {
-   "fecha": "2026-11-25",
-   "titulo": "Las compras de combustible en Argentina preocupan más a Uruguay que el avance de los autos eléctricos",
-   "resumen": "",
-   "fuente": "Elentrerios",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNY1NSaUlmZG9Hb0VOamxFRlhzTmlMYkdZcFU2S0pXMWFOamo2Y2I4OThVOV9vbVRMbDllV1dsYTNjVmV0Mm1hWF84VlN0REpCZHJ0b0tneWZONEw1Rzh3emRpMkJrU0gtTmQ3bjBpZFVaNVpOQ0UzS0s3WExUOU5OUmFpOVc2bThYdzc1QzdfUlhZZTFtWWYyN2tuZ0tqSk9PRUp0ZFdtOUJoQXlrSGU3VkdrU3dYS0VBeGwtRUpJRnpBZ0NhamhwcXY3YnNyVF9nTUI3dnYzUVRTRTJf?oc=5",
-   "categoria": "General"
-  },
-  {
-   "fecha": "2026-11-25",
-   "titulo": "Cuál es el modelo de Tesla que se vende en Argentina a un precio menor que en Uruguay: los detalles de la estrategia de la marca",
-   "resumen": "",
-   "fuente": "Infobae",
-   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPMGZZMjNFbXNBdHUxRE1wb2prYjJyTncwLUE3R2lVM2lWUzljZmpmNWNnWlN3dE1ELTdZRnlsNFpWRVl0ZEg4dGYxSGlZNGJmSnFqc21fSnlrcXJWVllIbURmR19YaUVsaGZ3RnVoZW5nM2NwZ3kzTEZ2YkNESTV3ZGZmV0hPUG9fWmd6ckk1UE1sN0N4akFhRHpITzhDRC1nQkhqcTF2SWp0TTRZNHRaN2VzYldJY1JOb1N4U2Z2Sm02bWRKWXFpNUZGLU5RR29vbXE0UkVQWE5wbU1MdVBKMDdpMnZVclRYNUt1Q01uVnZQVDFyNlN0ZXNYWldCYnBQNHfSAZwCQVVfeXFMUG1oeGFsdkJYNEVjbGU5dW8wUS1LMG4wSzR2RVNSdDJ0N0JlQ2F3V2xIOXN6VC1QakZDWlNUajZuUlRkdGpDUFNNTTRzTjNqRDZmMjBMLXk0UVZqbEdnR1FESExEbjJCQWFQU1p1UEZxYXlqbXRCbFFYLXlBTGhvN1EwUHU5NDlzU21MVHFxVHFvR043b3VQelA1S0VqYzczRzhyd0NOMEZxLTRqQ1d1bTRMZmlVZWgtZ3E5MG9PbU9Udm01bGZRNENqRnpaLXNFYTVYNERQdlZseTZiMnFZTHJFNFJJQnN5QkcyVFFvTzhOSVU3aDN4MHMyZGhHWi1hOFI2aFhycWR6RWIwUkEyaDFvT0Q5UExfaDZzVzc?oc=5",
-   "categoria": "Precios"
-  },
-  {
-   "fecha": "2026-11-25",
-   "titulo": "Compra de naftas en Argentina afecta más que crecimiento de eléctricos en el departamento",
-   "resumen": "",
-   "fuente": "El Telégrafo",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOQWRhYjR2VTBZMXVJWXR5VTNUaWdmSWVUYV9Wa1lkY2ExdTdHZFhoajVBSFFUdHVyWTJoZGdqUVVHQ05kUTZlUUVOZHFtMlQxcnJPN2VMaTEtU0JUQzFTTVZhNzBMWEdtbVlCRFFBZXMzYm5nS0FzWVZpSE5lTE1ORkFzUDROVEVvVXdENHBCVW1fTFJ6LXUwMFowbmg3WGtSQmhMSVNPX1oyUHg0U1ZmOWtodmctVXZ0RXh6R21OWFFLeHdp?oc=5",
-   "categoria": "General"
   }
  ],
  "internacional": [
@@ -665,6 +665,54 @@
    "resumen": "",
    "fuente": "electrive",
    "url": "https://www.electrive.com/2026/12/12/ornl-and-borgwarner-develop-brushless-magnet-free-electric-motor/",
+   "categoria": "General"
+  },
+  {
+   "fecha": "2026-12-12",
+   "titulo": "Ferquiastur goes green with 30 new 1,142 hp IVECO electric semi trucks",
+   "resumen": "",
+   "fuente": "Electrek",
+   "url": "https://electrek.co/2026/12/12/ferquiastur-goes-green-with-30-new-1142-hp-iveco-electric-semi-trucks/",
+   "categoria": "General"
+  },
+  {
+   "fecha": "2026-12-12",
+   "titulo": "Zeekr celebrates 1 MILLION deliveries as it plans South American expansion",
+   "resumen": "",
+   "fuente": "Electrek",
+   "url": "https://electrek.co/2026/12/12/zeekr-celebrates-1-million-deliveries-as-it-plans-south-american-expansion/",
+   "categoria": "General"
+  },
+  {
+   "fecha": "2026-12-12",
+   "titulo": "This Windrose electric semi drove 206,760 miles – and that’s just THIS YEAR",
+   "resumen": "",
+   "fuente": "Electrek",
+   "url": "https://electrek.co/2026/12/12/this-windrose-electric-semi-drove-206760-miles-and-thats-just-this-year/",
+   "categoria": "General"
+  },
+  {
+   "fecha": "2026-12-12",
+   "titulo": "Nobody Can Agree On What A Robotaxi Should Look Like",
+   "resumen": "",
+   "fuente": "InsideEVs",
+   "url": "https://insideevs.com/news/818619/what-should-a-robotaxi-look-like/",
+   "categoria": "General"
+  },
+  {
+   "fecha": "2026-12-12",
+   "titulo": "Used Chevrolet Blazer EV Prices Have Fallen Off A Cliff",
+   "resumen": "",
+   "fuente": "InsideEVs",
+   "url": "https://insideevs.com/news/818331/used-chevrolet-blazer-ev-prices-fall/",
+   "categoria": "Precios"
+  },
+  {
+   "fecha": "2026-12-12",
+   "titulo": "Rivian Had Its Big Autonomy Day. Here's What We Learned",
+   "resumen": "",
+   "fuente": "InsideEVs",
+   "url": "https://insideevs.com/news/818636/rivian-autonomy-day-all-announcements/",
    "categoria": "General"
   },
   {
@@ -1234,54 +1282,6 @@
    "fuente": "electrive",
    "url": "https://www.electrive.com/2026/12/09/eu-designates-19-additional-strategic-raw-material-projects/",
    "categoria": "General"
-  },
-  {
-   "fecha": "2026-12-09",
-   "titulo": "Norway supports electric heavy-duty transport with three billion Kroner",
-   "resumen": "",
-   "fuente": "electrive",
-   "url": "https://www.electrive.com/2026/12/09/norway-supports-electric-heavy-duty-transport-with-three-billion-kroner/",
-   "categoria": "General"
-  },
-  {
-   "fecha": "2026-12-09",
-   "titulo": "Lucid unveils architecture and powertrain for mid-size models",
-   "resumen": "",
-   "fuente": "electrive",
-   "url": "https://www.electrive.com/2026/12/09/lucid-unveils-architecture-and-powertrain-for-mid-size-models/",
-   "categoria": "Lanzamiento"
-  },
-  {
-   "fecha": "2026-12-09",
-   "titulo": "VW Board divided over using Chinese software for European models",
-   "resumen": "",
-   "fuente": "electrive",
-   "url": "https://www.electrive.com/2026/12/09/vw-board-divided-over-using-chinese-software-for-european-models/",
-   "categoria": "General"
-  },
-  {
-   "fecha": "2026-12-09",
-   "titulo": "Volkswagen turned its compact electric SUV into a pint-sized minivan",
-   "resumen": "",
-   "fuente": "Electrek",
-   "url": "https://electrek.co/2026/12/09/volkswagen-turns-compact-electric-suv-into-pint-sized-minivan/",
-   "categoria": "General"
-  },
-  {
-   "fecha": "2026-12-09",
-   "titulo": "Mumbai just launched a flying electric ferry that could cut 2-hour trips to 20 minutes",
-   "resumen": "",
-   "fuente": "Electrek",
-   "url": "https://electrek.co/2026/12/09/mumbai-just-launched-a-flying-electric-ferry-that-could-cut-2-hour-trips-to-20-minutes/",
-   "categoria": "Lanzamiento"
-  },
-  {
-   "fecha": "2026-12-09",
-   "titulo": "EVE claims insane 100C battery cell that charges in 36 seconds",
-   "resumen": "",
-   "fuente": "Electrek",
-   "url": "https://electrek.co/2026/12/09/eve-energy-100c-battery-cell-36-second-charge/",
-   "categoria": "Batería"
   }
  ]
 }
