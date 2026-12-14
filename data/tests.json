@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-13",
+ "actualizado": "2026-12-14",
  "uruguay": [
   {
    "fecha": "2026-12-11",
@@ -402,6 +402,14 @@
    "tipo": "Prueba"
   },
   {
+   "fecha": "2024-12-05",
+   "titulo": "Prueba: Hyundai Ioniq 5 Limited Long Range RWD (72,6 kWh)",
+   "medio": "Autoblog",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPenh2YzdpNFJPUXVkR3dlby10dmxCZGYyc19pS0Y3LV96Mm5qSTBQb05ZajZNMU9rdmR1ZEZxUXY2SFM3Vi1rQWdJcGQwM1FOX0Z0eURYOGstSFpMOWlmd1FBcmt3NU1BYTlQUmhONDV3azQteWEtQ19BTk1Oek5oTXBn?oc=5",
+   "modelo_id": "hyundai-ioniq-5-limited-long-range-rwd-72-6-kwh",
+   "tipo": "Prueba"
+  },
+  {
    "fecha": "2024-12-02",
    "titulo": "Probamos al Hyundai Ioniq 5: revolución eléctrica surcoreana",
    "medio": "Autoblog",
@@ -610,6 +618,14 @@
    "tipo": "Primer contacto"
   },
   {
+   "fecha": "2018-07-07",
+   "titulo": "Resumen semanal: prueba del Toyota Etios, contacto del Kia Rio Hatch M/T, Volvo con Camur, Tesla en Uruguay y más",
+   "medio": "Autoblog",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOUzBiNFRwNWI0YTN0aC1FT0t3QXJHcjFYZXlMSEZIRE02eHMwVWRuMk90NDRJRkFoQUJycEJfX0o5Nk5lQTQ3WmREOUtIa0xtYjFZWV92TlpFclM4VXFUdElvZnN6RmFlcFRhOE5rT0hSQ3kyNUhJZkJ4MEVYYmxNT2tyd2hOOE0?oc=5",
+   "modelo_id": null,
+   "tipo": "Primer contacto"
+  },
+  {
    "fecha": "2018-02-09",
    "titulo": "Prueba: Hyundai Ioniq Hybrid 1.6 GDi GLS DCT",
    "medio": "Autoblog",
@@ -635,6 +651,24 @@
   }
  ],
  "internacional": [
+  {
+   "fecha": "2026-12-14",
+   "titulo": "Prueba: Dongfeng Vigo, un eléctrico para la ciudad con interior de coche más caro",
+   "medio": "The Objective",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9lb0RJVktBejhoaUZpdmIwNml6TWRzTzBtQzhiU3BuWUU0LUUyMHlZaC1MRGVHSUVTUmZTWmdGcmtzdGREOFhJcGVfNXE5TlZ2c2R1YThUNUJ5QVQ5VmNld3FXWi14dGl2a0Z0WWNjN0d0WEI3V3p5OWh3OTDSAYIBQVVfeXFMUHFJQXVBV0xIS1dkTTM3NTBVM2kxWEJQLUFHYmxPMEhrSUxFYmVnQWthemxHRzc0c01jb3ZpbVpFRy1OYmd5NXU4UFdfeDFseUdNVFlaZURRallsRGg2YWhEOWdfN055NlUwcjNXaUFRbFNxV0lOSTk3OGd1UzJlTGdWdw?oc=5",
+   "modelo_id": "dongfeng-vigo-e2",
+   "tipo": "Prueba",
+   "pais": "España"
+  },
+  {
+   "fecha": "2026-12-13",
+   "titulo": "MG4 EV Urban en la prueba del ADAC: mucho coche por 24.990 euros",
+   "medio": "www.movilidadelectrica.es",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZzVzNnh5VFYwNHRwYjdsZTBMaGw5UERZX19XQzFWb0ZoNmZWMDl4TFluSXhKV1JUTzl2d3RmOVE4R0tRZFY3V0dpU1YwTFlGc1BDaUFiS0NCUWMwVDNLUGdUTmZuTkRFQUFWTW1oTnJvMDdZbllCamhCbHoxTjVUV0tac3VMd3ZUbzB5eGhEdEw1czdfd21RMzJJamVOQjY0YWlPOWdpRVk?oc=5",
+   "modelo_id": "mg4",
+   "tipo": "Prueba",
+   "pais": "España"
+  },
   {
    "fecha": "2026-12-11",
    "titulo": "Prueba Lotus Eletre X H550: un SUV híbrido enchufable que se gana a pulso «llamarse Lotus», con 315 km de autonomía eléctrica y un precio decisivo",

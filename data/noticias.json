@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-13",
+ "actualizado": "2026-12-14",
  "uruguay": [
   {
    "fecha": "2026-12-12",
@@ -644,6 +644,46 @@
  ],
  "internacional": [
   {
+   "fecha": "2026-12-14",
+   "titulo": "The Fiat Topolino’s Doors May Open While Driving, And There’s No Fix Yet",
+   "resumen": "",
+   "fuente": "InsideEVs",
+   "url": "https://insideevs.com/news/818738/fiat-topolino-2026-recall-door-open/",
+   "categoria": "General"
+  },
+  {
+   "fecha": "2026-12-14",
+   "titulo": "Tesla Model 3 And Model Y Score Worst In Germany’s Rigorous TÜV Inspection",
+   "resumen": "",
+   "fuente": "InsideEVs",
+   "url": "https://insideevs.com/news/818715/tuv-report-2027-tesla-bottom-list/",
+   "categoria": "General"
+  },
+  {
+   "fecha": "2026-12-14",
+   "titulo": "Lucid Is Recalling Over 27,000 Air EVs Over Faulty Passenger Airbags",
+   "resumen": "",
+   "fuente": "InsideEVs",
+   "url": "https://insideevs.com/news/818686/lucid-air-airbag-recall/",
+   "categoria": "General"
+  },
+  {
+   "fecha": "2026-12-14",
+   "titulo": "UK likely to set new guardrails around automotive policy",
+   "resumen": "",
+   "fuente": "electrive",
+   "url": "https://www.electrive.com/2026/12/14/uk-likely-to-set-new-guardrails-around-automotive-policy/",
+   "categoria": "General"
+  },
+  {
+   "fecha": "2026-12-13",
+   "titulo": "Here's The Subaru Trailseeker EV's Actual Highway Range",
+   "resumen": "",
+   "fuente": "InsideEVs",
+   "url": "https://insideevs.com/news/818617/subaru-trailseeker-range-test-70mph/",
+   "categoria": "General"
+  },
+  {
    "fecha": "2026-12-12",
    "titulo": "Over 2,500 charging points: Lidl partners with Iberdrola and BP Pulse",
    "resumen": "",
@@ -1241,46 +1281,6 @@
    "resumen": "",
    "fuente": "InsideEVs",
    "url": "https://insideevs.com/news/818188/kia-ev9-only-charged-to-100-no-services-ownership-review/",
-   "categoria": "General"
-  },
-  {
-   "fecha": "2026-12-09",
-   "titulo": "Hundreds Of New EV Fast Chargers Are Coming To Michigan",
-   "resumen": "",
-   "fuente": "InsideEVs",
-   "url": "https://insideevs.com/news/818173/michigan-new-ev-fast-chargers-nevi-funding/",
-   "categoria": "Carga"
-  },
-  {
-   "fecha": "2026-12-09",
-   "titulo": "Lucid Shared A Bunch Of Details About Its Model Y Rival's Batteries And Motors. Here's What's New",
-   "resumen": "",
-   "fuente": "InsideEVs",
-   "url": "https://insideevs.com/news/818131/lucid-cosmos-earth-midsize-platform-battery-motors-details/",
-   "categoria": "Mercado"
-  },
-  {
-   "fecha": "2026-12-09",
-   "titulo": "CVC recipients in Luxembourg receive €300 monthly leasing subsidy for electric cars",
-   "resumen": "",
-   "fuente": "electrive",
-   "url": "https://www.electrive.com/2026/12/09/cvc-recipients-in-luxembourg-receive-e300-monthly-leasing-subsidy-for-electric-cars/",
-   "categoria": "General"
-  },
-  {
-   "fecha": "2026-12-09",
-   "titulo": "Huawei provides EV charging innovations",
-   "resumen": "",
-   "fuente": "electrive",
-   "url": "https://www.electrive.com/2026/12/09/huawei-provides-ev-charging-innovations/",
-   "categoria": "Carga"
-  },
-  {
-   "fecha": "2026-12-09",
-   "titulo": "EU designates 19 additional strategic raw material projects",
-   "resumen": "",
-   "fuente": "electrive",
-   "url": "https://www.electrive.com/2026/12/09/eu-designates-19-additional-strategic-raw-material-projects/",
    "categoria": "General"
   }
  ]
