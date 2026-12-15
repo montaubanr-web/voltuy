@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-14",
+ "fecha": "2026-12-15",
  "estado_fuentes": {
   "UTE": "ok",
   "Mapa interoperable de operadores": "ok",
@@ -7,8 +7,8 @@
   "OpenStreetMap": "no devolvió datos"
  },
  "por_fuente": {
-  "UTE": 223,
-  "Mapa interoperable de operadores": 117,
+  "UTE": 221,
+  "Mapa interoperable de operadores": 119,
   "Open Charge Map": 8
  },
  "por_operador": {
@@ -184,6 +184,11 @@
   },
   {
    "fecha": "2026-12-14",
+   "total": 348,
+   "puntos": 955
+  },
+  {
+   "fecha": "2026-12-15",
    "total": 348,
    "puntos": 955
   }

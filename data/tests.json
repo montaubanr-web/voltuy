@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-14",
+ "actualizado": "2026-12-15",
  "uruguay": [
   {
    "fecha": "2026-12-11",
@@ -490,6 +490,14 @@
    "tipo": "Prueba"
   },
   {
+   "fecha": "2023-12-27",
+   "titulo": "Prueba: MG4 Deluxe AWD (64 kWh)",
+   "medio": "Autoblog",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBQdThxZWpVdUlWUkU4dXNNVThkblUwOG9YLXRnTE9kM2FmbU9YdGVJaE4yMlNxMzVPU2RPb2VJdDlpQjd1S1gzWVJPMUFXQ2JwMHoxSi1qSGNjWmZZMXo3YlA0SlhqaEhTUDdyY24xUnRlREFDNE0taQ?oc=5",
+   "modelo_id": "mg4",
+   "tipo": "Prueba"
+  },
+  {
    "fecha": "2023-12-22",
    "titulo": "Prueba: BYD Seal EV520 AWD (82,56 kWh)",
    "medio": "Autoblog",
@@ -652,6 +660,15 @@
  ],
  "internacional": [
   {
+   "fecha": "2026-12-15",
+   "titulo": "Esta prueba de autonomía enfrenta a 21 coches eléctricos al invierno: estos son los que mejor resisten el frío",
+   "medio": "FCE",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQSjRCMTdHcXhCUUJqRWtiQVdWRHBvZ1N5eEZEWlp3a0pMZXlueG1CNkh2cWpOVDAzZXdqOGJURWZ4SGk2NkM2V19FYldlbHdVdmVtc2xaZmxJZFNIbXhyTHpmcjJGSVlXN29kc2phWE1wd3lpY0xMVVc0NEVsM2dfbzZPdWh4YnlwNHlPajJOWnpEdU1xVTZqYjF1LTA2VUFsOHNOdWw5RktUa3UtQWg4QXVVRXJVWjdBeFRKOEhxTGFBSEU?oc=5",
+   "modelo_id": null,
+   "tipo": "Autonomía real",
+   "pais": "España"
+  },
+  {
    "fecha": "2026-12-14",
    "titulo": "Prueba: Dongfeng Vigo, un eléctrico para la ciudad con interior de coche más caro",
    "medio": "The Objective",
@@ -720,6 +737,15 @@
    "medio": "FCE",
    "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQMlVqNGpaZnhQVGR1T0NTeUEzb3FOY0ItYVp5aEF1YzJ0VEJiekhSWWNVZ05lYTRDa0pPdU1lNHlRaE5BdGFlaG85THdmM2d6SU9rZk45TW43OE03QlgyRHlRREtHaF9ieDNsRHQ2R1I4NHVObnBTYVQ0UTUtcHBzSFBRQVlzYXBsWTB2TThHOG1nTlM3RVBUQ1owYkFoVW1iRmJqZGRLTUhlY1laaGZFZjdEY1RvbnpzdWRUWWh6Rzk1UUVWWFE1QmwtNEZZUGFkVmNqdUNjRzR2T2VjcERYMkhqZ0FsQWt0ckZfeElUSzM3Yk1vUVE?oc=5",
    "modelo_id": "tesla-model-3-rwd",
+   "tipo": "Autonomía real",
+   "pais": "España"
+  },
+  {
+   "fecha": "2026-12-01",
+   "titulo": "Probamos el Hyundai Ioniq 3, un coche eléctrico de 4,15 metros y casi 500 km de autonomía que convence por su equilibrio",
+   "medio": "Híbridos y Eléctricos",
+   "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPYndnWkR3MjJGdER2S05GWXlzWjNXM3dPUVJVdklxdVBCNFB3eEY1bTJ2SFhTY2l1NU44eGd1cW1jOFZuaWNwcEtlNFVLWmFPUDktUG1VajZrRGh1VjFJX2tZSDlpTmpRLU9PX2dBYkRnd0JDU2VVWXhKTEY2NU1tdlgyUHpYclBSckVFNEhVUENkLUk0bGJoYndYZ0dmZS02U3JLWlRGWFA3dVFPWHR1RXJGeGpQTWtPd01odnN3SlluQlU3aUZKSk9hWER2N24wcjMtYU1tX2lNM0Z5cE9LQ2dRWmJadmE0MGZqT0Q0Zmx4WFRnamc4cTg5ODhYdFptSzI4Tjl1ckJCdno1akZpdHlNcnl6OHctN0tz?oc=5",
+   "modelo_id": null,
    "tipo": "Autonomía real",
    "pais": "España"
   },
