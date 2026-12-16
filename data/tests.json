@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-15",
+ "actualizado": "2026-12-16",
  "uruguay": [
   {
    "fecha": "2026-12-11",
@@ -659,6 +659,15 @@
   }
  ],
  "internacional": [
+  {
+   "fecha": "2026-12-16",
+   "titulo": "Prueba Peugeot E-3008 GT Dual Motor AWD: 325 CV y un chasis que reivindica el placer de conducir un eléctrico",
+   "medio": "Highmotor",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZlJlbHhCSDFXbGVrNldLR1d4ZElnY0pXckR0Y1NxdEJSVTJ0ZUdqa09yV3lYM1ViSXNmbG84YmdDWlJXVHA5eFlPVU9vTmlSQmJRTXl6N3BkWUprYjQ2azNDT2hycnFCeDNDcU5wUXNPUVU1MThYSTAyUVI4ZDNBeFVUQWpHWkxmUnRCMS1TVmV1R05GWWhfTzNaOEo3WEY1VXpXdXpCbDg3MWpZRHNzWUVrMUdybmhWMHZxOU53?oc=5",
+   "modelo_id": null,
+   "tipo": "Prueba",
+   "pais": "España"
+  },
   {
    "fecha": "2026-12-15",
    "titulo": "Esta prueba de autonomía enfrenta a 21 coches eléctricos al invierno: estos son los que mejor resisten el frío",
