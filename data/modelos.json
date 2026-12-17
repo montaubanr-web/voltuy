@@ -253,14 +253,14 @@
    "tipo": "BEV",
    "segmento": "Urbano",
    "carroceria": "Auto",
-   "precio_usd": 12990,
+   "precio_usd": 11990,
    "bateria_kwh": 17.65,
    "autonomia_km": 190.0,
    "ciclo": "URSEA",
    "importador": null,
    "ventas_2025": null,
    "destacado": false,
-   "fecha_precio": "2026-11-25",
+   "fecha_precio": "2026-12-17",
    "fuente": "https://mielectrico.uy/explore",
    "fuente_precio": "https://www.autoblog.com.uy/p/precios-0km.html",
    "verificar": false,
@@ -282,14 +282,14 @@
    "tipo": "BEV",
    "segmento": "Urbano",
    "carroceria": "Auto",
-   "precio_usd": 13990,
+   "precio_usd": 12990,
    "bateria_kwh": 15.86,
    "autonomia_km": null,
    "ciclo": null,
    "importador": null,
    "ventas_2025": null,
    "destacado": false,
-   "fecha_precio": "2026-11-25",
+   "fecha_precio": "2026-12-17",
    "fuente": "https://mielectrico.uy/explore",
    "fuente_precio": "https://www.autoblog.com.uy/p/precios-0km.html",
    "verificar": false
@@ -2580,21 +2580,22 @@
   {
    "version": null,
    "tipo": "BEV",
-   "precio_usd": 37990,
+   "precio_usd": 32990,
    "bateria_kwh": 54,
    "autonomia_km": 420,
    "ciclo": "WLTP",
    "importador": null,
    "ventas_2025": null,
    "destacado": false,
-   "fecha_precio": "2026-11",
+   "fecha_precio": "2026-12-17",
    "id": "fiat-600e",
    "marca": "Fiat",
    "modelo": "600e",
    "segmento": "SUV compacto",
    "fuente": "https://www.autoblog.com.uy/2026/02/probamos-al-fiat-600e-loperazione-no-al.html",
    "carroceria": "SUV",
-   "fuente_precio": "https://mielectrico.uy/explore"
+   "fuente_precio": "https://www.autoblog.com.uy/p/precios-0km.html",
+   "verificar": false
   },
   {
    "id": "volkswagen-id-3-pro",
@@ -5605,14 +5606,14 @@
    "version": null,
    "tipo": "BEV",
    "segmento": "SUV mediano",
-   "precio_usd": null,
+   "precio_usd": 48990,
    "bateria_kwh": 88.0,
    "autonomia_km": 610,
    "ciclo": "Fabricante",
    "importador": null,
    "ventas_2025": null,
    "destacado": false,
-   "fecha_precio": null,
+   "fecha_precio": "2026-12-17",
    "fuente": "https://www.elobservador.com.uy/hyundai-eligio-uruguay-el-debut-regional-un-suv-100-electrico-610-kilometros-autonomia-que-ofrece-el-nuevo-modelo-n6060924",
    "ursea": {
     "modelo": "ELEXIO ULTIMATE AWD",
@@ -5623,7 +5624,9 @@
     "autonomia_km": 572.0,
     "certeza": "alta"
    },
-   "carroceria": "SUV"
+   "carroceria": "SUV",
+   "fuente_precio": "https://www.autoblog.com.uy/p/precios-0km.html",
+   "verificar": false
   }
  ]
 }
