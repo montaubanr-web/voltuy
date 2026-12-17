@@ -1,7 +1,79 @@
 {
- "actualizado": "2026-12-14",
+ "actualizado": "2026-12-17",
  "nota": "Videos de YouTube (YouTube Data API). Se muestran con atribución y enlace; los datos se renuevan o borran a los 30 días.",
  "uruguay": [
+  {
+   "id": "PQDncjBnYno",
+   "url": "https://www.youtube.com/watch?v=PQDncjBnYno",
+   "titulo": "Conviene comprar un eléctrico antes de enero? El IMESI en Uruguay",
+   "canal": "Fierro y Números",
+   "fecha": "2026-12-16",
+   "miniatura": "https://i.ytimg.com/vi/PQDncjBnYno/mqdefault.jpg",
+   "resumen": "Desde el 1 de enero de 2027 los autos eléctricos pagan IMESI en Uruguay.",
+   "modelo_id": null,
+   "obtenido": "2026-12-17",
+   "vistas": 1
+  },
+  {
+   "id": "X-FKYosg5FA",
+   "url": "https://www.youtube.com/watch?v=X-FKYosg5FA",
+   "titulo": "Tesla habilitó la conducción autónoma en Uruguay y abrió el debate sobre los autos eléctricos",
+   "canal": "En Perspectiva + VIDEO ",
+   "fecha": "2026-12-16",
+   "miniatura": "https://i.ytimg.com/vi/X-FKYosg5FA/mqdefault.jpg",
+   "resumen": "Desde esta semana, es posible que uno se encuentre por las calles uruguayas con un conductor que ni siquiera apoye las ...",
+   "modelo_id": null,
+   "obtenido": "2026-12-17",
+   "vistas": 1877
+  },
+  {
+   "id": "Q3PvkKOogEk",
+   "url": "https://www.youtube.com/watch?v=Q3PvkKOogEk",
+   "titulo": "FSD llega a Sudamérica! y Tesla busca choferes en Chile | NotiTesla #6",
+   "canal": "Teslatam",
+   "fecha": "2026-12-15",
+   "miniatura": "https://i.ytimg.com/vi/Q3PvkKOogEk/mqdefault.jpg",
+   "resumen": "FSD llegó a Sudamérica!",
+   "modelo_id": null,
+   "obtenido": "2026-12-17",
+   "vistas": 480
+  },
+  {
+   "id": "Vrn_hBB4uQc",
+   "url": "https://www.youtube.com/watch?v=Vrn_hBB4uQc",
+   "titulo": "Probando el tesla deportivo en Punta del Este 🇺🇾🚗",
+   "canal": "Keimi travel",
+   "fecha": "2026-12-15",
+   "miniatura": "https://i.ytimg.com/vi/Vrn_hBB4uQc/mqdefault.jpg",
+   "resumen": "Hace 2 meses llegaron los Tesla an Uruguay: El deportivo y el modelo Y.",
+   "modelo_id": null,
+   "obtenido": "2026-12-17",
+   "vistas": 427
+  },
+  {
+   "id": "BzWe65bKiHg",
+   "url": "https://www.youtube.com/watch?v=BzWe65bKiHg",
+   "titulo": "Fernanda Cardona | Movilidad Eléctrica",
+   "canal": "Canal Once Punta del Este",
+   "fecha": "2026-12-15",
+   "miniatura": "https://i.ytimg.com/vi/BzWe65bKiHg/mqdefault.jpg",
+   "resumen": "Ministra del Ministerio de Industria, Energía y Minería Importante inversión del MIEM en la movilidad eléctrica Trabaja para ...",
+   "modelo_id": null,
+   "obtenido": "2026-12-17",
+   "vistas": 8
+  },
+  {
+   "id": "6A_CcAUozx8",
+   "url": "https://www.youtube.com/watch?v=6A_CcAUozx8",
+   "titulo": "¿Se puede viajar tranquilo en un Tesla por Uruguay?",
+   "canal": "SantiTeslaUy",
+   "fecha": "2026-12-14",
+   "miniatura": "https://i.ytimg.com/vi/6A_CcAUozx8/mqdefault.jpg",
+   "resumen": "Cuánta autonomía tiene realmente un Tesla Model 3 en ruta?",
+   "modelo_id": null,
+   "obtenido": "2026-12-17",
+   "vistas": 16203
+  },
   {
    "id": "vmFYMiI64qI",
    "url": "https://www.youtube.com/watch?v=vmFYMiI64qI",
@@ -11,8 +83,8 @@
    "miniatura": "https://i.ytimg.com/vi/vmFYMiI64qI/mqdefault.jpg",
    "resumen": "On Dec 12, 2026, Tesla Latin America confirmed Full Self-Driving (Supervised) V14 is launching in Chile, Colombia, Uruguay, ...",
    "modelo_id": null,
-   "obtenido": "2026-12-14",
-   "vistas": 1059
+   "obtenido": "2026-12-17",
+   "vistas": 1066
   },
   {
    "id": "JypSBs_X0-k",
@@ -23,8 +95,8 @@
    "miniatura": "https://i.ytimg.com/vi/JypSBs_X0-k/mqdefault.jpg",
    "resumen": "Desde el 1 de enero de 2027, los autos eléctricos vuelven a pagar IMESI en Uruguay.",
    "modelo_id": null,
-   "obtenido": "2026-12-14",
-   "vistas": 373
+   "obtenido": "2026-12-17",
+   "vistas": 742
   },
   {
    "id": "WpW-PLmOTJA",
@@ -35,8 +107,20 @@
    "miniatura": "https://i.ytimg.com/vi/WpW-PLmOTJA/mqdefault.jpg",
    "resumen": "Se inauguraron nuevos centros de carga rápida para vehículos eléctricos en Maldonado.",
    "modelo_id": null,
-   "obtenido": "2026-12-14",
-   "vistas": 1030
+   "obtenido": "2026-12-17",
+   "vistas": 1080
+  },
+  {
+   "id": "2Rs_cgVgYBU",
+   "url": "https://www.youtube.com/watch?v=2Rs_cgVgYBU",
+   "titulo": "Tesla confirma FSD Supervised para Sudamérica: Chile, Colombia, Uruguay y Argentina, sin fecha",
+   "canal": "CCJ Tecno",
+   "fecha": "2026-12-12",
+   "miniatura": "https://i.ytimg.com/vi/2Rs_cgVgYBU/mqdefault.jpg",
+   "resumen": "Confirmado: Tesla anunció que FSD Supervised llegará a Sudamérica.",
+   "modelo_id": null,
+   "obtenido": "2026-12-17",
+   "vistas": 517
   },
   {
    "id": "ncjsWlrRQ6g",
@@ -47,8 +131,8 @@
    "miniatura": "https://i.ytimg.com/vi/ncjsWlrRQ6g/mqdefault.jpg",
    "resumen": "Durante la instalación de dos equipos en la Junta Departamental por parte de UTE, adelantó que desde el Departamento de ...",
    "modelo_id": null,
-   "obtenido": "2026-12-14",
-   "vistas": 249
+   "obtenido": "2026-12-17",
+   "vistas": 289
   },
   {
    "id": "b6Wk-TSAJVE",
@@ -59,107 +143,11 @@
    "miniatura": "https://i.ytimg.com/vi/b6Wk-TSAJVE/mqdefault.jpg",
    "resumen": "Existen posibilidades de que llegue este auto a Uruguay Crédito a por la toma estacionando ...",
    "modelo_id": null,
-   "obtenido": "2026-12-14",
-   "vistas": 3422
-  },
-  {
-   "id": "wRc50wfLZZQ",
-   "url": "https://www.youtube.com/watch?v=wRc50wfLZZQ",
-   "titulo": "¿Por qué Uruguay es el mejor país para pasarse a lo eléctrico?",
-   "canal": "Volt FM",
-   "fecha": "2026-12-10",
-   "miniatura": "https://i.ytimg.com/vi/wRc50wfLZZQ/mqdefault.jpg",
-   "resumen": "Es Uruguay el país perfecto para los autos eléctricos?",
-   "modelo_id": null,
-   "obtenido": "2026-12-14",
-   "vistas": 6107
-  },
-  {
-   "id": "cIXBnBvI4OI",
-   "url": "https://www.youtube.com/watch?v=cIXBnBvI4OI",
-   "titulo": "Uruguay's Electric Turn: 70% EVs & Hybrids by 2026! ⚡🚗 #shorts",
-   "canal": "Clean Titans",
-   "fecha": "2026-12-09",
-   "miniatura": "https://i.ytimg.com/vi/cIXBnBvI4OI/mqdefault.jpg",
-   "resumen": "Uruguay is becoming the top destination for electric vehicles in Latin America.",
-   "modelo_id": null,
-   "obtenido": "2026-12-14",
-   "vistas": 44
-  },
-  {
-   "id": "Wan7p6C6HQo",
-   "url": "https://www.youtube.com/watch?v=Wan7p6C6HQo",
-   "titulo": "Así te entregan un Tesla en Uruguay ⚡",
-   "canal": "Gonzalo Pereira",
-   "fecha": "2026-12-03",
-   "miniatura": "https://i.ytimg.com/vi/Wan7p6C6HQo/mqdefault.jpg",
-   "resumen": "Así fue la experiencia de recibir mi primer Tesla Model 3 en Uruguay.",
-   "modelo_id": null,
-   "obtenido": "2026-12-10",
-   "vistas": 2080
-  },
-  {
-   "id": "LTg7l9DPTgk",
-   "url": "https://www.youtube.com/watch?v=LTg7l9DPTgk",
-   "titulo": "Viajar con auto de Buenos Aires a Colonia en el buque eléctrico más grande del mundo China Zorrilla",
-   "canal": "Fórmulas y Sabores.",
-   "fecha": "2026-12-03",
-   "miniatura": "https://i.ytimg.com/vi/LTg7l9DPTgk/mqdefault.jpg",
-   "resumen": "En este video te mostramos cómo es viajar con auto de Buenos Aires a Colonia del Sacramento a bordo del China Zorrilla, ...",
-   "modelo_id": null,
-   "obtenido": "2026-12-10",
-   "vistas": 36718
-  },
-  {
-   "id": "Y_hUSjIqZNc",
-   "url": "https://www.youtube.com/watch?v=Y_hUSjIqZNc",
-   "titulo": "¿Cargar tu auto eléctrico en 5 minutos? Ya llega a Uruguay ⚡ #cine #podcast #negociocreativo",
-   "canal": "Desde Cero - Podcast",
-   "fecha": "2026-12-01",
-   "miniatura": "https://i.ytimg.com/vi/Y_hUSjIqZNc/mqdefault.jpg",
-   "resumen": "Cargar el auto en 5 minutos?",
-   "modelo_id": null,
-   "obtenido": "2026-12-14",
-   "vistas": 262
-  },
-  {
-   "id": "l1WmVtc0hIc",
-   "url": "https://www.youtube.com/watch?v=l1WmVtc0hIc",
-   "titulo": "ME COMPRÉ el NUEVO TESLA MODEL Y 2027 y es una LOCURA 😱",
-   "canal": "Fabri Lemus",
-   "fecha": "2026-12-01",
-   "miniatura": "https://i.ytimg.com/vi/l1WmVtc0hIc/mqdefault.jpg",
-   "resumen": "Me compré el NUEVO TESLA MODEL Y 2027 en Uruguay!",
-   "modelo_id": "tesla-model-y-rwd",
-   "obtenido": "2026-12-07",
-   "vistas": 20352
-  },
-  {
-   "id": "Iu74iPArGsc",
-   "url": "https://www.youtube.com/watch?v=Iu74iPArGsc",
-   "titulo": "¿Vale la pena un ELÉCTRICO tan barato? 🤔 JMEV 2",
-   "canal": "Alexis Martinovic",
-   "fecha": "2026-11-27",
-   "miniatura": "https://i.ytimg.com/vi/Iu74iPArGsc/mqdefault.jpg",
-   "resumen": "Este es el JMEV 2, uno de los eléctricos más económicos de Uruguay, solo cuesta US$ 13.990 nomás y me animé a hacer un ...",
-   "modelo_id": null,
-   "obtenido": "2026-12-07",
-   "vistas": 16738
+   "obtenido": "2026-12-17",
+   "vistas": 3633
   }
  ],
  "internacional": [
-  {
-   "id": "aHqemlOoeMA",
-   "url": "https://www.youtube.com/watch?v=aHqemlOoeMA",
-   "titulo": "BYD Ti7 Review – BANNED in the EU, but is it better than a DEFENDER?",
-   "canal": "What Car?",
-   "fecha": "2026-12-07",
-   "miniatura": "https://i.ytimg.com/vi/aHqemlOoeMA/mqdefault.jpg",
-   "resumen": "The BYD Ti7 has been banned from sale in the EU after Land Rover claimed its a slavish imitation of the Defender but you can ...",
-   "modelo_id": "byd-han-gs-700-fwd",
-   "obtenido": "2026-12-10",
-   "vistas": 709286
-  },
   {
    "id": "rtZWDVJ7TJw",
    "url": "https://www.youtube.com/watch?v=rtZWDVJ7TJw",
@@ -169,44 +157,80 @@
    "miniatura": "https://i.ytimg.com/vi/rtZWDVJ7TJw/mqdefault.jpg",
    "resumen": "Herbert Diess, who ran the Volkswagen Group from 2018 to 2022, has told Europeans a Chinese EV could be worth practically ...",
    "modelo_id": null,
-   "obtenido": "2026-12-14",
-   "vistas": 337350
+   "obtenido": "2026-12-17",
+   "vistas": 491070
   },
   {
-   "id": "v3ARZCwB3nA",
-   "url": "https://www.youtube.com/watch?v=v3ARZCwB3nA",
-   "titulo": "BYD Ti7 - Try NOT to want one.",
-   "canal": "Cars Uncovered ",
-   "fecha": "2026-12-07",
-   "miniatura": "https://i.ytimg.com/vi/v3ARZCwB3nA/mqdefault.jpg",
-   "resumen": "Lets go hotfoots it off to the studio for a sneak peek at BYDs first seven-seater in the UK, the ...",
+   "id": "sZ34CbyNH0c",
+   "url": "https://www.youtube.com/watch?v=sZ34CbyNH0c",
+   "titulo": "Honda's First EV Actually Make Sense?  Honda Alpha Extreme Decode!",
+   "canal": "Biturbo Media",
+   "fecha": "2026-12-14",
+   "miniatura": "https://i.ytimg.com/vi/sZ34CbyNH0c/mqdefault.jpg",
+   "resumen": "Honda Alpha is finally here but how does Hondas first EV stack up against Indias best electric SUVs?",
    "modelo_id": null,
-   "obtenido": "2026-12-10",
-   "vistas": 310784
+   "obtenido": "2026-12-17",
+   "vistas": 311583
   },
   {
-   "id": "BkhYDEFnrns",
-   "url": "https://www.youtube.com/watch?v=BkhYDEFnrns",
-   "titulo": "Cheapest Luxury EV 😳 but how? | Mahindra XEV 9e STILUXE all details ",
-   "canal": "King Indian",
-   "fecha": "2026-12-08",
-   "miniatura": "https://i.ytimg.com/vi/BkhYDEFnrns/mqdefault.jpg",
-   "resumen": "Mahindra XEV 9e STILUXE is here, and this time Mahindra is bringing luxury electric SUV ownership within reach with BaaS ...",
+   "id": "JuBtCGoPduU",
+   "url": "https://www.youtube.com/watch?v=JuBtCGoPduU",
+   "titulo": "2027 Lexus TZ: New 3-Row EV For Luxury Families",
+   "canal": "Doug DeMuro",
+   "fecha": "2026-12-15",
+   "miniatura": "https://i.ytimg.com/vi/JuBtCGoPduU/mqdefault.jpg",
+   "resumen": "A better deal starts with better data at: ...",
    "modelo_id": null,
-   "obtenido": "2026-12-10",
-   "vistas": 252952
+   "obtenido": "2026-12-17",
+   "vistas": 298894
   },
   {
-   "id": "QFC5qDIc11c",
-   "url": "https://www.youtube.com/watch?v=QFC5qDIc11c",
-   "titulo": "Something Big is Happening In Ola Electric !",
-   "canal": "Rahul Jain",
-   "fecha": "2026-12-09",
-   "miniatura": "https://i.ytimg.com/vi/QFC5qDIc11c/mqdefault.jpg",
-   "resumen": "Ola Electrics stock has crashed nearly 70% from its all-time high, yet ace investor Mukul Agrawal has reportedly bought around ...",
+   "id": "QGlmH2x0GDk",
+   "url": "https://www.youtube.com/watch?v=QGlmH2x0GDk",
+   "titulo": "New Tata Tiago EV 24kWh Ownership Review | 27,851 KM in Just 6 Months | All Positive & Negatives",
+   "canal": "Amar Drayan",
+   "fecha": "2026-12-12",
+   "miniatura": "https://i.ytimg.com/vi/QGlmH2x0GDk/mqdefault.jpg",
+   "resumen": "In this video, we bring you a detailed ownership review of the Tata Tiago EV Long Range 24kWh Top Variant.",
    "modelo_id": null,
-   "obtenido": "2026-12-14",
-   "vistas": 174556
+   "obtenido": "2026-12-17",
+   "vistas": 287199
+  },
+  {
+   "id": "PGnPJXBnUlw",
+   "url": "https://www.youtube.com/watch?v=PGnPJXBnUlw",
+   "titulo": "¿Cuánto dura la batería de un coche eléctrico? Los datos de más de 22.600 coches",
+   "canal": "ElecTrips",
+   "fecha": "2026-12-10",
+   "miniatura": "https://i.ytimg.com/vi/PGnPJXBnUlw/mqdefault.jpg",
+   "resumen": "La batería de un eléctrico dura cinco años y luego hay que tirar el coche.",
+   "modelo_id": null,
+   "obtenido": "2026-12-17",
+   "vistas": 229679
+  },
+  {
+   "id": "PWhJG0DOlFg",
+   "url": "https://www.youtube.com/watch?v=PWhJG0DOlFg",
+   "titulo": "Full पैसा वसूल CAR in the SEGMENT - IGNORE करना मुश्किल इस XEV 9S को !",
+   "canal": "DDS",
+   "fecha": "2026-12-12",
+   "miniatura": "https://i.ytimg.com/vi/PWhJG0DOlFg/mqdefault.jpg",
+   "resumen": "I recently purchased the Mahindra XEV 9S as my daily driver.",
+   "modelo_id": null,
+   "obtenido": "2026-12-17",
+   "vistas": 211067
+  },
+  {
+   "id": "OFnAuZOn7Es",
+   "url": "https://www.youtube.com/watch?v=OFnAuZOn7Es",
+   "titulo": "₹6.5 Lakh Electric Car with 300KM Range! | JSW's 3 New EVs | Honda QC3 | EVTALKS #518 ",
+   "canal": "EV Gyan",
+   "fecha": "2026-12-13",
+   "miniatura": "https://i.ytimg.com/vi/OFnAuZOn7Es/mqdefault.jpg",
+   "resumen": "Welcome back to EVTALKS , your weekly dose of electric vehicle news, industry updates, new launches and breakthrough ...",
+   "modelo_id": null,
+   "obtenido": "2026-12-17",
+   "vistas": 172489
   },
   {
    "id": "-dfnXEnmQr8",
@@ -219,30 +243,6 @@
    "modelo_id": null,
    "obtenido": "2026-12-14",
    "vistas": 168075
-  },
-  {
-   "id": "PWhJG0DOlFg",
-   "url": "https://www.youtube.com/watch?v=PWhJG0DOlFg",
-   "titulo": "Full पैसा वसूल CAR in the SEGMENT - IGNORE करना मुश्किल इस XEV 9S को !",
-   "canal": "DDS",
-   "fecha": "2026-12-12",
-   "miniatura": "https://i.ytimg.com/vi/PWhJG0DOlFg/mqdefault.jpg",
-   "resumen": "I recently purchased the Mahindra XEV 9S as my daily driver.",
-   "modelo_id": null,
-   "obtenido": "2026-12-14",
-   "vistas": 167479
-  },
-  {
-   "id": "QGlmH2x0GDk",
-   "url": "https://www.youtube.com/watch?v=QGlmH2x0GDk",
-   "titulo": "New Tata Tiago EV 24kWh Ownership Review | 27,851 KM in Just 6 Months | All Positive & Negatives",
-   "canal": "Amar Drayan",
-   "fecha": "2026-12-12",
-   "miniatura": "https://i.ytimg.com/vi/QGlmH2x0GDk/mqdefault.jpg",
-   "resumen": "In this video, we bring you a detailed ownership review of the Tata Tiago EV Long Range 24kWh Top Variant.",
-   "modelo_id": null,
-   "obtenido": "2026-12-14",
-   "vistas": 143997
   }
  ]
 }
