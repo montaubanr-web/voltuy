@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16",
+ "actualizado": "2026-12-17",
  "uruguay": [
   {
    "fecha": "2026-12-11",
@@ -258,6 +258,14 @@
    "tipo": "Prueba"
   },
   {
+   "fecha": "2026-01-29",
+   "titulo": "Probamos al Chevrolet Captiva EV: estrategia de nuevas energías",
+   "medio": "Autoblog",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA0dXhqRDBMN0JWT3Zrb3VuVEU3TTh3TWlRZWhSaGdHVE90ZHlrbmtsM2hRUXB4ZGpnTWQ0ZlZIQ21DQXlCeVVFMm1rTFREazVvaXQ1MDloQmQtT2hIRzR5NklDQl9FNTd4T3BiSFJKX3loZ3F5RWdNV1lBZnRzZw?oc=5",
+   "modelo_id": "chevrolet-captiva-ev",
+   "tipo": "Prueba"
+  },
+  {
    "fecha": "2026-01-16",
    "titulo": "Prueba: Geely EX2 Max (39,4 kWh)",
    "medio": "Autoblog",
@@ -434,6 +442,14 @@
    "tipo": "Prueba"
   },
   {
+   "fecha": "2024-09-27",
+   "titulo": "Prueba: BYD Yuan Pro GS (45,12 kWh)",
+   "medio": "Autoblog",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9Nc0JvUmF5ellTODFRai1xRU5JMUFpZmpZMUtFSloyd1huZjRVQk9zZ3ZocFNMV3FUQjN4R0h2VXZtWmhFclhxSzAxTl9vcDBnTjBMRmJ2TGl4SUhTVzZEbVFaSjBNV0Jhc2dyTkM4dy05Q0VjbW83eTdac2M?oc=5",
+   "modelo_id": "byd-yuan-pro-gs",
+   "tipo": "Prueba"
+  },
+  {
    "fecha": "2024-09-23",
    "titulo": "Probamos al BYD Yuan Pro: dinastía que conquista océanos",
    "medio": "Autoblog",
@@ -458,10 +474,26 @@
    "tipo": "Prueba"
   },
   {
+   "fecha": "2024-08-02",
+   "titulo": "Prueba: JAC E-S3 Ytterby (41 kWh)",
+   "medio": "Autoblog",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9ENEw1LWVlZV92MXZWVVpMTnQ1c3ZkMnhJb2ZRVk0tTXJ4R1JvVVpFdzhEN204bE56TkdIaHFIU1dhZmdJdzhIYUMtSndmVGc1WXRKTmlaajZhYkRvajZidENaT0lSV0d6U2FvWjB5Tm5aMTdHRmp4TTlCZw?oc=5",
+   "modelo_id": "jac-e-s3-ytterby",
+   "tipo": "Prueba"
+  },
+  {
    "fecha": "2024-07-26",
    "titulo": "Prueba: Volvo EX30 Plus Single Engine Extended Range (E60) RWD (69 kWh)",
    "medio": "Autoblog",
    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQOWxWY3hMMXpLdWhaWWdPY2dIbXY2eWlJYzdQUjk4bVhHV2NQdUJCdUZ6VHNNdjhmQXZibjJsbkJ4dFR4MVZiSXVLUDE2ZGVwQVd1blFWcVpRZzBlVjR5V1J2Yzg4dUFReHkySHVkQ2pIbzhWckdiRzdfRGxoZjBTX1VmYw?oc=5",
+   "modelo_id": null,
+   "tipo": "Prueba"
+  },
+  {
+   "fecha": "2024-07-19",
+   "titulo": "Prueba doble: Hyundai Kona Hybrid Safe 1.6 GDi DCT y Electric Limited Standard Range (48,4 kWh)",
+   "medio": "Autoblog",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOS3FweUZLMm9VZEZWdmY0dXZHbnRZbWtqYUZmUFBsdWlNZFppaGctX1hrekhFY3BCYVNXM0pMYXZNT2t1cndhMnBhaTVGT0t2Nm1wSlg1M2l0eDJTYkZLbDZlSTFkRVJsY1hYbmtuOUloeTRvczJ0NkRleXV4R1NlVmxlS3E?oc=5",
    "modelo_id": null,
    "tipo": "Prueba"
   },
