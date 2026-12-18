@@ -1,6 +1,14 @@
 {
- "actualizado": "2026-12-17",
+ "actualizado": "2026-12-18",
  "uruguay": [
+  {
+   "fecha": "2026-12-18",
+   "titulo": "Prueba: Hyundai Elexio Limited FWD (62 kWh)",
+   "medio": "Autoblog",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNT3ZKWnY2eWFnLUZMZDBWaEJlMko2QzBxZEpBaU1LZG1NRHlPYjZaeC1lRTNhVXFiaThjZl9ldTVOOWpZdXFCNFJxVTR1Ymg1YmRnZG5lQlVuSHcyR09jLUU0VkZPQzRxWGpyMUI3UVk1QXpfQlVWMkxZTU5abTA4UUQ2VjBqUEpl?oc=5",
+   "modelo_id": "hyundai-elexio",
+   "tipo": "Prueba"
+  },
   {
    "fecha": "2026-12-11",
    "titulo": "Prueba: Nevo Q05 Elite (51,9 kWh)",
@@ -334,6 +342,14 @@
    "titulo": "Prueba: Chevrolet Spark EUV Activ (41,9 kWh)",
    "medio": "Autoblog",
    "url": "https://www.autoblog.com.uy/2025/08/prueba-chevrolet-spark-euv-activ-419-kwh.html",
+   "modelo_id": "chevrolet-spark-euv",
+   "tipo": "Prueba"
+  },
+  {
+   "fecha": "2025-08-11",
+   "titulo": "Probamos al Chevrolet Spark EUV: volvió en forma de crossover eléctrico",
+   "medio": "Autoblog",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPT0xnRzFSWTZtdVc1N0xDX1F0Rm1hLXZhaVVpdG9tTVM5UHRvaUJuWnZicGpFbFh4R3NqVUJTT0o4ckpPTE9FeUlSQ0JrTkpaRVEyenBHeUhkZjk3MER0ZjRZd05PRGlCSHl0N2Q4b0J3akZqNFlmVUQ5ak9VXzRHSEpESGpoZw?oc=5",
    "modelo_id": "chevrolet-spark-euv",
    "tipo": "Prueba"
   },

@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-17",
+ "fecha": "2026-12-18",
  "fuentes": {
   "importador": false,
   "mercadolibre": false,
@@ -55,9 +55,17 @@
    "tipo": "diferencia_referencia",
    "id": "changan-lumin-35-kw",
    "modelo": "Changan Lumin 35 kW",
-   "actual": 12990,
+   "actual": 11990,
    "referencia": 13990,
    "fuente": "https://mielectrico.uy/autos-electricos/changan-lumin-35kw"
+  },
+  {
+   "tipo": "diferencia_referencia",
+   "id": "jmc-jmev-ev2-30-kw",
+   "modelo": "JMC JMEV EV2 30 kW",
+   "actual": 12990,
+   "referencia": 13990,
+   "fuente": "https://mielectrico.uy/autos-electricos/jmc-jmev-ev2-30-kw"
   },
   {
    "tipo": "diferencia_referencia",
@@ -266,6 +274,14 @@
    "actual": 37990,
    "referencia": 31990,
    "fuente": "https://mielectrico.uy/autos-electricos/mg-zs-ev-2024"
+  },
+  {
+   "tipo": "diferencia_referencia",
+   "id": "fiat-600e",
+   "modelo": "Fiat 600e",
+   "actual": 32990,
+   "referencia": 37990,
+   "fuente": "https://mielectrico.uy/autos-electricos/fiat-600e"
   },
   {
    "tipo": "diferencia_referencia",

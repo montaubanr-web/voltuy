@@ -1,6 +1,22 @@
 {
- "actualizado": "2026-12-17",
+ "actualizado": "2026-12-18",
  "uruguay": [
+  {
+   "fecha": "2026-12-17",
+   "titulo": "Autos eléctricos más accesibles, IA y el factor chino: las tendencias que redefinen la industria",
+   "resumen": "",
+   "fuente": "El Mostrador",
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNUDExNW5zcXJnQ2lMTm9nbFFUeXhFWHNyTVd3emF2RzVEazlaOGtKV0VZeDNMZkV5VUJwQWpWaVJXOTFacm1yc3ZZazJLZHVCMDlVbmVQdTM3SDJBVDBnTXoxbVU4cVhCNlBFSWlnb3ZvMWZSS1dYUlBROTRBZjlla1I4cmVzTFBwT3RiNWs3M2pseHFpVWVCRXE2OGlaVGFNcDBueGM3MF9GcjBORXYwLVBiQ2swNGY1TDdOT284ZnZsQ3l0czFSRlJ6T1N1NjhXYW5aS3pQeVoyOWhGc2JNdkRWei1jd0htLUY0?oc=5",
+   "categoria": "General"
+  },
+  {
+   "fecha": "2026-12-16",
+   "titulo": "La guerra fría de los autos eléctricos: por ahora gana China | Especial Connectas",
+   "resumen": "",
+   "fuente": "Aristegui Noticias",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPbGlVVUs1d1R3VzBUcHdTSGljY3BsVTdCZ25fTzJrM1AwN0lLUFJIbzlDTjIyTy11TXpDMTV3WjBxYmptVk9nNFJKVFlFUGV1WGVnTXRISWJEdTFiVUs2ZVl3eDM2RzZzWWo3Vk5feFpibDlRcTQzWlRIelVtaEZQdWFlWG9YOTZhampvNjRHcjE0SDVROTZvUm0zSlBISmdnT3RLOUlacVNPeXNxaE9QUTRnQXlXY2t5N3lLdGl2OWRrNnpJSUNuMElWTUg?oc=5",
+   "categoria": "General"
+  },
   {
    "fecha": "2026-12-15",
    "titulo": "UTE amplía su red de carga para autos eléctricos y apunta a alcanzar los 1.000 puntos en Uruguay",
@@ -55,6 +71,22 @@
    "resumen": "",
    "fuente": "Autoblog Uruguay",
    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQOUYzMk5xcDl2alhHNk9qWmxXR3o1M3lKV2JyYjlLMlNDZ1dBRDNRMG15NUNITWp4Mjc0S3pLNUtsN3hwNTBGaDFhRHNpakd6M0tzTVhwajNrZEVPNEVvY0E4bk1ZMTl2UXRTSG9ZZW1BR2JTZmZieHRjeFdjcFEyd2QtcXp0dw?oc=5",
+   "categoria": "General"
+  },
+  {
+   "fecha": "2026-12-14",
+   "titulo": "Movilidad eléctrica en la región a octubre de 2026: líderes, repuntes y el lugar de Chile",
+   "resumen": "",
+   "fuente": "The Clinic",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdFRmTTlNRkI1M3ZPT1IzUnBsRHRCQnc5YzFPRWRhUnV3THhFU1AtZTEtS2FCRWxhMF9hbVVzcU1VWFVWN2NLUTAwcFFZTm9yTGRZMXRWdUNoT2IwYmk3SFZKd3J1bmRfTEUzTTQtNEwyZHpEeFJqYWkzYlZCWVNUamRwRmVUcjZJNk91MVhGalZLd2VB?oc=5",
+   "categoria": "General"
+  },
+  {
+   "fecha": "2026-12-14",
+   "titulo": "El Tesla \"que se maneja solo\" llegará pronto a la Argentina: cómo funciona el sistema y cuánto costará",
+   "resumen": "",
+   "fuente": "Infocielo",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPaUI0Z3VIeUM5M2dwOWN1V2xtVGk4bHVtU2FzbGE1V0w0b0g5WmF5TkJtbXhBazdzNmN2YmZpdHlOdmpDSHNXZkdGOERqNWpQcE81MUZGRS1za1NrcGM5dFMzODJYQzBOVXA1X3lyX3d6MEQ4MFhOTjh3OS1Kbnh2TUNQU2YtM2dnYmlpSDZuS1BaRjMyTFVDOHNQSExtVmhDMUdvZzQwcUZucUZEbEtrWFVpN19QcHRxU1ZMa1loYUwwdzQ3dGx0OGd0X2ZtVjNNWWc?oc=5",
    "categoria": "General"
   },
   {
@@ -608,41 +640,33 @@
    "fuente": "Ambito",
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPTEJDZEt6TWFJZGo4TkwxbE1IYi03OUxpU2VFbjNVOFFzeDRQQWNkN0hFX0YxWU1IMllNRVR5R0w3S0V3c2xrY2FxNXF4ZTJfVnlZbzJ0cFVtRmtFMWpseU9NcnFFNW1vXzN0LVlJbVVBRG5lWUcyMmNmRFo1UXNsekpkS3duMEJISUdhLVFIS215UHk4N21najVUOUhxMFFZM3JPWUt2VUcxS19YbVY2M2NDZmZwSFBzUkp2WGFQUzjSAcYBQVVfeXFMT0lJYkpwMnRKTjRZdVdhX3lGcjJod2VDYVJ6S25SaGN6V2NGM3BDQXZkUTBDY3p0cnZOcVFZOGNVNzVIX0xsNzV2YURMeGpSUFp5eHVmUWdEWllVN18wcXJGeWtzeXI1MWFYclRXbWtCN09QQm82el9PeWtnZkFGak1XVVhrbW5iWHdUM05CTXA1U0hJRWlPNkFHYXR3ekIwbmdsRFVpTW5kYi1TRXR1LWxTSGFoUFRZUUZOamZqY2hKazU2TVpR?oc=5",
    "categoria": "Mercado"
-  },
-  {
-   "fecha": "2026-12-01",
-   "titulo": "GM Next 2026: el Chevrolet Joy EV llegará a Uruguay en 2027",
-   "resumen": "",
-   "fuente": "Autoblog Uruguay",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE85TjNVZDFTeVItbEtHSkd2VENIWlJZMm1rZWJ5eVFJenBEV3lTVWQtODZCbFV1cFA1bi1uek9WejhwalJldk5ud2QxZjl2MkhtOHM2MTByeGd3aUU0Vm5J?oc=5",
-   "categoria": "General"
-  },
-  {
-   "fecha": "2026-11-30",
-   "titulo": "Qué gana una Estación de Servicio por instalar un cargador eléctrico",
-   "resumen": "",
-   "fuente": "Surtidores.com.ar",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZklqUmx4VUJsT21lOGVTLUQtNExNN3I2NG9sSkRvRWpnWFo2aVRGeFpvaDlaeGwwTU5LWFEzSEJJazZQUTBaRkl0QmlEY2stV0JQQTJKd0dqZ2lNcFlVclJrT0lMblNjSjNodWJheWxVUHhHMDRWVnFNRWxkTTdsSFNkaU5zN2R5M1RoTjB5UmpiV2NIYU9SZk10cw?oc=5",
-   "categoria": "Carga"
-  },
-  {
-   "fecha": "2026-11-30",
-   "titulo": "En medio del boom de los eléctricos, Uruguay refuerza su infraestructura de carga - El Economista",
-   "resumen": "",
-   "fuente": "Últimas noticias económicas y financieras",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQ0NSZ3hvSm4zbXF6UndmNkZFQmU5TEc2Ri0tVERkWUxTNk9QUW4zWXNqMDVtc09KbFlOT2hzb0dXZXMtQUFncXByN2s3RTFuZmdmcS1KWXBHb2tKR25NVElZLVpvaklfdjZmM1dLNFlCWWVnam8wN3VTd0ExcUVkWFlPcjdQS2gxekk2MWZxOW9SRXNjODBzalNKU0l5YnROZzUzSmxLYk9Xa2dG0gGyAUFVX3lxTE10ODByOGdoMGRtbmQyU2ZWQ0dpYjhSaEZfTDViWDV5UmJzVGVHU0djRXNzQjBkUFhRVUVKUGctUFRHeGtJdUtCVUR2a2gyNUFCLTZrXzZxRjV4ekRuOHJvaWQwSzNLSm9xcy1kLTNzWkp4blVGNlo2anI1cmpFXzNmX0c1eG4wVkdqajVvZll1V0JSb1BFQkVadldpLTY3cm1Wa1poWWQyYnM2QjJaNmVLRXc?oc=5",
-   "categoria": "Carga"
-  },
-  {
-   "fecha": "2026-11-30",
-   "titulo": "Autos eléctricos y demanda energética: cómo pueden aprovechar las Estaciones de Servicio la flexibilidad eléctrica",
-   "resumen": "",
-   "fuente": "Surtidores LATAM",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVGtLNVRuSDVmSVY5a3NldzVnMEc0c0toOVpTX1NiRWNzcm9LM21ObEhGM1dZQTFMSzdfaGgwdFdIS28yWklzcDBjaU1CMDY0b1dkT3lwb2xQelEwZFZUQTRKS1h1Qjh6SWxFX0UybVpYRFZRdUhBMFJfbXJ1MXRkUW5xUU16VnE5QjdTc3J5T3R4em5DLTc1cDBzRjk0UQ?oc=5",
-   "categoria": "General"
   }
  ],
  "internacional": [
+  {
+   "fecha": "2026-12-18",
+   "titulo": "Porsche Couldn’t Hold Off China At The Nurburgring For Long",
+   "resumen": "",
+   "fuente": "InsideEVs",
+   "url": "https://insideevs.com/news/819329/denza-byd-nurburgring-lap-record/",
+   "categoria": "General"
+  },
+  {
+   "fecha": "2026-12-18",
+   "titulo": "Hyundai EV Drivers Get Seamless Access To Over 20,000 Tesla Superchargers In Europe",
+   "resumen": "",
+   "fuente": "InsideEVs",
+   "url": "https://insideevs.com/news/819330/tesla-supercharger-europe-charge-myhyundai/",
+   "categoria": "Carga"
+  },
+  {
+   "fecha": "2026-12-18",
+   "titulo": "GM EV Drivers Get Seamless Access To Over 2,300 New Fast Chargers",
+   "resumen": "",
+   "fuente": "InsideEVs",
+   "url": "https://insideevs.com/news/819309/chevrolet-cadillac-gmc-ev-seamless-red-e-charging/",
+   "categoria": "Carga"
+  },
   {
    "fecha": "2026-12-17",
    "titulo": "Candela raises another €25 million to scale its flying electric ferries around the world",
@@ -657,6 +681,278 @@
    "resumen": "",
    "fuente": "InsideEVs",
    "url": "https://insideevs.com/news/819167/scout-erev-battery-failure-engine-patents/",
+   "categoria": "Batería"
+  },
+  {
+   "fecha": "2026-12-17",
+   "titulo": "Colorado is offering up to $7,500 off a new EV – but there’s a catch",
+   "resumen": "",
+   "fuente": "Electrek",
+   "url": "https://electrek.co/2026/12/17/colorado-is-offering-up-to-7500-off-a-new-ev-but-theres-a-catch/",
+   "categoria": "General"
+  },
+  {
+   "fecha": "2026-12-17",
+   "titulo": "Which $30,000 EV offers the most value?",
+   "resumen": "",
+   "fuente": "Electrek",
+   "url": "https://electrek.co/2026/12/17/30000-ev-offers-most-value/",
+   "categoria": "General"
+  },
+  {
+   "fecha": "2026-12-17",
+   "titulo": "BMW’s new iX4 promises 400+ miles of range, and it’s almost here [Images]",
+   "resumen": "",
+   "fuente": "Electrek",
+   "url": "https://electrek.co/2026/12/17/bmws-new-ix4-400-miles-range-almost-here-images/",
+   "categoria": "General"
+  },
+  {
+   "fecha": "2026-12-17",
+   "titulo": "Wawa now offers EV charging at 1 in 4 stores",
+   "resumen": "",
+   "fuente": "Electrek",
+   "url": "https://electrek.co/2026/12/17/wawa-now-offers-ev-charging-at-1-in-4-stores/",
+   "categoria": "Carga"
+  },
+  {
+   "fecha": "2026-12-17",
+   "titulo": "Chevy, GMC, and Cadillac EV drivers gain access to another 900 fast chargers",
+   "resumen": "",
+   "fuente": "Electrek",
+   "url": "https://electrek.co/2026/12/17/chevy-gmc-cadillac-ev-drivers-gain-access-to-another-900-fast-chargers/",
+   "categoria": "Carga"
+  },
+  {
+   "fecha": "2026-12-17",
+   "titulo": "Volvo wants to make charging your EV at home cheaper, with cash back",
+   "resumen": "",
+   "fuente": "Electrek",
+   "url": "https://electrek.co/2026/12/17/volvo-charging-ev-at-home-cheaper-with-cash-back/",
+   "categoria": "Carga"
+  },
+  {
+   "fecha": "2026-12-17",
+   "titulo": "Tesla claims zero Robotaxi injuries, but Waymo’s rules would count two",
+   "resumen": "",
+   "fuente": "Electrek",
+   "url": "https://electrek.co/2026/12/17/tesla-robotaxi-zero-injuries-waymo-safety-data/",
+   "categoria": "General"
+  },
+  {
+   "fecha": "2026-12-17",
+   "titulo": "Yozma launches IN 11 Pro e-dirt bike + $395 exclusive savings, Bluetti 1,005Wh Elite 100 Mini power station hits new $379 low, more",
+   "resumen": "",
+   "fuente": "Electrek",
+   "url": "https://electrek.co/2026/12/17/yozma-launches-in-11-pro-electric-dirt-bike/",
+   "categoria": "Lanzamiento"
+  },
+  {
+   "fecha": "2026-12-17",
+   "titulo": "Audi’s next SUV will have Scout DNA",
+   "resumen": "",
+   "fuente": "Electrek",
+   "url": "https://electrek.co/2026/12/17/audis-next-suv-scout-dna/",
+   "categoria": "General"
+  },
+  {
+   "fecha": "2026-12-17",
+   "titulo": "Congress passes bill that will make cars more expensive, kill US auto industry",
+   "resumen": "",
+   "fuente": "Electrek",
+   "url": "https://electrek.co/2026/12/17/house-passes-bill-to-make-cars-more-expensive-hasten-us-autos-demise/",
+   "categoria": "General"
+  },
+  {
+   "fecha": "2026-12-17",
+   "titulo": "Tesla Cybercab drives onto pedestrian-only Miami Beach walkway, cyclist stops it",
+   "resumen": "",
+   "fuente": "Electrek",
+   "url": "https://electrek.co/2026/12/17/tesla-cybercab-miami-beach-beachwalk-cyclist/",
+   "categoria": "General"
+  },
+  {
+   "fecha": "2026-12-17",
+   "titulo": "Nissan kills $30,000 LEAF in the US, raising starting price by $5,200",
+   "resumen": "",
+   "fuente": "Electrek",
+   "url": "https://electrek.co/2026/12/17/nissan-leaf-2027-us-price-30000-model-killed/",
+   "categoria": "Precios"
+  },
+  {
+   "fecha": "2026-12-17",
+   "titulo": "BYD takes Nürburgring production EV record back from Porsche in 6:50",
+   "resumen": "",
+   "fuente": "Electrek",
+   "url": "https://electrek.co/2026/12/17/byd-denza-z-nurburgring-production-ev-record-porsche/",
+   "categoria": "Mercado"
+  },
+  {
+   "fecha": "2026-12-17",
+   "titulo": "Mitsubishi heat pump owners can now get paid to help the grid",
+   "resumen": "",
+   "fuente": "Electrek",
+   "url": "https://electrek.co/2026/12/17/mitsubishi-heat-pump-owners-can-now-get-paid-to-help-the-grid/",
+   "categoria": "General"
+  },
+  {
+   "fecha": "2026-12-17",
+   "titulo": "Scout's Factory Will Also Build A Rugged Audi SUV",
+   "resumen": "",
+   "fuente": "InsideEVs",
+   "url": "https://insideevs.com/news/819255/scout-does-audi-factory-expansion/",
+   "categoria": "General"
+  },
+  {
+   "fecha": "2026-12-17",
+   "titulo": "Nissan Leaf Base Model Canceled: Another Affordable EV Bites The Dust",
+   "resumen": "",
+   "fuente": "InsideEVs",
+   "url": "https://insideevs.com/news/819252/nissan-leaf-ev-cheapest-model-dead/",
+   "categoria": "General"
+  },
+  {
+   "fecha": "2026-12-17",
+   "titulo": "Voltpost’s Lamppost EV Chargers Are Now Live Across Connecticut",
+   "resumen": "",
+   "fuente": "InsideEVs",
+   "url": "https://insideevs.com/news/819147/voltpost-pole-mounted-ev-chargers-connecticut/",
+   "categoria": "Carga"
+  },
+  {
+   "fecha": "2026-12-17",
+   "titulo": "This Compact All-In-One Powertrain Can Turn An EV Into A Hybrid Cheaply And Quickly",
+   "resumen": "",
+   "fuente": "InsideEVs",
+   "url": "https://insideevs.com/news/819176/all-in-one-powertrain-turns-evs-to-hybrid-horse-f20/",
+   "categoria": "General"
+  },
+  {
+   "fecha": "2026-12-17",
+   "titulo": "BYD Sealion 7 Test: 500 km WLTP – at a competitive price",
+   "resumen": "",
+   "fuente": "electrive",
+   "url": "https://www.electrive.com/2026/12/17/byd-sealion-7-test-500-km-wltp-at-a-competitive-price/",
+   "categoria": "Precios"
+  },
+  {
+   "fecha": "2026-12-17",
+   "titulo": "US Senate approves tighter ban on cars from China",
+   "resumen": "",
+   "fuente": "electrive",
+   "url": "https://www.electrive.com/2026/12/17/us-senate-approves-tighter-ban-on-cars-from-china/",
+   "categoria": "General"
+  },
+  {
+   "fecha": "2026-12-17",
+   "titulo": "Renault Twingo misses out on stars in Euro NCAP crash test",
+   "resumen": "",
+   "fuente": "electrive",
+   "url": "https://www.electrive.com/2026/12/17/renault-twingo-misses-out-on-stars-in-euro-ncap-crash-test/",
+   "categoria": "Test"
+  },
+  {
+   "fecha": "2026-12-17",
+   "titulo": "Voltera adds 45 MW of charging capacity with 12 new US hubs",
+   "resumen": "",
+   "fuente": "electrive",
+   "url": "https://www.electrive.com/2026/12/17/voltera-adds-45-mw-of-charging-capacity-with-12-new-us-hubs/",
+   "categoria": "Carga"
+  },
+  {
+   "fecha": "2026-12-17",
+   "titulo": "Green SM launches electric taxi service in Stockholm",
+   "resumen": "",
+   "fuente": "electrive",
+   "url": "https://www.electrive.com/2026/12/17/green-sm-launches-electric-taxi-service-in-stockholm/",
+   "categoria": "Lanzamiento"
+  },
+  {
+   "fecha": "2026-12-17",
+   "titulo": "Vietnam: Kim Long Motor starts fulfilling 600-unit e-bus order from Myanmar",
+   "resumen": "",
+   "fuente": "electrive",
+   "url": "https://www.electrive.com/2026/12/17/vietnam-kim-long-motor-starts-fulfilling-600-unit-e-bus-order-from-myanmar/",
+   "categoria": "General"
+  },
+  {
+   "fecha": "2026-12-17",
+   "titulo": "Hyundai adds Tesla Superchargers to European charging service",
+   "resumen": "",
+   "fuente": "electrive",
+   "url": "https://www.electrive.com/2026/12/17/hyundai-adds-tesla-superchargers-to-european-charging-service/",
+   "categoria": "Carga"
+  },
+  {
+   "fecha": "2026-12-17",
+   "titulo": "Tesa and Trumpf aim to reduce rejection rates in battery cell production",
+   "resumen": "",
+   "fuente": "electrive",
+   "url": "https://www.electrive.com/2026/12/17/tesa-and-trumpf-aim-to-reduce-rejection-rates-in-battery-cell-production/",
+   "categoria": "Batería"
+  },
+  {
+   "fecha": "2026-12-17",
+   "titulo": "Porsche engineer to lead Hyundai’s European development centre",
+   "resumen": "",
+   "fuente": "electrive",
+   "url": "https://www.electrive.com/2026/12/17/porsche-engineer-to-lead-hyundais-european-development-centre/",
+   "categoria": "General"
+  },
+  {
+   "fecha": "2026-12-17",
+   "titulo": "CATL advances solid-state battery development with seven patent applications",
+   "resumen": "",
+   "fuente": "electrive",
+   "url": "https://www.electrive.com/2026/12/17/catl-advances-solid-state-battery-development-with-seven-patent-applications/",
+   "categoria": "Batería"
+  },
+  {
+   "fecha": "2026-12-17",
+   "titulo": "Renault increases production in Douai to 1,130 vehicles per day",
+   "resumen": "",
+   "fuente": "electrive",
+   "url": "https://www.electrive.com/2026/12/17/renault-increases-production-in-douai-to-1130-vehicles-per-day/",
+   "categoria": "General"
+  },
+  {
+   "fecha": "2026-12-17",
+   "titulo": "EU and India sign free trade agreement",
+   "resumen": "",
+   "fuente": "electrive",
+   "url": "https://www.electrive.com/2026/12/17/eu-and-india-sign-free-trade-agreement/",
+   "categoria": "General"
+  },
+  {
+   "fecha": "2026-12-17",
+   "titulo": "ACEA: 2.9 per cent of EU passenger cars were battery-electric in 2025",
+   "resumen": "",
+   "fuente": "electrive",
+   "url": "https://www.electrive.com/2026/12/17/acea-2-9-per-cent-of-eu-passenger-cars-were-battery-electric-in-2025/",
+   "categoria": "Batería"
+  },
+  {
+   "fecha": "2026-12-17",
+   "titulo": "On a global journey with an eTruck: Elektrotrucker live from China",
+   "resumen": "",
+   "fuente": "electrive",
+   "url": "https://www.electrive.com/2026/12/17/on-a-global-journey-with-an-e-truck-elektrotrucker-live-from-china/",
+   "categoria": "General"
+  },
+  {
+   "fecha": "2026-12-17",
+   "titulo": "‘Our business is a people business’ – Maximilian von Löbbecke of Renault Trucks",
+   "resumen": "",
+   "fuente": "electrive",
+   "url": "https://www.electrive.com/2026/12/17/our-business-is-a-people-business-maximilian-von-lobbecke-of-renault-trucks/",
+   "categoria": "General"
+  },
+  {
+   "fecha": "2026-12-17",
+   "titulo": "Janus Electric to build battery-swap corridor for trucks in Australia",
+   "resumen": "",
+   "fuente": "electrive",
+   "url": "https://www.electrive.com/2026/12/17/janus-electric-to-build-battery-swap-corridor-for-trucks-in-australia/",
    "categoria": "Batería"
   },
   {
@@ -985,302 +1281,6 @@
    "resumen": "",
    "fuente": "electrive",
    "url": "https://www.electrive.com/2026/12/15/mercedes-faces-class-action-lawsuit-over-fire-risk-in-eqb/",
-   "categoria": "General"
-  },
-  {
-   "fecha": "2026-12-15",
-   "titulo": "Faraday Future abandons EV business",
-   "resumen": "",
-   "fuente": "electrive",
-   "url": "https://www.electrive.com/2026/12/15/faraday-future-abandons-ev-business/",
-   "categoria": "General"
-  },
-  {
-   "fecha": "2026-12-15",
-   "titulo": "EU Parliament: Committees refine ‘Made In Europe’ rules",
-   "resumen": "",
-   "fuente": "electrive",
-   "url": "https://www.electrive.com/2026/12/15/eu-parliament-committees-refine-made-in-europe-rules/",
-   "categoria": "General"
-  },
-  {
-   "fecha": "2026-12-15",
-   "titulo": "Truck electrification will succeed when charging adapts to trucking – not the other way around",
-   "resumen": "",
-   "fuente": "electrive",
-   "url": "https://www.electrive.com/2026/12/15/truck-electrification-will-succeed-when-charging-adapts-to-trucking-not-the-other-way-around/",
-   "categoria": "Carga"
-  },
-  {
-   "fecha": "2026-12-15",
-   "titulo": "Hyundai’s next Kona could bring back the electric version after all",
-   "resumen": "",
-   "fuente": "Electrek",
-   "url": "https://electrek.co/2026/12/15/hyundais-next-kona-electric/",
-   "categoria": "General"
-  },
-  {
-   "fecha": "2026-12-15",
-   "titulo": "Rivian’s R2 just got $6,000 cheaper – and more range",
-   "resumen": "",
-   "fuente": "Electrek",
-   "url": "https://electrek.co/2026/12/15/rivians-r2-just-got-6000-cheaper-and-more-range/",
-   "categoria": "General"
-  },
-  {
-   "fecha": "2026-12-15",
-   "titulo": "Mercedes-AMG’s new electric SUV is anything but your typical family hauler [Images]",
-   "resumen": "",
-   "fuente": "Electrek",
-   "url": "https://electrek.co/2026/12/15/mercedes-amgs-new-electric-suv-images/",
-   "categoria": "General"
-  },
-  {
-   "fecha": "2026-12-15",
-   "titulo": "This adorable new $16k electric mini pickup truck is actually street legal",
-   "resumen": "",
-   "fuente": "Electrek",
-   "url": "https://electrek.co/2026/12/15/this-adorable-new-16k-electric-mini-pickup-truck-is-actually-street-legal/",
-   "categoria": "General"
-  },
-  {
-   "fecha": "2026-12-15",
-   "titulo": "BMW’s new i3 Touring leaks in a patent filing",
-   "resumen": "",
-   "fuente": "Electrek",
-   "url": "https://electrek.co/2026/12/15/bmws-new-i3-touring-leaks-patent-filing/",
-   "categoria": "General"
-  },
-  {
-   "fecha": "2026-12-15",
-   "titulo": "Anker SOLIX Christmas Sale: 5kWh S5000 power station exclusive $940 off, Segway MUXI + MUXI Pro e-bike lows, more",
-   "resumen": "",
-   "fuente": "Electrek",
-   "url": "https://electrek.co/2026/12/15/anker-solix-christmas-sale-5kwh-s5000-power-station-segway-muxi-muxi-pro-e-bike-more/",
-   "categoria": "General"
-  },
-  {
-   "fecha": "2026-12-15",
-   "titulo": "BYD’s electric GT nearly outsold luxury rivals’ 2026 sales targets in one day",
-   "resumen": "",
-   "fuente": "Electrek",
-   "url": "https://electrek.co/2026/12/15/byds-electric-gt-nearly-outsold-luxury-rivals-2026-sales-targets-in-one-day/",
-   "categoria": "Mercado"
-  },
-  {
-   "fecha": "2026-12-15",
-   "titulo": "Does your teenager want an e-moto? Get them this cool (and safer) e-bike instead",
-   "resumen": "",
-   "fuente": "Electrek",
-   "url": "https://electrek.co/2026/12/15/does-your-teenager-want-an-e-moto-get-them-this-cool-and-safer-e-bike-instead/",
-   "categoria": "General"
-  },
-  {
-   "fecha": "2026-12-15",
-   "titulo": "Kia is using the EV3 to test some clever ideas for future electric cars",
-   "resumen": "",
-   "fuente": "Electrek",
-   "url": "https://electrek.co/2026/12/15/kia-using-ev3-to-test-clever-ideas-for-future-evs/",
-   "categoria": "Test"
-  },
-  {
-   "fecha": "2026-12-15",
-   "titulo": "Tesla says Autopilot/FSD was engaged in crash that killed a 12-year-old",
-   "resumen": "",
-   "fuente": "Electrek",
-   "url": "https://electrek.co/2026/12/15/tesla-autopilot-fsd-crash-killed-12-year-old-de-leon-springs/",
-   "categoria": "General"
-  },
-  {
-   "fecha": "2026-12-15",
-   "titulo": "Bosch just launched a super powerful e-bike charger for seriously fast top-ups",
-   "resumen": "",
-   "fuente": "Electrek",
-   "url": "https://electrek.co/2026/12/15/bosch-just-launched-a-super-powerful-e-bike-charger-for-seriously-fast-top-ups/",
-   "categoria": "Carga"
-  },
-  {
-   "fecha": "2026-12-15",
-   "titulo": "Buick Electra is going global – but will this Chinese-built EV come to the US?",
-   "resumen": "",
-   "fuente": "Electrek",
-   "url": "https://electrek.co/2026/12/15/buick-electra-is-going-global-but-will-this-chinese-built-ev-come-to-the-us/",
-   "categoria": "General"
-  },
-  {
-   "fecha": "2026-12-15",
-   "titulo": "Tesla wins EU-wide approval vote for Assisted Driving, formerly ‘FSD’",
-   "resumen": "",
-   "fuente": "Electrek",
-   "url": "https://electrek.co/2026/12/15/tesla-assisted-driving-fsd-eu-approval-vote/",
-   "categoria": "General"
-  },
-  {
-   "fecha": "2026-12-15",
-   "titulo": "Tesla hit with Canada-wide class action over HW3 self-driving promise",
-   "resumen": "",
-   "fuente": "Electrek",
-   "url": "https://electrek.co/2026/12/15/tesla-hw3-canada-class-action-fsd-quebec/",
-   "categoria": "General"
-  },
-  {
-   "fecha": "2026-12-15",
-   "titulo": "Rivian Opens Orders For The Cheaper, Longer-Range R2",
-   "resumen": "",
-   "fuente": "InsideEVs",
-   "url": "https://insideevs.com/news/818952/rivian-r2-premium-trim-avaialble/",
-   "categoria": "General"
-  },
-  {
-   "fecha": "2026-12-15",
-   "titulo": "Tesla’s Full-Self Driving (Supervised) System Wins Approval In The European Union",
-   "resumen": "",
-   "fuente": "InsideEVs",
-   "url": "https://insideevs.com/news/818943/tesla-fsd-approved-in-eu/",
-   "categoria": "General"
-  },
-  {
-   "fecha": "2026-12-15",
-   "titulo": "The Microverdi Is Europe’s Tiny (And Cheap) Answer To The Slate Truck",
-   "resumen": "",
-   "fuente": "InsideEVs",
-   "url": "https://insideevs.com/news/818868/microverdi-microlino-suv-official-specs-price/",
-   "categoria": "General"
-  },
-  {
-   "fecha": "2026-12-15",
-   "titulo": "'Wake Up And Smell The Bloody Coffee:' This UK Car Reviewer Was Blown Away By The Li Auto L9",
-   "resumen": "",
-   "fuente": "InsideEVs",
-   "url": "https://insideevs.com/news/818804/chris-harris-li-auto-livis/",
-   "categoria": "Test"
-  },
-  {
-   "fecha": "2026-12-15",
-   "titulo": "UK government could reduce 2030 EV sales target by 30 per cent",
-   "resumen": "",
-   "fuente": "electrive",
-   "url": "https://www.electrive.com/2026/12/15/uk-government-could-reduce-2030-ev-sales-target-by-30-per-cent/",
-   "categoria": "Mercado"
-  },
-  {
-   "fecha": "2026-12-15",
-   "titulo": "Tesla Assisted Driving set to gain EU-wide approval",
-   "resumen": "",
-   "fuente": "electrive",
-   "url": "https://www.electrive.com/2026/12/15/tesla-assisted-driving-set-to-gain-eu-wide-approval/",
-   "categoria": "General"
-  },
-  {
-   "fecha": "2026-12-15",
-   "titulo": "Microverdi: Microlino gains a micro-SUV companion",
-   "resumen": "",
-   "fuente": "electrive",
-   "url": "https://www.electrive.com/2026/12/15/microverdi-microlino-gains-a-micro-suv-companion/",
-   "categoria": "General"
-  },
-  {
-   "fecha": "2026-12-15",
-   "titulo": "EU Parliament to permit new combustion engine vehicles post-2035",
-   "resumen": "",
-   "fuente": "electrive",
-   "url": "https://www.electrive.com/2026/12/15/eu-parliament-to-permit-new-combustion-engine-vehicles-post-2035/",
-   "categoria": "General"
-  },
-  {
-   "fecha": "2026-12-15",
-   "titulo": "Portugal uncovers multi-million euro EV charging card fraud",
-   "resumen": "",
-   "fuente": "electrive",
-   "url": "https://www.electrive.com/2026/12/15/portugal-uncovers-multi-million-euro-ev-charging-card-fraud/",
-   "categoria": "Carga"
-  },
-  {
-   "fecha": "2026-12-15",
-   "titulo": "Maritime Transport’s electric HGV fleet passes 1.2 million miles",
-   "resumen": "",
-   "fuente": "electrive",
-   "url": "https://www.electrive.com/2026/12/15/maritime-transports-electric-hgv-fleet-passes-1-2-million-miles/",
-   "categoria": "General"
-  },
-  {
-   "fecha": "2026-12-15",
-   "titulo": "Study: Asian manufacturers dominate Europe’s EV battery supply",
-   "resumen": "",
-   "fuente": "electrive",
-   "url": "https://www.electrive.com/2026/12/15/study-asian-manufacturers-dominate-europes-ev-battery-supply/",
-   "categoria": "Batería"
-  },
-  {
-   "fecha": "2026-12-15",
-   "titulo": "Ulm: Bayer contributes 23 new electric buses to the SWU network",
-   "resumen": "",
-   "fuente": "electrive",
-   "url": "https://www.electrive.com/2026/12/15/ulm-bayer-contributes-23-new-electric-buses-to-the-swu-network/",
-   "categoria": "General"
-  },
-  {
-   "fecha": "2026-12-15",
-   "titulo": "Milence opens truck charging park near German-Polish border",
-   "resumen": "",
-   "fuente": "electrive",
-   "url": "https://www.electrive.com/2026/12/15/milence-opens-truck-charging-park-near-german-polish-border/",
-   "categoria": "Carga"
-  },
-  {
-   "fecha": "2026-12-15",
-   "titulo": "Hamburger Hochbahn opens depot for 130 battery-electric buses",
-   "resumen": "",
-   "fuente": "electrive",
-   "url": "https://www.electrive.com/2026/12/15/hamburger-hochbahn-opens-depot-for-130-battery-electric-buses/",
-   "categoria": "Batería"
-  },
-  {
-   "fecha": "2026-12-15",
-   "titulo": "Five electric dumpers from Volvo CE keep Norwegian tunnel project on track",
-   "resumen": "",
-   "fuente": "electrive",
-   "url": "https://www.electrive.com/2026/12/15/five-electric-dumpers-from-volvo-ce-keep-norwegian-tunnel-project-on-track/",
-   "categoria": "General"
-  },
-  {
-   "fecha": "2026-12-14",
-   "titulo": "The Fiat Topolino’s Doors May Open While Driving, And There’s No Fix Yet",
-   "resumen": "",
-   "fuente": "InsideEVs",
-   "url": "https://insideevs.com/news/818738/fiat-topolino-2026-recall-door-open/",
-   "categoria": "General"
-  },
-  {
-   "fecha": "2026-12-14",
-   "titulo": "Tesla Model 3 And Model Y Score Worst In Germany’s Rigorous TÜV Inspection",
-   "resumen": "",
-   "fuente": "InsideEVs",
-   "url": "https://insideevs.com/news/818715/tuv-report-2027-tesla-bottom-list/",
-   "categoria": "General"
-  },
-  {
-   "fecha": "2026-12-14",
-   "titulo": "Lucid Is Recalling Over 27,000 Air EVs Over Faulty Passenger Airbags",
-   "resumen": "",
-   "fuente": "InsideEVs",
-   "url": "https://insideevs.com/news/818686/lucid-air-airbag-recall/",
-   "categoria": "General"
-  },
-  {
-   "fecha": "2026-12-14",
-   "titulo": "UK likely to set new guardrails around automotive policy",
-   "resumen": "",
-   "fuente": "electrive",
-   "url": "https://www.electrive.com/2026/12/14/uk-likely-to-set-new-guardrails-around-automotive-policy/",
-   "categoria": "General"
-  },
-  {
-   "fecha": "2026-12-14",
-   "titulo": "New York’s largest offshore wind farm is now online",
-   "resumen": "",
-   "fuente": "Electrek",
-   "url": "https://electrek.co/2026/12/14/new-yorks-largest-offshore-wind-farm-is-now-online/",
    "categoria": "General"
   }
  ]
