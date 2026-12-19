@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18",
+ "actualizado": "2026-12-19",
  "uruguay": [
   {
    "fecha": "2026-12-18",
@@ -632,6 +632,14 @@
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1PUVJIUEJtZzJNNnozdU9hMkt4bU1UbkpRM1FNTTJ0Zy15X2FtM0VyWUVnVmNpZF9fQngyZ3BFTmdwTko0Y090V0ZRVFpSQVFPLW9iOEJJVWNuZFB4bVVhZ2cxekJaZ0JzbmNyMGlwR2M5b1NzVUFXeGxjSmNNVkE?oc=5",
    "modelo_id": "peugeot-e-2008",
    "tipo": "Primer contacto"
+  },
+  {
+   "fecha": "2021-05-14",
+   "titulo": "Prueba: BYD Song Pro EV GS A/T (71 kWh)",
+   "medio": "Autoblog",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPdlRSemozNWptclpaUEFOX1BxOVUxbzdRWC1Ma0M4U1VSV2hnYUxZTGZRdkw3ZnIybWwwdW1tQ3dQME1nYWRjWUFfRWJQZWxIZmVBRHZ1eEVlVVg3TV9tNkF3VDZDZW1jZ1hMN0VxaWQ5N0VMN0tVR1VvY0M5TkhqczB3?oc=5",
+   "modelo_id": null,
+   "tipo": "Prueba"
   },
   {
    "fecha": "2021-05-11",
