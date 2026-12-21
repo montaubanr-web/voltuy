@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20",
+ "actualizado": "2026-12-21",
  "uruguay": [
   {
    "fecha": "2026-12-18",
@@ -530,6 +530,22 @@
    "tipo": "Primer contacto"
   },
   {
+   "fecha": "2024-03-15",
+   "titulo": "Prueba: BYD Seagull EV400 (38,88 kWh)",
+   "medio": "Autoblog",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBUZlVPTjVQRVVGNlFNWTV4V3dRSWtsWndBSHo5a0p6U0dGemVwVGtOcm45SjJWOWluOWxNRFpvekk4eXhubEZvZ05yc0VNSFRGbE9kd0hIVmRPb1RuTnFQbjdTUlhYNUNSYVpRZmdUb0VnS0dEbl9LcVljcUlIV2M?oc=5",
+   "modelo_id": "byd-seagull-300",
+   "tipo": "Prueba"
+  },
+  {
+   "fecha": "2024-03-12",
+   "titulo": "Probamos al BYD Seagull: pequeño con grandes ambiciones",
+   "medio": "Autoblog",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQTFRkNWhYODQtSWlwWHh3UlczSkdJT1Z1eWJvR2plU05VS1hCSHhnMk5Oa3hJeTdPOTRDaGY5RGJsTkJibUtpTzc0X0p1UXlKS0ZGTmJvdFh3YkJOR1k2d29hYTJqNWJBeW8ySnVVdGdpSGFNZEZtV1Q4dGNqYkNIY0JR?oc=5",
+   "modelo_id": "byd-seagull-300",
+   "tipo": "Prueba"
+  },
+  {
    "fecha": "2024-02-01",
    "titulo": "Prueba: MG Marvel R Deluxe 2WD (70 kWh)",
    "medio": "Autoblog",
@@ -715,6 +731,15 @@
   }
  ],
  "internacional": [
+  {
+   "fecha": "2026-12-21",
+   "titulo": "Prueba: Skoda Epiq, un SUV eléctrico más grande por dentro que por fuera",
+   "medio": "The Objective",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZlZiUVkyY1FaOG14U1NWd2lhTkNNRzBoY3Q2RDZoN0FzTWJPWWN3V3BGbU80a0JrMldXbDlmU181T0QzdnBuOUVjZU5wMFV6VkpIWmV1SmUwMnF0X0JFb3B0d0k1bV9wci1aN0NFeFlkRVJBWTlXalNEazhwVkZBUkN5QWpjMzM3c25pMnNUa0xqYlZ5NDZJVlFmWFI5X3Z2dUZuTtIBqgFBVV95cUxQQmNaVkVKcWp0dTdyTnVXcENGRGpIOFRva2JGZHZFb0E5M0NRVEQxcXNlQTZCbWI0UExTU2hVM1J3TjltX2thUTQtRjRNRHlQME5Ed0JENjNXdm9uR1NtSkJtUWZBXzNFMnFDRTEwbG82Z3JmMF9SVzMyemxiQWt3X09pM3FBT21iTVZQWUhNZUg1dzZ5a2Nhd3pudWlhOWhUb21YVFF2bEZpQQ?oc=5",
+   "modelo_id": null,
+   "tipo": "Prueba",
+   "pais": "España"
+  },
   {
    "fecha": "2026-12-16",
    "titulo": "Prueba Peugeot E-3008 GT Dual Motor AWD: 325 CV y un chasis que reivindica el placer de conducir un eléctrico",

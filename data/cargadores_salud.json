@@ -1,18 +1,18 @@
 {
- "fecha": "2026-12-20",
+ "fecha": "2026-12-21",
  "estado_fuentes": {
-  "UTE": "ok",
+  "UTE": "falló: <urlopen error timed out>",
   "Mapa interoperable de operadores": "ok",
   "Open Charge Map": "ok",
   "OpenStreetMap": "no devolvió datos"
  },
  "por_fuente": {
   "UTE": 222,
-  "Mapa interoperable de operadores": 123,
+  "Mapa interoperable de operadores": 125,
   "Open Charge Map": 8
  },
  "por_operador": {
-  "UTE": 237,
+  "UTE": 239,
   "eOne": 36,
   "Eve Move": 23,
   "DMC Mobility": 20,
@@ -33,6 +33,7 @@
   "UTE Rocha - Oficina de Turismo"
  ],
  "problemas": [
+  "La fuente «UTE» falló: <urlopen error timed out> (se usaron sus datos del día anterior).",
   "La fuente «OpenStreetMap» no devolvió datos (se usaron sus datos del día anterior).",
   "Redes del mapa interoperable sin nombre asignado: 28, 35 (completar agents/fuentes/redes_interop.json)."
  ],
@@ -216,6 +217,11 @@
    "fecha": "2026-12-20",
    "total": 353,
    "puntos": 987
+  },
+  {
+   "fecha": "2026-12-21",
+   "total": 355,
+   "puntos": 992
   }
  ]
 }
