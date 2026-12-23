@@ -1,18 +1,18 @@
 {
- "fecha": "2026-12-22",
+ "fecha": "2026-12-23",
  "estado_fuentes": {
   "UTE": "ok",
   "Mapa interoperable de operadores": "ok",
   "Open Charge Map": "ok",
-  "OpenStreetMap": "ok"
+  "OpenStreetMap": "no devolvió datos"
  },
  "por_fuente": {
-  "UTE": 224,
-  "Mapa interoperable de operadores": 124,
+  "UTE": 228,
+  "Mapa interoperable de operadores": 123,
   "Open Charge Map": 8
  },
  "por_operador": {
-  "UTE": 240,
+  "UTE": 243,
   "eOne": 36,
   "Eve Move": 23,
   "DMC Mobility": 20,
@@ -33,6 +33,7 @@
   "UTE Rocha - Oficina de Turismo"
  ],
  "problemas": [
+  "La fuente «OpenStreetMap» no devolvió datos (se usaron sus datos del día anterior).",
   "Redes del mapa interoperable sin nombre asignado: 28, 35 (completar agents/fuentes/redes_interop.json)."
  ],
  "historial": [
@@ -225,6 +226,11 @@
    "fecha": "2026-12-22",
    "total": 356,
    "puntos": 996
+  },
+  {
+   "fecha": "2026-12-23",
+   "total": 359,
+   "puntos": 1011
   }
  ]
 }

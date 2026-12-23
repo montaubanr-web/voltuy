@@ -1,6 +1,14 @@
 {
- "actualizado": "2026-12-22",
+ "actualizado": "2026-12-23",
  "uruguay": [
+  {
+   "fecha": "2026-12-23",
+   "titulo": "Prueba: Arcfox T1 Extra Full (42,3 kWh)",
+   "medio": "Autoblog",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNanRic1NMWllvU29ZTlRnVWpoT1VHWmJvMWNGbDNFM19mLWRBM1k0YmJwV0t0YUpneGg5ZS1fbUJaMjNwSExSRG16ODdvTlI5WWRsRHJqNWhHRlUyTW5uSjM3c0VOUUZpN2tScnFZalQ0b3ZBLWoxeFFLMHdQYTlRd1Jn?oc=5",
+   "modelo_id": "arcfox-t1-extra-full",
+   "tipo": "Prueba"
+  },
   {
    "fecha": "2026-12-18",
    "titulo": "Prueba: Hyundai Elexio Limited FWD (62 kWh)",
