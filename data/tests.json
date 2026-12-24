@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23",
+ "actualizado": "2026-12-24",
  "uruguay": [
   {
    "fecha": "2026-12-23",
@@ -755,6 +755,15 @@
   }
  ],
  "internacional": [
+  {
+   "fecha": "2026-12-23",
+   "titulo": "Prueba Zeekr 7GT: un familiar eléctrico diferente en la era de los SUV",
+   "medio": "Motor1.com España",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE80bGJxX2F4WG56Y3RDU1J3ZFl1SXV4RTlOeXJqVklLNXhrc0RxLWttUmVJMTBwaGVIWGpOYlZNVFhtcVdlVFV0YWdFbEtQeFNBdVBNaGoyeDJsWkN3d21LdVVsbjFnbk5XS3N1RkdUR1FRdV9QTFE?oc=5",
+   "modelo_id": null,
+   "tipo": "Prueba",
+   "pais": "España"
+  },
   {
    "fecha": "2026-12-22",
    "titulo": "Prueba Peugeot E-208 GTi: un eléctrico que emociona",
