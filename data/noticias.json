@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-24",
+ "actualizado": "2026-12-25",
  "uruguay": [
   {
    "fecha": "2026-12-24",
@@ -16,6 +16,22 @@
    "fuente": "Webpicking",
    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNRWRQclhReFFRcHlnN3BQekhGamxySk5UVmtUanFBZklYWS16Ui1uQ0dMVWpnd0ZRdWQ5MUFpeWJTYjFYYnI4SkhvZnFiSHZVdTVVWDl5cHRXTXZqZnNQVmhQcHI5Q2t2ZUI1dm5qWDFHQmlVaWxvTnNoYUhEcHkzeTdRUHBlNGpsTmItSEtURFFyWTZuRlc2c0ZETF8xZ1kyVmF3c09fdW9XSVI1UTVWdDhTV0hROVpVYjhkeE5abThkZW8?oc=5",
    "categoria": "Carga"
+  },
+  {
+   "fecha": "2026-12-24",
+   "titulo": "Pichetto propone prohibir por diez años la importación de autos eléctricos e híbridos chinos",
+   "resumen": "",
+   "fuente": "www.examedia.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5kQ1NGbTJobUVNdkJkNldxeEJCYTMzM2E2elByOXFxbEcyaVhYSThXSnlWdGZ5eUN2TFEyaFpTVXAxeHB1enlOb1haOElMQ3RudmdWdTJWVGtJMzZ2NkE?oc=5",
+   "categoria": "General"
+  },
+  {
+   "fecha": "2026-12-24",
+   "titulo": "Pichetto propone prohibir por 10 años la importación de autos eléctricos e híbridos chinos",
+   "resumen": "",
+   "fuente": "www.examedia.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE15TXR4cDBwaUVXTGhacHdmOGJNQ00wRGhsZDlNWUpKNWxiT3RPZUFEbmJQNkNJVEs4S3ROb08xNlZ0Y2ZpenR2eXVqcjdQWE5SYWl2QW42SzJRZHAwV2c?oc=5",
+   "categoria": "General"
   },
   {
    "fecha": "2026-12-23",
@@ -624,25 +640,25 @@
    "fuente": "GUB.UY",
    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOUnN4Z1FSQzZrZVJfSjRWcmxpWGhCV3d5dDd1YWEzUzlJNEpiWVpoLTlTNS1waGI1UmlLR2JLcmVtZW5GNzk1RWFkTlBDSzA4Vjc5VlBqLVVWRzFMNUZVT2k5Ri1SdFM3ZUpBcElnUE9kRVAybWRCQk9OUHBIdkhkMkppQmhjek1iSDRaYzBXZnFsblJQbU1NRGJwaFNTaVdPU09XanB4UjRWTUtvNVFtZmlGTWhraGdpT1NJazNBd19aYzd1eVNzQzM2SEZpd0tpMlJhbXpQT0hQWFdnRl9kRXp3?oc=5",
    "categoria": "Carga"
-  },
-  {
-   "fecha": "2026-12-07",
-   "titulo": "Cutcsa habilitará 20 puntos de carga para vehículos eléctricos particulares desde el 2 de enero",
-   "resumen": "",
-   "fuente": "Telenoche",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQRHM0Umc0SW5fTVRBeFZVSHFrRXNhV1o4cDNQQ1RkX3hzcHFJLTJzcHlhWXBZZlZXbzUyLVpFYy1KMnpqU1cyLWtxMDljYlptS3FBeUxmUy1VRGhIYzluUkxiVEk4b2hTbXUwV0VEbzhhVVJTcXZnazNJSmZwbE5SLVpDNDhJblhEdFlfVndoTDM1aUVkZnlpU0prd1Jwb3NNS2wtUG1OWnpCcHV4ZTVpeFl2dWRJclBSYzFCRHo3SmRpY29mTXfSAcsBQVVfeXFMUHNYMVpRLWEyQlp6Q3FRS3NjQlg0Y014UEpuOWFHSXdrTEcxNHRiLXlIVWs3QVdVbENPS2RKWFhKOVJ4OExQRFE1b3YyYzVBWWpPU1RoQUYtQVNtZXFoNC1lc1FxRDVkYk9sVEJTQ1FmUFJFTnIzVnh6N21yUWJRWnVReTM2eGVfWXRVQUpWdi1vRkxwYWE4bDVCUXl0NVc4N0RWcDR0a2ZSYWs4c2FpQkIzZkMyOXRZV3JUVndFWnR5ZmlHOW4tc29CTHc?oc=5",
-   "categoria": "Carga"
-  },
-  {
-   "fecha": "2026-12-07",
-   "titulo": "Cutcsa firmó un convenio con UTE para incorporar 20 cargadores eléctricos en su planta de Villa Española",
-   "resumen": "",
-   "fuente": "Radio Monte Carlo CX20 AM930",
-   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOMkVKTlQ3ZF81dWp2YjNLc21xQnNUcjRua0IydWJIUThybEEyTGw3QWVaY2dwOTRIT0lmUGRsWmNKMl9yeVRoMHFXNWx2U2cxbi1WejJuTVQ5X2NsUEoxamJmSnA3czQ4NTRZcjFkVWxEQ2kwMmQ4R2F3aWh0T2RVTE9ZbkV0UkF5RUI5NjZ3dTBxYTlTSEVrVkRpT2JNYzZKbVFEM01oLUlzaTVVNXJ3SG94S3I3anlyQTJZc1U0bUpBUmFHbmdmd3R3RTMtVU9hc3RqSzFSbE9UMHRwLUU5bWtRM1lvdktSVnJBX1BJTU9oVldE?oc=5",
-   "categoria": "Carga"
   }
  ],
  "internacional": [
+  {
+   "fecha": "2026-12-25",
+   "titulo": "Wheel-E Podcast: Biggest electric bike-related stories of 2026",
+   "resumen": "",
+   "fuente": "Electrek",
+   "url": "https://electrek.co/2026/12/25/wheel-e-podcast-biggest-electric-bike-related-stories-of-2026/",
+   "categoria": "General"
+  },
+  {
+   "fecha": "2026-12-25",
+   "titulo": "Solaris wins contract for 20 electric buses for Gdynia",
+   "resumen": "",
+   "fuente": "electrive",
+   "url": "https://www.electrive.com/2026/12/25/solaris-wins-contract-for-20-electric-buses-for-gdynia/",
+   "categoria": "General"
+  },
   {
    "fecha": "2026-12-24",
    "titulo": "Toyota’s egg-shaped minivan could be making a comeback, this time as an EV",
@@ -697,6 +713,30 @@
    "resumen": "",
    "fuente": "electrive",
    "url": "https://www.electrive.com/2026/12/24/verne-pony-ai-and-uber-plan-robotaxi-service-in-berlin/",
+   "categoria": "General"
+  },
+  {
+   "fecha": "2026-12-24",
+   "titulo": "Give your parents BLUETTI backup power this Christmas – and yourself peace of mind",
+   "resumen": "",
+   "fuente": "Electrek",
+   "url": "https://electrek.co/2026/12/24/give-your-parents-bluetti-backup-power-this-christmas-and-yourself-peace-of-mind/",
+   "categoria": "General"
+  },
+  {
+   "fecha": "2026-12-24",
+   "titulo": "One of the US’s largest solar farms just added 2 million panels",
+   "resumen": "",
+   "fuente": "Electrek",
+   "url": "https://electrek.co/2026/12/24/one-of-the-us-largest-solar-farms-just-added-2-million-panels-mammoth/",
+   "categoria": "General"
+  },
+  {
+   "fecha": "2026-12-24",
+   "titulo": "Hyundai’s new IONIQ P EV spotted with a big screen and a high-tech cabin [Video]",
+   "resumen": "",
+   "fuente": "Electrek",
+   "url": "https://electrek.co/2026/12/24/hyundai-ioniq-p-ev-spotted-big-screen-high-tech-cabin/",
    "categoria": "General"
   },
   {
@@ -1241,46 +1281,6 @@
    "resumen": "",
    "fuente": "InsideEVs",
    "url": "https://insideevs.com/news/819552/volvo-sells-belgium-plant-geely/",
-   "categoria": "General"
-  },
-  {
-   "fecha": "2026-12-21",
-   "titulo": "The Rivian R2 Is Heading To Canada In Mid 2027",
-   "resumen": "",
-   "fuente": "InsideEVs",
-   "url": "https://insideevs.com/news/819551/rivian-r2-canada-mid-2027/",
-   "categoria": "General"
-  },
-  {
-   "fecha": "2026-12-21",
-   "titulo": "Tesla’s Cybercab Has A Clever Parking Trick With An Obvious Downside",
-   "resumen": "",
-   "fuente": "InsideEVs",
-   "url": "https://insideevs.com/news/819533/tesla-cybercab-parking-circling-around/",
-   "categoria": "General"
-  },
-  {
-   "fecha": "2026-12-21",
-   "titulo": "America’s Best And Worst EV Charging Networks Have Changed",
-   "resumen": "",
-   "fuente": "InsideEVs",
-   "url": "https://insideevs.com/news/819516/consumer-reports-charging-networks-study/",
-   "categoria": "Carga"
-  },
-  {
-   "fecha": "2026-12-21",
-   "titulo": "Ionna Now Has 2,000 EV Charging Ports In The U.S.",
-   "resumen": "",
-   "fuente": "InsideEVs",
-   "url": "https://insideevs.com/news/819508/ionna-2000-ports-live-us/",
-   "categoria": "Carga"
-  },
-  {
-   "fecha": "2026-12-21",
-   "titulo": "The Rimac Nevera Is Dead",
-   "resumen": "",
-   "fuente": "InsideEVs",
-   "url": "https://insideevs.com/news/819503/rimac-nevera-production-end/",
    "categoria": "General"
   }
  ]
