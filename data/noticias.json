@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-25",
+ "actualizado": "2026-12-26",
  "uruguay": [
   {
    "fecha": "2026-12-24",
@@ -644,6 +644,14 @@
  ],
  "internacional": [
   {
+   "fecha": "2026-12-26",
+   "titulo": "The world’s largest offshore wind farm just generated its first power",
+   "resumen": "",
+   "fuente": "Electrek",
+   "url": "https://electrek.co/2026/12/26/the-worlds-largest-offshore-wind-farm-just-generated-its-first-power/",
+   "categoria": "General"
+  },
+  {
    "fecha": "2026-12-25",
    "titulo": "Wheel-E Podcast: Biggest electric bike-related stories of 2026",
    "resumen": "",
@@ -1273,14 +1281,6 @@
    "resumen": "",
    "fuente": "InsideEVs",
    "url": "https://insideevs.com/news/819564/wrecked-polestar-2-repair-costs/",
-   "categoria": "General"
-  },
-  {
-   "fecha": "2026-12-21",
-   "titulo": "Volvo Is Selling Most Of Its Newly Upgraded European EV Plant To Geely",
-   "resumen": "",
-   "fuente": "InsideEVs",
-   "url": "https://insideevs.com/news/819552/volvo-sells-belgium-plant-geely/",
    "categoria": "General"
   }
  ]

@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-25",
+ "fecha": "2026-12-26",
  "estado_fuentes": {
   "UTE": "ok",
   "Mapa interoperable de operadores": "ok",
@@ -236,6 +236,11 @@
   },
   {
    "fecha": "2026-12-25",
+   "total": 358,
+   "puntos": 1009
+  },
+  {
+   "fecha": "2026-12-26",
    "total": 358,
    "puntos": 1009
   }
