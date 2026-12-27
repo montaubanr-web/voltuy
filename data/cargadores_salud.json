@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-26",
+ "fecha": "2026-12-27",
  "estado_fuentes": {
   "UTE": "ok",
   "Mapa interoperable de operadores": "ok",
@@ -7,15 +7,15 @@
   "OpenStreetMap": "ok"
  },
  "por_fuente": {
-  "UTE": 227,
-  "Mapa interoperable de operadores": 123,
-  "Open Charge Map": 8
+  "UTE": 228,
+  "Mapa interoperable de operadores": 122,
+  "Open Charge Map": 12
  },
  "por_operador": {
   "UTE": 242,
   "eOne": 36,
+  "DMC Mobility": 23,
   "Eve Move": 23,
-  "DMC Mobility": 20,
   "Evergo": 15,
   "Sin dato": 5,
   "Operador local": 3,
@@ -27,9 +27,12 @@
   "Bodega Pizzorno": 1,
   "Colinas Center": 1,
   "E.M.U.S.": 1,
-  "NES Charge": 1
+  "NES Charge": 1,
+  "(Private Residence/Individual)": 1
  },
- "sin_ver": [],
+ "sin_ver": [
+  "Plaza de Los Ninos"
+ ],
  "problemas": [
   "Redes del mapa interoperable sin nombre asignado: 28, 35 (completar agents/fuentes/redes_interop.json)."
  ],
@@ -243,6 +246,11 @@
    "fecha": "2026-12-26",
    "total": 358,
    "puntos": 1009
+  },
+  {
+   "fecha": "2026-12-27",
+   "total": 362,
+   "puntos": 1019
   }
  ]
 }

@@ -1,6 +1,30 @@
 {
- "actualizado": "2026-12-26",
+ "actualizado": "2026-12-27",
  "uruguay": [
+  {
+   "fecha": "2026-12-27",
+   "titulo": "Ventas de vehículos eléctricos con récord en Uruguay",
+   "resumen": "",
+   "fuente": "Prensa Latina",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRDdrT3QxOHpXejZWZm9MNElqaG1hbFl4cmhvTVBQVDRvdTNEdUxBb0F0YXdhc0ZDSWlYVExjWElqc3lqTVdRR2tvWjFCOVF0UTFodzBYWm5FdmNnLVc4LTJ0T2o0U0R3RDVvSGJLRjIzNVNjSnJoc2IwRnRsLVBNNWNUVnFtZzRQbm40QkhMcDQ5Yi03WFh4bg?oc=5",
+   "categoria": "Mercado"
+  },
+  {
+   "fecha": "2026-12-27",
+   "titulo": "Autos eléctricos: impuesto a partir de enero, los que quedarían exentos y el crecimiento dentro del parque automotor",
+   "resumen": "",
+   "fuente": "El Observador",
+   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPSE9XQkc0bnhUTmZlbjV3T29MRk1LTGxjdmJRT2tZcEwxaGVwRVBISWhyQ09jaHh3YWNSU09LbU01X29pdzlKZG5lWGJxWjZ4dzJMSU9xVTRvRUNoRms0YjRlMGxpMTVQdmNQa0V3Uk14Wk1tUXF5R01qY2tOT1RPSmYza09idEFfN3BSdkhiM21Qc19TOXNVVEhGVnl4TGtmeUM2MlR6QWlnUFUtdHJTMGc2b05xUFVwcERxMC0zUjViY2RsbTdTZS1SeWdXb2xQdjZvaXZNMUtyZUFIUkFjaWRkdE5CRFVfZldIcDdoR01iQnJZcXhaZ0JSMWMySGfSAYQCQVVfeXFMTVdZbXZPS3ZubU1zaTNMd3lXM3ZUM053RHRuN2lFREtvU2dMTGxSNklkZVktWVdBWTdtdEJxcm02dnNMS3kzbEZQdkpCOGl1S2pJTkZVTHFQeGUtTk1XeEhTRy1iaGYzU2tiZUNsZnRkWVhDZXo3ZEtzaHYxUlZWZnp2bllhNlQtSG9haHNQaFBocW5zOEljT1JNM043MV9WWGM2ZFZfRUk0UmNnUnNpQ1ZXWjJzMU1iTnEwaFZId3pOVlVaYzhMcjNmem9sSmpTd2pyaDZac0Q3dnhBQXVkMWc5U2xlRHVvR3NTdmJEY252TkxzM3NCekdqTDRzcXcxRi0wd0Q?oc=5",
+   "categoria": "Normativa"
+  },
+  {
+   "fecha": "2026-12-27",
+   "titulo": "Golpe al bolsillo en Uruguay: el 62% de los autos eléctricos pagará más patente",
+   "resumen": "",
+   "fuente": "Uruguay Al Día",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQkdiQ09yZy13WmhqT2gtTzJKSGVwaF9SRldSWTlYTDZjdTJ5WEF6LTFrVWhwUlQ5V0p4ZDdlajlIUWdtM05OdE5BU3FWXzFIVWJHTlJ3TnYzclBuTW9obHZfUHpzcHF4a1BNcDE1eWszQ1k5cElwNHJ1V3lIYWxqUDZrY0thcjV0WFZsUU80MDB1SVNzRnY0Y3JabHdJbUlieEsxdmtfZDI4QQ?oc=5",
+   "categoria": "Normativa"
+  },
   {
    "fecha": "2026-12-24",
    "titulo": "Suzuki cierra 2026 con tres grandes lanzamientos: un SUV eléctrico, una Vitara híbrida y un Swift renovado",
@@ -31,6 +55,14 @@
    "resumen": "",
    "fuente": "www.examedia.com.ar",
    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE15TXR4cDBwaUVXTGhacHdmOGJNQ00wRGhsZDlNWUpKNWxiT3RPZUFEbmJQNkNJVEs4S3ROb08xNlZ0Y2ZpenR2eXVqcjdQWE5SYWl2QW42SzJRZHAwV2c?oc=5",
+   "categoria": "General"
+  },
+  {
+   "fecha": "2026-12-24",
+   "titulo": "CUTCSA alcanzó las 281 unidades eléctricas y completó el 25% de su flota con esta tecnología",
+   "resumen": "",
+   "fuente": "La Mañana",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPd0FKU3BmelNiNzIzajdoQnMxbFpLMmlpQ3pkc19PYXRiZ2NZeHEtNDB2anBKRWRLbUdRRTFjMF9XcjdwWHBpUmkwQzZENUU1ZXVTMFhBekFBRDEtYVhjb3N5d1M0ZmZZdFpFZmpRcWYzSVRzcHQ4YnRianFLeUIzaWNscG1DdHd3N0NjVXNHMHlETUpoWVlKUkJFMTY4M3o5S0F3U3VsdVdWZFFwckZDeGxRdmw2M3NNNDUxbWd6cV9iNFV4UGlvYkh1d0dRUTQ?oc=5",
    "categoria": "General"
   },
   {
@@ -608,41 +640,49 @@
    "fuente": "Debate Uruguay",
    "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOOUNWQ2puTDhsQUFXV1BpYUsxeTlpTG1uZS1hc2hLUHdrU2FKc2d1UXZhVE0zcm9Od3VxdEVieExjTE5MVWpWbWdNR19Ldlo4R2dUM240SmpvQjV0dnRrY0JfWERMbmktMllZMVEycklkWFkyTW9TZWtuTWZYc1k1c0dzcFpQVWdUem81dFJpakpfeXRyS0Iyay1LeUdWejJscWNsR1JCajIxdmE1UlpVb3FMNTdUTnI1eXJrS3Vud0Z0QzVRYUFJVVJtdEhFdzVhcW5tczE3RmNma0ZreERTbHFpOENpR1JkYkNkSkZR?oc=5",
    "categoria": "Carga"
-  },
-  {
-   "fecha": "2026-12-07",
-   "titulo": "UTE duplicará puntos de carga de vehículos eléctricos en departamentos costeros",
-   "resumen": "",
-   "fuente": "Caras y Caretas",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPUFVoZVBqcW5ldU9vWFVGdkVEMndjQ1VIRkdXc3g1TDhsNU9ING1nWjA4SUlYS002a204aThFeUVOVlVJNjJGdG9ZaTRORVJBS1JMMFBpb1NZVTAwVnNMb2VVaHpOZXF1c0J1QVI4TGFkc040RkJpRTZrWHpkVUlRRkNuWlg2UW54dm9GWGtOaHJZVlJqdXU4Y09IX2ZZSVMtSkt3VWtWUUlxaEFFU3A1UWFJRDk5aFlMSmpyZdIBwgFBVV95cUxOTTV3SVBoc0ppUWk3OF9JSnR4eGdhU1BCRS01RU1BcHhlUTJ5dmxtaGJ5a05VeE5YdUlLSW5vaVpUX09lVURZSFhXTHFpdDNBV3lhaHU5LXd0TDBXVW01RWVRUzlQVUhDNksxYmcxVUtlT2tLd25yVk1xVW03N0hEV0hDdWxwRTZ0eGlNb2lNeFVjaVJIOUV5YUd4RjBpSmtRVFVPSy1EaGhQOXlQaWJ2aUU2Z2p4djNSWUZENG5zeWhZQQ?oc=5",
-   "categoria": "Carga"
-  },
-  {
-   "fecha": "2026-12-07",
-   "titulo": "UTE ampliará la red de cargadores de vehículos eléctricos en Canelones, Maldonado y Rocha",
-   "resumen": "",
-   "fuente": "Portal Medios Públicos",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxORU9iWEdYNVdCLUNTRkttZ1o2aWZteFN3cHZKckhQay1nSjd4Yl9yU0VQd0N3bEFYWERaZEU5UHdHRTF1SzNxTVlkSDd2LWFOYjM3a0kxcEw3aktuT0Y4X01TMndiRFRNN2pSZjhudU8wQ3p4OTRsUlBMX2NyV3l3T0ZyOWw0ZjZZb2xpd1IxR1RJMzBRVEF3ZDlzUWx3RTNjZXV2cEFzY3UzajNoNEYybmVTR0VOZw?oc=5",
-   "categoria": "Carga"
-  },
-  {
-   "fecha": "2026-12-07",
-   "titulo": "Diputado Garlo (vehículos eléctricos): UTE instalará 8 nuevas estaciones de carga.",
-   "resumen": "",
-   "fuente": "Cadena del Mar",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUktVV3Q1RkNBNFo0WGExalJXNXpqcWFPUW1WM0s2V0p1MUdWU01URVRSemE2bmtIM1I5V3dFRmlacnVPSTkwSzFuaUJKZmJCMFF5ZldpdXI0ckVOMWIzVEFWVW5CM3NxR2VsRWhMLTQ2T2x5NF82ajFoMDM3QWl1Ty1heGFBcUFRSGJCQ1RsTmNiOUozcVJsQ0pYWWN0dHVJSkcydGVLbll5M0J3eWx2SEZMejc?oc=5",
-   "categoria": "Carga"
-  },
-  {
-   "fecha": "2026-12-07",
-   "titulo": "UTE y CUTCSA amplían las opciones de carga para vehículos eléctricos en Montevideo",
-   "resumen": "",
-   "fuente": "GUB.UY",
-   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOUnN4Z1FSQzZrZVJfSjRWcmxpWGhCV3d5dDd1YWEzUzlJNEpiWVpoLTlTNS1waGI1UmlLR2JLcmVtZW5GNzk1RWFkTlBDSzA4Vjc5VlBqLVVWRzFMNUZVT2k5Ri1SdFM3ZUpBcElnUE9kRVAybWRCQk9OUHBIdkhkMkppQmhjek1iSDRaYzBXZnFsblJQbU1NRGJwaFNTaVdPU09XanB4UjRWTUtvNVFtZmlGTWhraGdpT1NJazNBd19aYzd1eVNzQzM2SEZpd0tpMlJhbXpQT0hQWFdnRl9kRXp3?oc=5",
-   "categoria": "Carga"
   }
  ],
  "internacional": [
+  {
+   "fecha": "2026-12-27",
+   "titulo": "BYD is bringing 1,500 kW flash charging to China’s coldest highways",
+   "resumen": "",
+   "fuente": "Electrek",
+   "url": "https://electrek.co/2026/12/27/byd-is-bringing-1500-kw-flash-charging-to-chinas-coldest-highways/",
+   "categoria": "Carga"
+  },
+  {
+   "fecha": "2026-12-27",
+   "titulo": "There’s more than one way to electrify trucking: Volvo Electric semis get to work",
+   "resumen": "",
+   "fuente": "Electrek",
+   "url": "https://electrek.co/2026/12/27/theres-more-than-one-way-to-electrify-trucking-volvo-electric-semis-get-to-work/",
+   "categoria": "General"
+  },
+  {
+   "fecha": "2026-12-27",
+   "titulo": "Electric when it can be, diesel when it must be: Siemens’ big hybrid locomotive",
+   "resumen": "",
+   "fuente": "Electrek",
+   "url": "https://electrek.co/2026/12/27/electric-when-it-can-be-diesel-when-it-must-be-siemens-big-hybrid-locomotive/",
+   "categoria": "General"
+  },
+  {
+   "fecha": "2026-12-27",
+   "titulo": "VinFast Will Give You A Free E-Bike If You Buy A VF8 (You Still Shouldn't)",
+   "resumen": "",
+   "fuente": "InsideEVs",
+   "url": "https://insideevs.com/news/819962/vinfast-vf8-free-ebike-deal/",
+   "categoria": "General"
+  },
+  {
+   "fecha": "2026-12-27",
+   "titulo": "The year in electric mobility: Rediscover 2026’s most popular articles",
+   "resumen": "",
+   "fuente": "electrive",
+   "url": "https://www.electrive.com/2026/12/27/the-year-in-electric-mobility-rediscover-2026s-most-popular-articles/",
+   "categoria": "General"
+  },
   {
    "fecha": "2026-12-26",
    "titulo": "The world’s largest offshore wind farm just generated its first power",
@@ -1241,46 +1281,6 @@
    "resumen": "",
    "fuente": "Electrek",
    "url": "https://electrek.co/2026/12/21/kias-electric-vans-smarter/",
-   "categoria": "General"
-  },
-  {
-   "fecha": "2026-12-21",
-   "titulo": "Tesla’s Cybercab deal is so bad, even a Tesla club president hesitated",
-   "resumen": "",
-   "fuente": "Electrek",
-   "url": "https://electrek.co/2026/12/21/tesla-first-cybercab-buyer-commercial-use-ban/",
-   "categoria": "General"
-  },
-  {
-   "fecha": "2026-12-21",
-   "titulo": "Toyota’s larger electric SUV went 268 miles on a charge, but these EVs went farther",
-   "resumen": "",
-   "fuente": "Electrek",
-   "url": "https://electrek.co/2026/12/21/toyotas-larger-electric-suv-268-miles-on-a-charge-these-evs-went-farther/",
-   "categoria": "General"
-  },
-  {
-   "fecha": "2026-12-21",
-   "titulo": "EV sales are SURGING in Canada, up nearly 50% through Q3",
-   "resumen": "",
-   "fuente": "Electrek",
-   "url": "https://electrek.co/2026/12/20/ev-sales-are-surging-in-canada-up-nearly-50-through-q3/",
-   "categoria": "Mercado"
-  },
-  {
-   "fecha": "2026-12-21",
-   "titulo": "Stellantis Had Big Plans For CES. Then It Abruptly Pulled Out",
-   "resumen": "",
-   "fuente": "InsideEVs",
-   "url": "https://insideevs.com/news/819634/stellantis-pulls-out-of-ces/",
-   "categoria": "General"
-  },
-  {
-   "fecha": "2026-12-21",
-   "titulo": "This $3,900 Polestar 2 Looked Like A Bargain. Then The Repairs Started",
-   "resumen": "",
-   "fuente": "InsideEVs",
-   "url": "https://insideevs.com/news/819564/wrecked-polestar-2-repair-costs/",
    "categoria": "General"
   }
  ]

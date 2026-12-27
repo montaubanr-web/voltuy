@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-26",
+ "fecha": "2026-12-27",
  "fuentes": {
   "importador": false,
   "mercadolibre": false,
@@ -69,14 +69,6 @@
   },
   {
    "tipo": "diferencia_referencia",
-   "id": "jmc-jmev-ev3-50-kw",
-   "modelo": "JMC JMEV EV3 50 kW",
-   "actual": 15990,
-   "referencia": 16990,
-   "fuente": "https://mielectrico.uy/autos-electricos/jmc-jmev-ev3-50-kw"
-  },
-  {
-   "tipo": "diferencia_referencia",
    "id": "dongfeng-nammi-330",
    "modelo": "Dongfeng Nammi 330",
    "actual": 18990,
@@ -135,14 +127,6 @@
   },
   {
    "tipo": "diferencia_referencia",
-   "id": "omoda-e5",
-   "modelo": "Omoda E5 Comfort",
-   "actual": 25990,
-   "referencia": 28990,
-   "fuente": "https://mielectrico.uy/autos-electricos/omoda-e5-comfort"
-  },
-  {
-   "tipo": "diferencia_referencia",
    "id": "mg4",
    "modelo": "MG MG4 Standard",
    "actual": 24900,
@@ -183,27 +167,11 @@
   },
   {
    "tipo": "diferencia_referencia",
-   "id": "tesla-model-3-rwd",
-   "modelo": "Tesla Model 3 RWD",
-   "actual": 34890,
-   "referencia": 32990,
-   "fuente": "https://mielectrico.uy/autos-electricos/tesla-model-3"
-  },
-  {
-   "tipo": "diferencia_referencia",
    "id": "chevrolet-captiva-ev",
    "modelo": "Chevrolet Captiva EV Premier",
    "actual": 31990,
    "referencia": 33990,
    "fuente": "https://mielectrico.uy/autos-electricos/chevrolet-captiva-ev-2026"
-  },
-  {
-   "tipo": "diferencia_referencia",
-   "id": "omoda-e5-luxury",
-   "modelo": "Omoda E5 Luxury",
-   "actual": 27990,
-   "referencia": 33990,
-   "fuente": "https://mielectrico.uy/autos-electricos/omoda-e5-luxury"
   },
   {
    "tipo": "posible_discontinuado",
@@ -229,14 +197,6 @@
   },
   {
    "tipo": "diferencia_referencia",
-   "id": "tesla-model-y-rwd",
-   "modelo": "Tesla Model Y RWD",
-   "actual": 38740,
-   "referencia": 36490,
-   "fuente": "https://mielectrico.uy/autos-electricos/tesla-model-y-rwd"
-  },
-  {
-   "tipo": "diferencia_referencia",
    "id": "leapmotor-c10-reev-extensor-de-autonomia",
    "modelo": "Leapmotor C10 REEV (extensor de autonomía)",
    "actual": 33990,
@@ -258,14 +218,6 @@
    "actual": 34900,
    "referencia": 37900,
    "fuente": "https://mielectrico.uy/autos-electricos/mg-4-luxury-extended-range"
-  },
-  {
-   "tipo": "diferencia_referencia",
-   "id": "tesla-model-3-lr",
-   "modelo": "Tesla Model 3 Long Range",
-   "actual": 44240,
-   "referencia": 37990,
-   "fuente": "https://mielectrico.uy/autos-electricos/tesla-model-3-long-range-rwd"
   },
   {
    "tipo": "diferencia_referencia",
@@ -331,14 +283,6 @@
   },
   {
    "tipo": "diferencia_referencia",
-   "id": "tesla-model-y-lr",
-   "modelo": "Tesla Model Y Long Range RWD",
-   "actual": 48240,
-   "referencia": 41490,
-   "fuente": "https://mielectrico.uy/autos-electricos/tesla-model-y-premium-long-range-rwd"
-  },
-  {
-   "tipo": "diferencia_referencia",
    "id": "jeep-avenger",
    "modelo": "Jeep Avenger",
    "actual": 37990,
@@ -377,27 +321,11 @@
   },
   {
    "tipo": "diferencia_referencia",
-   "id": "zeekr-x",
-   "modelo": "Zeekr X Premium 200 kW",
-   "actual": 42990,
-   "referencia": 46990,
-   "fuente": "https://mielectrico.uy/autos-electricos/zeekr-x-200-kw-premium"
-  },
-  {
-   "tipo": "diferencia_referencia",
    "id": "smart-3-pro",
    "modelo": "Smart #3 Pro",
    "actual": 39990,
    "referencia": 46990,
    "fuente": "https://mielectrico.uy/autos-electricos/smart-3-pro"
-  },
-  {
-   "tipo": "diferencia_referencia",
-   "id": "tesla-model-3-perf",
-   "modelo": "Tesla Model 3 Performance AWD",
-   "actual": 54740,
-   "referencia": 49990,
-   "fuente": "https://mielectrico.uy/autos-electricos/tesla-model-3-performance-awd"
   },
   {
    "tipo": "diferencia_referencia",
@@ -436,14 +364,6 @@
    "actual": 46990,
    "referencia": 54990,
    "fuente": "https://mielectrico.uy/autos-electricos/smart-3-pro-plus"
-  },
-  {
-   "tipo": "diferencia_referencia",
-   "id": "zeekr-x-flagship-315-kw",
-   "modelo": "Zeekr X Flagship 315 kW",
-   "actual": 49990,
-   "referencia": 55990,
-   "fuente": "https://mielectrico.uy/autos-electricos/zeekr-x-315-kw-flagship"
   },
   {
    "tipo": "posible_discontinuado",
@@ -508,10 +428,12 @@
    "fuente": "https://mielectrico.uy/autos-electricos/mercedes-benz-g580"
   },
   {
-   "tipo": "posible_discontinuado",
+   "tipo": "diferencia_referencia",
    "id": "hyundai-elexio",
    "modelo": "Hyundai Elexio",
-   "ultima_vez_visto": "2026-11-17"
+   "actual": 48990,
+   "referencia": 44990,
+   "fuente": "https://mielectrico.uy/autos-electricos/hyundai-elexio-limited-extended-fwd"
   }
  ],
  "modelos_sin_catalogar": [
@@ -519,9 +441,33 @@
    "tipo": "solo_en_referencia",
    "fuente": "mielectrico",
    "nombre": "mielectrico.uy",
+   "url": "https://mielectrico.uy/autos-electricos/bmw-i7-m70-xdrive",
+   "titulo": "BMW i7 M70 xDrive",
+   "precio": 245990
+  },
+  {
+   "tipo": "solo_en_referencia",
+   "fuente": "mielectrico",
+   "nombre": "mielectrico.uy",
    "url": "https://mielectrico.uy/autos-electricos/byd-new-e2-x-2026",
    "titulo": "BYD New E2 X",
    "precio": 25990
+  },
+  {
+   "tipo": "solo_en_referencia",
+   "fuente": "mielectrico",
+   "nombre": "mielectrico.uy",
+   "url": "https://mielectrico.uy/autos-electricos/chery-qq-ev-comfort",
+   "titulo": "Chery QQ EV Comfort",
+   "precio": 20990
+  },
+  {
+   "tipo": "solo_en_referencia",
+   "fuente": "mielectrico",
+   "nombre": "mielectrico.uy",
+   "url": "https://mielectrico.uy/autos-electricos/chery-qq-ev-luxury",
+   "titulo": "Chery QQ EV Luxury",
+   "precio": 23990
   },
   {
    "tipo": "solo_en_referencia",
@@ -535,9 +481,193 @@
    "tipo": "solo_en_referencia",
    "fuente": "mielectrico",
    "nombre": "mielectrico.uy",
+   "url": "https://mielectrico.uy/autos-electricos/gwm-haval-jolion-max-ev-high",
+   "titulo": "GWM Haval Jolion Max EV High",
+   "precio": 29990
+  },
+  {
+   "tipo": "solo_en_referencia",
+   "fuente": "mielectrico",
+   "nombre": "mielectrico.uy",
+   "url": "https://mielectrico.uy/autos-electricos/gwm-haval-jolion-max-ev-middle",
+   "titulo": "GWM Haval Jolion Max EV Middle",
+   "precio": 27990
+  },
+  {
+   "tipo": "solo_en_referencia",
+   "fuente": "mielectrico",
+   "nombre": "mielectrico.uy",
+   "url": "https://mielectrico.uy/autos-electricos/hongqi-ehs5-2wd",
+   "titulo": "Hongqi EHS5 2WD",
+   "precio": 43900
+  },
+  {
+   "tipo": "solo_en_referencia",
+   "fuente": "mielectrico",
+   "nombre": "mielectrico.uy",
+   "url": "https://mielectrico.uy/autos-electricos/hyundai-elexio-limited-fwd",
+   "titulo": "Hyundai Elexio Limited FWD",
+   "precio": 36990
+  },
+  {
+   "tipo": "solo_en_referencia",
+   "fuente": "mielectrico",
+   "nombre": "mielectrico.uy",
+   "url": "https://mielectrico.uy/autos-electricos/icaur-v23-2wd",
+   "titulo": "iCAUR V23 2WD",
+   "precio": 28990
+  },
+  {
+   "tipo": "solo_en_referencia",
+   "fuente": "mielectrico",
+   "nombre": "mielectrico.uy",
+   "url": "https://mielectrico.uy/autos-electricos/icaur-v23-4wd",
+   "titulo": "iCAUR V23 4WD",
+   "precio": 35990
+  },
+  {
+   "tipo": "solo_en_referencia",
+   "fuente": "mielectrico",
+   "nombre": "mielectrico.uy",
+   "url": "https://mielectrico.uy/autos-electricos/icaur-v27-reev-2wd",
+   "titulo": "iCAUR V27 REEV 2WD",
+   "precio": 39990
+  },
+  {
+   "tipo": "solo_en_referencia",
+   "fuente": "mielectrico",
+   "nombre": "mielectrico.uy",
+   "url": "https://mielectrico.uy/autos-electricos/icaur-v27-reev-4wd",
+   "titulo": "iCAUR V27 REEV 4WD",
+   "precio": 44990
+  },
+  {
+   "tipo": "solo_en_referencia",
+   "fuente": "mielectrico",
+   "nombre": "mielectrico.uy",
+   "url": "https://mielectrico.uy/autos-electricos/jac-sunray-pro-ev",
+   "titulo": "JAC Sunray Pro EV",
+   "precio": 41990
+  },
+  {
+   "tipo": "solo_en_referencia",
+   "fuente": "mielectrico",
+   "nombre": "mielectrico.uy",
+   "url": "https://mielectrico.uy/autos-electricos/jmc-jmev-3-easy",
+   "titulo": "JMC JMEV 3 Easy",
+   "precio": 16990
+  },
+  {
+   "tipo": "solo_en_referencia",
+   "fuente": "mielectrico",
+   "nombre": "mielectrico.uy",
+   "url": "https://mielectrico.uy/autos-electricos/jmc-jmev-3-easy-plus",
+   "titulo": "JMC JMEV 3 Easy Plus",
+   "precio": 18990
+  },
+  {
+   "tipo": "solo_en_referencia",
+   "fuente": "mielectrico",
+   "nombre": "mielectrico.uy",
+   "url": "https://mielectrico.uy/autos-electricos/jmc-jmev-ewind-comfort",
+   "titulo": "JMC JMEV Ewind Comfort",
+   "precio": 27990
+  },
+  {
+   "tipo": "solo_en_referencia",
+   "fuente": "mielectrico",
+   "nombre": "mielectrico.uy",
+   "url": "https://mielectrico.uy/autos-electricos/jmc-jmev-ewind-luxury",
+   "titulo": "JMC JMEV Ewind Luxury",
+   "precio": 30990
+  },
+  {
+   "tipo": "solo_en_referencia",
+   "fuente": "mielectrico",
+   "nombre": "mielectrico.uy",
+   "url": "https://mielectrico.uy/autos-electricos/kgm-musso-ev-high-2wd",
+   "titulo": "KGM Musso EV High 2WD",
+   "precio": 52950
+  },
+  {
+   "tipo": "solo_en_referencia",
+   "fuente": "mielectrico",
+   "nombre": "mielectrico.uy",
+   "url": "https://mielectrico.uy/autos-electricos/kgm-musso-ev-limited-2wd",
+   "titulo": "KGM Musso EV Limited 2WD",
+   "precio": 54950
+  },
+  {
+   "tipo": "solo_en_referencia",
+   "fuente": "mielectrico",
+   "nombre": "mielectrico.uy",
+   "url": "https://mielectrico.uy/autos-electricos/kgm-musso-ev-limited-4wd",
+   "titulo": "KGM Musso EV Limited 4WD",
+   "precio": 57950
+  },
+  {
+   "tipo": "solo_en_referencia",
+   "fuente": "mielectrico",
+   "nombre": "mielectrico.uy",
+   "url": "https://mielectrico.uy/autos-electricos/mcrown-mini-ev4",
+   "titulo": "MCrown Mini EV4",
+   "precio": 13490
+  },
+  {
+   "tipo": "solo_en_referencia",
+   "fuente": "mielectrico",
+   "nombre": "mielectrico.uy",
    "url": "https://mielectrico.uy/autos-electricos/mini-jcw-e",
    "titulo": "MINI JCW E",
    "precio": 57990
+  },
+  {
+   "tipo": "solo_en_referencia",
+   "fuente": "mielectrico",
+   "nombre": "mielectrico.uy",
+   "url": "https://mielectrico.uy/autos-electricos/omoda-omoda-4-ev-comfort",
+   "titulo": "OMODA Omoda 4 EV Comfort",
+   "precio": 25990
+  },
+  {
+   "tipo": "solo_en_referencia",
+   "fuente": "mielectrico",
+   "nombre": "mielectrico.uy",
+   "url": "https://mielectrico.uy/autos-electricos/omoda-omoda-4-ev-luxury",
+   "titulo": "OMODA Omoda 4 EV Luxury",
+   "precio": 27990
+  },
+  {
+   "tipo": "solo_en_referencia",
+   "fuente": "mielectrico",
+   "nombre": "mielectrico.uy",
+   "url": "https://mielectrico.uy/autos-electricos/riddara-rd6-eco-55-rwd",
+   "titulo": "Riddara RD6 Eco 55 RWD",
+   "precio": 29990
+  },
+  {
+   "tipo": "solo_en_referencia",
+   "fuente": "mielectrico",
+   "nombre": "mielectrico.uy",
+   "url": "https://mielectrico.uy/autos-electricos/suzuki-e-vitara-gl",
+   "titulo": "Suzuki e Vitara GL",
+   "precio": 35990
+  },
+  {
+   "tipo": "solo_en_referencia",
+   "fuente": "mielectrico",
+   "nombre": "mielectrico.uy",
+   "url": "https://mielectrico.uy/autos-electricos/suzuki-e-vitara-glx",
+   "titulo": "Suzuki e Vitara GLX",
+   "precio": 37990
+  },
+  {
+   "tipo": "solo_en_referencia",
+   "fuente": "mielectrico",
+   "nombre": "mielectrico.uy",
+   "url": "https://mielectrico.uy/autos-electricos/zeekr-x-flagship-awd-2027",
+   "titulo": "Zeekr X Flagship AWD",
+   "precio": 49990
   }
  ]
 }
