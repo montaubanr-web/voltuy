@@ -1,7 +1,79 @@
 {
- "actualizado": "2026-12-24",
+ "actualizado": "2026-12-28",
  "nota": "Videos de YouTube (YouTube Data API). Se muestran con atribución y enlace; los datos se renuevan o borran a los 30 días.",
  "uruguay": [
+  {
+   "id": "g8Vddo8eRMo",
+   "url": "https://www.youtube.com/watch?v=g8Vddo8eRMo",
+   "titulo": "LE PEDÍ A MI TESLA QUE ME LLEVE DE ARGENTINA A URUGUAY Y PASO ESTO... 🇦🇷🇺🇾",
+   "canal": "Fabri Lemus",
+   "fecha": "2026-12-27",
+   "miniatura": "https://i.ytimg.com/vi/g8Vddo8eRMo/mqdefault.jpg",
+   "resumen": "Puede un Tesla manejar solo de Argentina a Uruguay?",
+   "modelo_id": null,
+   "obtenido": "2026-12-28",
+   "vistas": 54185
+  },
+  {
+   "id": "CeO6K_WQHa8",
+   "url": "https://www.youtube.com/watch?v=CeO6K_WQHa8",
+   "titulo": "Pichetto propone prohibir autos eléctricos chinos en Argentina | sábado 26 de diciembre",
+   "canal": "EléctricosUruguay",
+   "fecha": "2026-12-26",
+   "miniatura": "https://i.ytimg.com/vi/CeO6K_WQHa8/mqdefault.jpg",
+   "resumen": "Las noticias de autos eléctricos del sábado 26 de diciembre, contadas completas.",
+   "modelo_id": null,
+   "obtenido": "2026-12-28",
+   "vistas": 50
+  },
+  {
+   "id": "h7PJYZ9-SEA",
+   "url": "https://www.youtube.com/watch?v=h7PJYZ9-SEA",
+   "titulo": "Suzuki renueva su oferta eléctrica e híbrida en Montevideo y más noticias del sábado 26 de diciembre",
+   "canal": "EléctricosUruguay",
+   "fecha": "2026-12-26",
+   "miniatura": "https://i.ytimg.com/vi/h7PJYZ9-SEA/mqdefault.jpg",
+   "resumen": "Las noticias de autos eléctricos del sábado 26 de diciembre, contadas completas.",
+   "modelo_id": null,
+   "obtenido": "2026-12-28",
+   "vistas": 5
+  },
+  {
+   "id": "tJgTlvmtpSQ",
+   "url": "https://www.youtube.com/watch?v=tJgTlvmtpSQ",
+   "titulo": "Tesla lidera ventas de eléctricos en Chile y más noticias del viernes 25 de diciembre",
+   "canal": "EléctricosUruguay",
+   "fecha": "2026-12-25",
+   "miniatura": "https://i.ytimg.com/vi/tJgTlvmtpSQ/mqdefault.jpg",
+   "resumen": "Las noticias de autos eléctricos del viernes 25 de diciembre, contadas completas.",
+   "modelo_id": null,
+   "obtenido": "2026-12-28",
+   "vistas": 14
+  },
+  {
+   "id": "xXztyKB-jUk",
+   "url": "https://www.youtube.com/watch?v=xXztyKB-jUk",
+   "titulo": "Cómo avisar cámaras y pozos desde la pantalla de tu Tesla y más noticias del viernes 25 de diciembre",
+   "canal": "EléctricosUruguay",
+   "fecha": "2026-12-25",
+   "miniatura": "https://i.ytimg.com/vi/xXztyKB-jUk/mqdefault.jpg",
+   "resumen": "Las noticias de autos eléctricos del viernes 25 de diciembre, contadas completas.",
+   "modelo_id": null,
+   "obtenido": "2026-12-28",
+   "vistas": 23
+  },
+  {
+   "id": "uhH1pVOVT2w",
+   "url": "https://www.youtube.com/watch?v=uhH1pVOVT2w",
+   "titulo": "Tesla FSD en Uruguay: suscripción y pruebas con Grok y más noticias del jueves 24 de diciembre",
+   "canal": "EléctricosUruguay",
+   "fecha": "2026-12-24",
+   "miniatura": "https://i.ytimg.com/vi/uhH1pVOVT2w/mqdefault.jpg",
+   "resumen": "Las noticias de autos eléctricos del jueves 24 de diciembre, contadas completas.",
+   "modelo_id": null,
+   "obtenido": "2026-12-28",
+   "vistas": 58
+  },
   {
    "id": "BF72U2DU724",
    "url": "https://www.youtube.com/watch?v=BF72U2DU724",
@@ -11,8 +83,8 @@
    "miniatura": "https://i.ytimg.com/vi/BF72U2DU724/mqdefault.jpg",
    "resumen": "Los ELÉCTRICOS siguen dominando las ventas en nuestro país En noviembre 2026, el 59,95% de los autos y el 59,27% de ...",
    "modelo_id": null,
-   "obtenido": "2026-12-24",
-   "vistas": 4489
+   "obtenido": "2026-12-28",
+   "vistas": 6803
   },
   {
    "id": "QNvljLDyL20",
@@ -35,20 +107,20 @@
    "miniatura": "https://i.ytimg.com/vi/1BJiyeYCiDc/mqdefault.jpg",
    "resumen": "El BYD Yuan Pro 0 km cuesta desde USD 27.490 con IVA incluido y bonificación en Uruguay, a diciembre de 2026.",
    "modelo_id": "byd-yuan-pro-gs",
-   "obtenido": "2026-12-24",
-   "vistas": 9
+   "obtenido": "2026-12-28",
+   "vistas": 24
   },
   {
    "id": "sXEV5mRgLR4",
    "url": "https://www.youtube.com/watch?v=sXEV5mRgLR4",
-   "titulo": "Chery QQ EV: ¿el mejor eléctrico del segmento B?",
+   "titulo": "El eléctrico que viene a sacudir el segmento - Chery QQ EV Review",
    "canal": "Mauricio Plastina ",
    "fecha": "2026-12-23",
    "miniatura": "https://i.ytimg.com/vi/sXEV5mRgLR4/mqdefault.jpg",
    "resumen": "Probé a fondo el nuevo Chery QQ EV en Uruguay: diseño, tren motriz eléctrico de tracción trasera, batería y tiempos de carga, ...",
    "modelo_id": null,
-   "obtenido": "2026-12-24",
-   "vistas": 17291
+   "obtenido": "2026-12-28",
+   "vistas": 32979
   },
   {
    "id": "Z4on4aU_LRw",
@@ -73,93 +145,9 @@
    "modelo_id": null,
    "obtenido": "2026-12-24",
    "vistas": 353
-  },
-  {
-   "id": "LnrqZ6V1NcM",
-   "url": "https://www.youtube.com/watch?v=LnrqZ6V1NcM",
-   "titulo": "Frente Amplio castigará a dueños de autos eléctricos con aumento tarifa nocturna #uruguay",
-   "canal": "Marcelo Pascale",
-   "fecha": "2026-12-22",
-   "miniatura": "https://i.ytimg.com/vi/LnrqZ6V1NcM/mqdefault.jpg",
-   "resumen": "",
-   "modelo_id": null,
-   "obtenido": "2026-12-24",
-   "vistas": 2476
-  },
-  {
-   "id": "TdTnSB1tt-Y",
-   "url": "https://www.youtube.com/watch?v=TdTnSB1tt-Y",
-   "titulo": "Uruguay EVs : Tesla Is Suddenly Number One",
-   "canal": "Road to Electric",
-   "fecha": "2026-12-22",
-   "miniatura": "https://i.ytimg.com/vi/TdTnSB1tt-Y/mqdefault.jpg",
-   "resumen": "Want a stat?",
-   "modelo_id": null,
-   "obtenido": "2026-12-24",
-   "vistas": 1055
-  },
-  {
-   "id": "fKKUYYVzIBE",
-   "url": "https://www.youtube.com/watch?v=fKKUYYVzIBE",
-   "titulo": "BYD Yuan Plus en Uruguay: precio, autonomía, equipamiento y financiación",
-   "canal": "Radar Urbano",
-   "fecha": "2026-12-22",
-   "miniatura": "https://i.ytimg.com/vi/fKKUYYVzIBE/mqdefault.jpg",
-   "resumen": "El BYD Yuan Plus 0 km cuesta USD 31.990 con IVA incluido en Uruguay, a diciembre de 2026.",
-   "modelo_id": "byd-yuan-plus-lux",
-   "obtenido": "2026-12-24",
-   "vistas": 28
-  },
-  {
-   "id": "cVh6deh2ffM",
-   "url": "https://www.youtube.com/watch?v=cVh6deh2ffM",
-   "titulo": "Bien con Lourdes: La actualidad de la movilidad eléctrica en Uruguay con Mauricio Etchenique ",
-   "canal": "Lourdes Ferro",
-   "fecha": "2026-12-22",
-   "miniatura": "https://i.ytimg.com/vi/cVh6deh2ffM/mqdefault.jpg",
-   "resumen": "astrology .",
-   "modelo_id": null,
-   "obtenido": "2026-12-24",
-   "vistas": 357
-  },
-  {
-   "id": "CY7fuDD_XUo",
-   "url": "https://www.youtube.com/watch?v=CY7fuDD_XUo",
-   "titulo": "Es el auto mas comodo que probe en mi vida #tesla  #uruguay  :perdon por el error de audio",
-   "canal": "santimilaa",
-   "fecha": "2026-12-21",
-   "miniatura": "https://i.ytimg.com/vi/CY7fuDD_XUo/mqdefault.jpg",
-   "resumen": "",
-   "modelo_id": null,
-   "obtenido": "2026-12-24",
-   "vistas": 3798
-  },
-  {
-   "id": "vl80YZAXal4",
-   "url": "https://www.youtube.com/watch?v=vl80YZAXal4",
-   "titulo": "Los subsidios nacionales a la energía que necesitan los autos eléctricos",
-   "canal": "la diaria",
-   "fecha": "2026-12-21",
-   "miniatura": "https://i.ytimg.com/vi/vl80YZAXal4/mqdefault.jpg",
-   "resumen": "La carga en los cargadores de autos eléctricos está subsididada.",
-   "modelo_id": null,
-   "obtenido": "2026-12-24",
-   "vistas": 6814
   }
  ],
  "internacional": [
-  {
-   "id": "IS8jrKJ20ko",
-   "url": "https://www.youtube.com/watch?v=IS8jrKJ20ko",
-   "titulo": "American Cops Are Gonna Hate This Chinese SUV 💀 ——BYD's Denza N8",
-   "canal": "ZITONG | China On The Ground",
-   "fecha": "2026-12-20",
-   "miniatura": "https://i.ytimg.com/vi/IS8jrKJ20ko/mqdefault.jpg",
-   "resumen": "Two SUVs.",
-   "modelo_id": null,
-   "obtenido": "2026-12-21",
-   "vistas": 957915
-  },
   {
    "id": "v6YLi5hjJOg",
    "url": "https://www.youtube.com/watch?v=v6YLi5hjJOg",
@@ -173,16 +161,16 @@
    "vistas": 674656
   },
   {
-   "id": "pnRDYkoD08k",
-   "url": "https://www.youtube.com/watch?v=pnRDYkoD08k",
-   "titulo": "Renault 5 Review – Longer Range & New Features for 2027!",
-   "canal": "What Car?",
-   "fecha": "2026-12-20",
-   "miniatura": "https://i.ytimg.com/vi/pnRDYkoD08k/mqdefault.jpg",
-   "resumen": "Has the updated 2027 Renault 5 done enough to remain the best small electric car?",
+   "id": "rub8vmKN2vc",
+   "url": "https://www.youtube.com/watch?v=rub8vmKN2vc",
+   "titulo": "Drive Less Than 40 Miles a Day? The 80% Rule Wasn't Made for Your EV!",
+   "canal": "Shayan_EV",
+   "fecha": "2026-12-25",
+   "miniatura": "https://i.ytimg.com/vi/rub8vmKN2vc/mqdefault.jpg",
+   "resumen": "If you drive less than 40 miles a day, the most famous rule in EV charging probably wasnt made for you.",
    "modelo_id": null,
-   "obtenido": "2026-12-24",
-   "vistas": 322377
+   "obtenido": "2026-12-28",
+   "vistas": 626409
   },
   {
    "id": "Kg8lVRkGAl0",
@@ -193,32 +181,32 @@
    "miniatura": "https://i.ytimg.com/vi/Kg8lVRkGAl0/mqdefault.jpg",
    "resumen": "Hondas first EV for India may not have the biggest battery, the strongest performance or the longest equipment list, but it gets the ...",
    "modelo_id": null,
-   "obtenido": "2026-12-24",
-   "vistas": 255612
+   "obtenido": "2026-12-28",
+   "vistas": 339186
   },
   {
-   "id": "M45RrbhZBPw",
-   "url": "https://www.youtube.com/watch?v=M45RrbhZBPw",
-   "titulo": "¿Qué energía es mejor para viajar? | Gasolina, Diésel, GLP, Híbrido, PHEV o Eléctrico | coches.net",
-   "canal": "coches.net",
-   "fecha": "2026-12-18",
-   "miniatura": "https://i.ytimg.com/vi/M45RrbhZBPw/mqdefault.jpg",
-   "resumen": "Qué coche gasta menos en un viaje largo?",
+   "id": "r8ej_qKnDtw",
+   "url": "https://www.youtube.com/watch?v=r8ej_qKnDtw",
+   "titulo": "I Drove the Chery Q EV for a Week and Here's My Honest Review",
+   "canal": "WildGear By Abrar",
+   "fecha": "2026-12-27",
+   "miniatura": "https://i.ytimg.com/vi/r8ej_qKnDtw/mqdefault.jpg",
+   "resumen": "Electric cars are becoming increasingly popular in Pakistan, but is the Chery Q EV actually worth buying for Rs.",
    "modelo_id": null,
-   "obtenido": "2026-12-24",
-   "vistas": 179502
+   "obtenido": "2026-12-28",
+   "vistas": 255770
   },
   {
-   "id": "DDii83EL07E",
-   "url": "https://www.youtube.com/watch?v=DDii83EL07E",
-   "titulo": "Racing Electric SUVs Across America! Part 1",
-   "canal": "Out of Spec Motoring",
-   "fecha": "2026-12-20",
-   "miniatura": "https://i.ytimg.com/vi/DDii83EL07E/mqdefault.jpg",
-   "resumen": "Make sure to check out Out of Spec Deals: Website: Channel: One year after ...",
+   "id": "-6Hkn5t65cw",
+   "url": "https://www.youtube.com/watch?v=-6Hkn5t65cw",
+   "titulo": "The Best Cheap Electric Car? We Test SIX New EVs!",
+   "canal": "Electrifying",
+   "fecha": "2026-12-23",
+   "miniatura": "https://i.ytimg.com/vi/-6Hkn5t65cw/mqdefault.jpg",
+   "resumen": "Whats the best small electric car you can buy for around 250 a month?",
    "modelo_id": null,
-   "obtenido": "2026-12-24",
-   "vistas": 178930
+   "obtenido": "2026-12-28",
+   "vistas": 180107
   },
   {
    "id": "AVMcMQYDVEc",
@@ -233,16 +221,28 @@
    "vistas": 160474
   },
   {
-   "id": "DFtri1ZBSDM",
-   "url": "https://www.youtube.com/watch?v=DFtri1ZBSDM",
-   "titulo": "Ya en pruebas el Vehículo Olinia, el mini vehículo eléctrico mexicano para la venta en 2027",
-   "canal": "Creciendo con Nuestro México",
-   "fecha": "2026-12-18",
-   "miniatura": "https://i.ytimg.com/vi/DFtri1ZBSDM/mqdefault.jpg",
-   "resumen": "Da clic para más noticias de diciembre del 2026.",
+   "id": "u7Zfv6wAJaM",
+   "url": "https://www.youtube.com/watch?v=u7Zfv6wAJaM",
+   "titulo": "Honda Alpha EV | Content with Cars | Malayalam Review",
+   "canal": "Content With Cars",
+   "fecha": "2026-12-22",
+   "miniatura": "https://i.ytimg.com/vi/u7Zfv6wAJaM/mqdefault.jpg",
+   "resumen": "We drive the radical looking new electric car from Honda Cars India Limited, the Honda Alpha and see if its a worthy rival for the ...",
    "modelo_id": null,
-   "obtenido": "2026-12-24",
-   "vistas": 139127
+   "obtenido": "2026-12-28",
+   "vistas": 157050
+  },
+  {
+   "id": "JYx1QN4AlzM",
+   "url": "https://www.youtube.com/watch?v=JYx1QN4AlzM",
+   "titulo": "El análisis de Ángel Gaitán: ¿Por qué ardieron los coches eléctricos de Gijón? #Horizonte",
+   "canal": "Canal Iker Jiménez",
+   "fecha": "2026-12-23",
+   "miniatura": "https://i.ytimg.com/vi/JYx1QN4AlzM/mqdefault.jpg",
+   "resumen": "El análisis de Ángel Gaitán: ¿Por qué ardieron los coches eléctricos de Gijón?",
+   "modelo_id": null,
+   "obtenido": "2026-12-28",
+   "vistas": 155419
   }
  ]
 }
