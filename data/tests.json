@@ -1,6 +1,14 @@
 {
- "actualizado": "2026-12-27",
+ "actualizado": "2026-12-28",
  "uruguay": [
+  {
+   "fecha": "2026-12-28",
+   "titulo": "BYD abrió Test Drive Center en Manantiales, anunció arribo de Denza y cargas ultrarrápidas",
+   "medio": "Montevideo Portal",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQUWFqM2I1Zkp2cTNhZFdtbUdvTzg4TTBfVWhrcDk0V253TXM4WENsWVFCbmRXMFVCZW1BbTk5Nk1RaFFCek9kMUxILU1fdWw3LW9FNm1GNWdUbDJUY1lSZFBYOHoySUMyZ0RpaXVPMEN6dU5GNERRV1BEMFVxOF9hUkpURjVBZnZRTjdUSlc2RE9PbWxvcDlaMjVwZlk3ZmxiRzltQmxDdENqWVRVVEdkbU9SNmFzLW15dXR3Uk04TmN3TkQ3ZzF0TlRpUGZETzFDQVI2TUxDcmxISnlQR1YyNjZuTTk?oc=5",
+   "modelo_id": null,
+   "tipo": "Prueba"
+  },
   {
    "fecha": "2026-12-23",
    "titulo": "Prueba: Arcfox T1 Extra Full (42,3 kWh)",
@@ -755,6 +763,15 @@
   }
  ],
  "internacional": [
+  {
+   "fecha": "2026-12-28",
+   "titulo": "Prueba BYD Dolphin Surf: casi 300 km de autonomía reales para el coche eléctrico que más sentido tiene en la ciudad (incluso puede cargarse en poco más de media hora)",
+   "medio": "Autonocion.com",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9NMGhzM09mRTlHOXVtdE1qbUJOUFdkck1majFIUWJQZVlnVC1lZWVmWG1EZWozNXgtSVhpeDlyT0JCZ3NXUFdnWkVOdTZxaFM3QXJWaHNtRXNTeXdVN0dxSA?oc=5",
+   "modelo_id": "byd-dolphin-e2",
+   "tipo": "Autonomía real",
+   "pais": "España"
+  },
   {
    "fecha": "2026-12-23",
    "titulo": "Prueba Zeekr 7GT: un familiar eléctrico diferente en la era de los SUV",

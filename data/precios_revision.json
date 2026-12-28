@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-27",
+ "fecha": "2026-12-28",
  "fuentes": {
   "importador": false,
   "mercadolibre": false,
@@ -124,6 +124,14 @@
    "id": "mg-mgs5-comfort",
    "modelo": "MG MGS5",
    "ultima_vez_visto": "2026-11-18"
+  },
+  {
+   "tipo": "diferencia_referencia",
+   "id": "byd-yuan-pro-gs",
+   "modelo": "BYD Yuan Pro GS",
+   "actual": 25990,
+   "referencia": 27990,
+   "fuente": "https://mielectrico.uy/autos-electricos/byd-yuan-pro-gs-2026"
   },
   {
    "tipo": "diferencia_referencia",
