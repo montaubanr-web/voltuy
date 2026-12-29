@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-28",
+ "fecha": "2026-12-29",
  "estado_fuentes": {
   "UTE": "ok",
   "Mapa interoperable de operadores": "ok",
@@ -7,8 +7,8 @@
   "OpenStreetMap": "ok"
  },
  "por_fuente": {
-  "UTE": 228,
-  "Mapa interoperable de operadores": 124,
+  "UTE": 227,
+  "Mapa interoperable de operadores": 126,
   "Open Charge Map": 12
  },
  "por_operador": {
@@ -18,8 +18,8 @@
   "Eve Move": 23,
   "Evergo": 15,
   "Sin dato": 5,
+  "Otro operador": 4,
   "Operador local": 3,
-  "Otro operador": 3,
   "Costa Urbana Shopping": 2,
   "Parking MP": 2,
   "UMT EV Charge": 2,
@@ -34,7 +34,7 @@
   "Plaza de Los Ninos"
  ],
  "problemas": [
-  "Redes del mapa interoperable sin nombre asignado: 28, 35 (completar agents/fuentes/redes_interop.json)."
+  "Redes del mapa interoperable sin nombre asignado: 19, 28, 35 (completar agents/fuentes/redes_interop.json)."
  ],
  "historial": [
   {
@@ -256,6 +256,11 @@
    "fecha": "2026-12-28",
    "total": 364,
    "puntos": 1027
+  },
+  {
+   "fecha": "2026-12-29",
+   "total": 365,
+   "puntos": 1032
   }
  ]
 }

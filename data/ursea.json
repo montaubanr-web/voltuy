@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28",
+ "actualizado": "2026-12-29",
  "fuente": "URSEA · Registro de Etiquetado Vehicular",
  "url": "https://ursea.gub.uy/URSEA-web/pages/etiquetadoVehicular/productosEtiquetadoVehicular.xhtml",
  "nota": "Rendimiento homologado según norma UNIT 1130 (ciclo de ensayo estandarizado).",
@@ -2524,17 +2524,6 @@
    "registro": "RV-E01162"
   },
   {
-   "marca": "KARRY",
-   "modelo": "KQ53 EV",
-   "tipo": "BEV",
-   "potencia_kw": 80.0,
-   "bateria_kwh": 39.0,
-   "rendimiento_km_kwh": 5.0,
-   "consumo_kwh_100km": 20.0,
-   "autonomia_km": 230.0,
-   "registro": "RV-E01034"
-  },
-  {
    "marca": "Mercedes-Benz",
    "modelo": "GLC 400 4MATIC EQ",
    "tipo": "BEV",
@@ -2665,6 +2654,17 @@
    "consumo_kwh_100km": 25.0,
    "autonomia_km": 350.0,
    "registro": "RV-E01431"
+  },
+  {
+   "marca": "KARRY",
+   "modelo": "KQ53 EV",
+   "tipo": "BEV",
+   "potencia_kw": 80.0,
+   "bateria_kwh": 39.0,
+   "rendimiento_km_kwh": 5.0,
+   "consumo_kwh_100km": 20.0,
+   "autonomia_km": 230.0,
+   "registro": "RV-E01034"
   },
   {
    "marca": "CITROEN",
@@ -4702,6 +4702,83 @@
    "registro": "RV-E01522"
   },
   {
+   "marca": "MERCEDES-BENZ",
+   "modelo": "AMG GLC 63 SE Performance",
+   "tipo": "PHEV",
+   "potencia_kw": 469.0,
+   "bateria_kwh": 5.0,
+   "rendimiento_km_kwh": null,
+   "consumo_kwh_100km": null,
+   "autonomia_km": 14.0,
+   "registro": "RV-E01663"
+  },
+  {
+   "marca": "MERCEDES-BENZ",
+   "modelo": "AMG GLC Coupe 63 SE Performance",
+   "tipo": "PHEV",
+   "potencia_kw": 469.0,
+   "bateria_kwh": 5.0,
+   "rendimiento_km_kwh": null,
+   "consumo_kwh_100km": null,
+   "autonomia_km": 14.0,
+   "registro": "RV-E01663"
+  },
+  {
+   "marca": "MERCEDES-BENZ",
+   "modelo": "C 350e",
+   "tipo": "PHEV",
+   "potencia_kw": 201.0,
+   "bateria_kwh": 20.0,
+   "rendimiento_km_kwh": null,
+   "consumo_kwh_100km": null,
+   "autonomia_km": 104.0,
+   "registro": "RV-E01432"
+  },
+  {
+   "marca": "MERCEDES-BENZ",
+   "modelo": "AMG C 63 SE Performance",
+   "tipo": "PHEV",
+   "potencia_kw": 469.0,
+   "bateria_kwh": 5.0,
+   "rendimiento_km_kwh": null,
+   "consumo_kwh_100km": null,
+   "autonomia_km": 15.0,
+   "registro": "RV-E00609"
+  },
+  {
+   "marca": "MERCEDES-BENZ",
+   "modelo": "GLC Coupe 350e",
+   "tipo": "PHEV",
+   "potencia_kw": 201.0,
+   "bateria_kwh": 20.0,
+   "rendimiento_km_kwh": null,
+   "consumo_kwh_100km": null,
+   "autonomia_km": 129.0,
+   "registro": "RV-E00624"
+  },
+  {
+   "marca": "MERCEDES-BENZ",
+   "modelo": "E 350e",
+   "tipo": "PHEV",
+   "potencia_kw": 201.0,
+   "bateria_kwh": 20.0,
+   "rendimiento_km_kwh": null,
+   "consumo_kwh_100km": null,
+   "autonomia_km": 106.0,
+   "registro": "RV-E00626"
+  },
+  {
+   "marca": "MERCEDES-BENZ",
+   "modelo": "GLC 350e",
+   "tipo": "PHEV",
+   "potencia_kw": 201.0,
+   "bateria_kwh": 20.0,
+   "rendimiento_km_kwh": null,
+   "consumo_kwh_100km": null,
+   "autonomia_km": 129.0,
+   "registro": "RV-E00624"
+  },
+  {
    "marca": "JETOUR",
    "modelo": "T2 PHEV 4WD",
    "tipo": "PHEV",
@@ -4788,83 +4865,6 @@
    "consumo_kwh_100km": null,
    "autonomia_km": 140.0,
    "registro": "RV-E01173"
-  },
-  {
-   "marca": "MERCEDES-BENZ",
-   "modelo": "AMG GLC 63 SE Performance",
-   "tipo": "PHEV",
-   "potencia_kw": 469.0,
-   "bateria_kwh": 5.0,
-   "rendimiento_km_kwh": null,
-   "consumo_kwh_100km": null,
-   "autonomia_km": 14.0,
-   "registro": "RV-E01663"
-  },
-  {
-   "marca": "MERCEDES-BENZ",
-   "modelo": "AMG GLC Coupe 63 SE Performance",
-   "tipo": "PHEV",
-   "potencia_kw": 469.0,
-   "bateria_kwh": 5.0,
-   "rendimiento_km_kwh": null,
-   "consumo_kwh_100km": null,
-   "autonomia_km": 14.0,
-   "registro": "RV-E01663"
-  },
-  {
-   "marca": "MERCEDES-BENZ",
-   "modelo": "C 350e",
-   "tipo": "PHEV",
-   "potencia_kw": 201.0,
-   "bateria_kwh": 20.0,
-   "rendimiento_km_kwh": null,
-   "consumo_kwh_100km": null,
-   "autonomia_km": 104.0,
-   "registro": "RV-E01432"
-  },
-  {
-   "marca": "MERCEDES-BENZ",
-   "modelo": "AMG C 63 SE Performance",
-   "tipo": "PHEV",
-   "potencia_kw": 469.0,
-   "bateria_kwh": 5.0,
-   "rendimiento_km_kwh": null,
-   "consumo_kwh_100km": null,
-   "autonomia_km": 15.0,
-   "registro": "RV-E00609"
-  },
-  {
-   "marca": "MERCEDES-BENZ",
-   "modelo": "GLC Coupe 350e",
-   "tipo": "PHEV",
-   "potencia_kw": 201.0,
-   "bateria_kwh": 20.0,
-   "rendimiento_km_kwh": null,
-   "consumo_kwh_100km": null,
-   "autonomia_km": 129.0,
-   "registro": "RV-E00624"
-  },
-  {
-   "marca": "MERCEDES-BENZ",
-   "modelo": "E 350e",
-   "tipo": "PHEV",
-   "potencia_kw": 201.0,
-   "bateria_kwh": 20.0,
-   "rendimiento_km_kwh": null,
-   "consumo_kwh_100km": null,
-   "autonomia_km": 106.0,
-   "registro": "RV-E00626"
-  },
-  {
-   "marca": "MERCEDES-BENZ",
-   "modelo": "GLC 350e",
-   "tipo": "PHEV",
-   "potencia_kw": 201.0,
-   "bateria_kwh": 20.0,
-   "rendimiento_km_kwh": null,
-   "consumo_kwh_100km": null,
-   "autonomia_km": 129.0,
-   "registro": "RV-E00624"
   },
   {
    "marca": "CITROEN",
