@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-29",
+ "fecha": "2026-12-30",
  "estado_fuentes": {
   "UTE": "ok",
   "Mapa interoperable de operadores": "ok",
@@ -7,12 +7,12 @@
   "OpenStreetMap": "ok"
  },
  "por_fuente": {
-  "UTE": 227,
-  "Mapa interoperable de operadores": 126,
+  "UTE": 230,
+  "Mapa interoperable de operadores": 124,
   "Open Charge Map": 12
  },
  "por_operador": {
-  "UTE": 244,
+  "UTE": 245,
   "eOne": 36,
   "DMC Mobility": 23,
   "Eve Move": 23,
@@ -261,6 +261,11 @@
    "fecha": "2026-12-29",
    "total": 365,
    "puntos": 1032
+  },
+  {
+   "fecha": "2026-12-30",
+   "total": 366,
+   "puntos": 1037
   }
  ]
 }

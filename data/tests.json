@@ -1,6 +1,14 @@
 {
- "actualizado": "2026-12-29",
+ "actualizado": "2026-12-30",
  "uruguay": [
+  {
+   "fecha": "2026-12-30",
+   "titulo": "Prueba: Hyundai Ioniq 9 Ultimate RWD (110,3 kWh)",
+   "medio": "Autoblog",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOY3cyQTlFY0F5TzJLNDMyZmZrQUNTRVJacTd5SUZuZmpsS2Z0Z3lTZjlaRjRQNkk5ODNYR2wwdnFNbjhVS3JpYml5cW9FNEJTR3VDc0JkUnVtdVpfblhZbkFNa1lZYU05NlZlYXYtZ0E3LXpFc3ZDa2FiTlgyb2E1anJn?oc=5",
+   "modelo_id": null,
+   "tipo": "Prueba"
+  },
   {
    "fecha": "2026-12-29",
    "titulo": "Probamos al Hyundai Ioniq 9: un monovolumen disfrazado de SUV",
@@ -14,6 +22,14 @@
    "titulo": "BYD y Dietrich inauguraron su Test Drive Center en Manantiales y anticipó una novedad que promete cargar autos eléctricos en cinco minutos",
    "medio": "El Observador",
    "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPd2RPMWxleFRibzg0Y2wxRzNrRzVTai1keEg5M01RcjZfVW9JeWM0WEl5OWJFelJ2c0lybWJEdmxmRTZYRThhZTlmLXd2Nmg3eU15cjBOVHZQTVQ0eGZMekpPcGhNVXYzTjRuUzlZMkJuMnJ6bnlxb1hTR3ZvTXVDTWNqSkhYXzNDX1BPR0t3XzZud3NucWZQcUlydUpwWWdnVlVobkNjSTdYMFF0NkhjeWlpcnE3dDdjOTZ4eWFUaWtKS0hqWWhZT1NvOEdWLWU5eHhaN18yV0xVbF9fdjlUYVlPQlJ2ODVEVGw3emJNbW8tc3RYZ01lQnFrUVpMQkRVcWZnaXYydWdWMlRfVmg3VFpUR0s?oc=5",
+   "modelo_id": null,
+   "tipo": "Prueba"
+  },
+  {
+   "fecha": "2026-12-29",
+   "titulo": "BYD abrió su Test Drive Center en Manantiales y anunció la llegada de cargas ultrarrápidas",
+   "medio": "Montevideo Portal",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOTEF1M1c2aVFtSzU2c1JfYW81eEtCZ2hvcEpWMmNVaWN1a1ZYLUpIZ3NuRnlDZVhtUmlEWlFZUEhBeVFSWTBmdm8xNFJfMmdLelpYbVh3cE5MbGREQ21QUTVCQ1ZNYWFtRFkzaG9ZTEtZOHQ4eF9SNy1lanJOQ1NmWmtLc3lyR3dJWjd0Wkd4cEVlQzBYN3RyNGYtOFpXd3VNVUdJcThvU18wTjU3eEdoOXpPa3RpbE1aSGcwTjRTSmQtSmxBdE5OQ1QzRUhhT2xLRi1fQ3J3NHF0b0VIdm9CNnlpb05pdw?oc=5",
    "modelo_id": null,
    "tipo": "Prueba"
   },
@@ -779,6 +795,24 @@
   }
  ],
  "internacional": [
+  {
+   "fecha": "2026-12-30",
+   "titulo": "BYD ATTO 3 EVO, primera prueba: un SUV eléctrico a la conquista del mercado",
+   "medio": "Motor1.com España",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5HbDhMTWRKZnFJQ09MY1NtRDc4SnVKbjRBeHptamhEWDRpU2E3N2s4T21Gazc5SHdKbV9lTDY5OVJpWXRHcHhGT1pxVlVFbFNLTVJ3a3hCZ0JLd21sejhKSHhoZ05kQUt6Vm84ampQSGNyV1VsNlE?oc=5",
+   "modelo_id": null,
+   "tipo": "Prueba",
+   "pais": "España"
+  },
+  {
+   "fecha": "2026-12-29",
+   "titulo": "Prueba del Mercedes Clase C eléctrico: 510 kilómetros de autonomía en invierno",
+   "medio": "electrive.com",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPTm9BTnN6S25TNzVwX1BTaHVOOENYejd6YWFmRnVxUXhaX3dDV3kzMzBkS25PSkJjb01LZGNqUlJxZlFiajUwQXo3dDVWbUtjUk5wMjd0ZnVWQ0ZHc0ZDMWhBcF9aWHdUcGhRV2VaMGhpMjJJM1BzRDB5YTNQM0MwNWJIX0ZnYlNPUlNxWXFOQVU0Z0FsWmYtckdPb1NWazJ2Z1ZEWldJU3IwX0VSbXJMQVVoeTBEZlEteGc?oc=5",
+   "modelo_id": null,
+   "tipo": "Autonomía real",
+   "pais": "España"
+  },
   {
    "fecha": "2026-12-28",
    "titulo": "Prueba BYD Dolphin Surf: casi 300 km de autonomía reales para el coche eléctrico que más sentido tiene en la ciudad (incluso puede cargarse en poco más de media hora)",

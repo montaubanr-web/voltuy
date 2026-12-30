@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29",
+ "actualizado": "2026-12-30",
  "fuente": "URSEA · Registro de Etiquetado Vehicular",
  "url": "https://ursea.gub.uy/URSEA-web/pages/etiquetadoVehicular/productosEtiquetadoVehicular.xhtml",
  "nota": "Rendimiento homologado según norma UNIT 1130 (ciclo de ensayo estandarizado).",
@@ -2700,83 +2700,6 @@
    "registro": "RV-E01156"
   },
   {
-   "marca": "CHEVROLET",
-   "modelo": "Blazer EV eAWD RS",
-   "tipo": "BEV",
-   "potencia_kw": 207.0,
-   "bateria_kwh": 88.0,
-   "rendimiento_km_kwh": 6.0,
-   "consumo_kwh_100km": 16.7,
-   "autonomia_km": 628.0,
-   "registro": "RV-E01240"
-  },
-  {
-   "marca": "CHEVROLET",
-   "modelo": "EQUINOX EV eAWD LT",
-   "tipo": "BEV",
-   "potencia_kw": 224.0,
-   "bateria_kwh": 85.0,
-   "rendimiento_km_kwh": 7.0,
-   "consumo_kwh_100km": 14.3,
-   "autonomia_km": 671.0,
-   "registro": "RV-E00990"
-  },
-  {
-   "marca": "CHEVROLET",
-   "modelo": "Blazer EV RWD RS",
-   "tipo": "BEV",
-   "potencia_kw": 272.0,
-   "bateria_kwh": 105.0,
-   "rendimiento_km_kwh": 7.0,
-   "consumo_kwh_100km": 14.3,
-   "autonomia_km": 789.0,
-   "registro": "RV-E00991"
-  },
-  {
-   "marca": "CHEVROLET",
-   "modelo": "EQUINOX EV eAWD",
-   "tipo": "BEV",
-   "potencia_kw": 224.0,
-   "bateria_kwh": 85.0,
-   "rendimiento_km_kwh": 7.0,
-   "consumo_kwh_100km": 14.3,
-   "autonomia_km": 671.0,
-   "registro": "RV-E00990"
-  },
-  {
-   "marca": "CHEVROLET",
-   "modelo": "EQUINOX EV eAWD RS",
-   "tipo": "BEV",
-   "potencia_kw": 224.0,
-   "bateria_kwh": 85.0,
-   "rendimiento_km_kwh": 7.0,
-   "consumo_kwh_100km": 14.3,
-   "autonomia_km": 671.0,
-   "registro": "RV-E00990"
-  },
-  {
-   "marca": "CHEVROLET",
-   "modelo": "SPARK EUV ACTIV",
-   "tipo": "BEV",
-   "potencia_kw": 75.0,
-   "bateria_kwh": 42.0,
-   "rendimiento_km_kwh": 8.0,
-   "consumo_kwh_100km": 12.5,
-   "autonomia_km": 360.0,
-   "registro": "RV-E00890"
-  },
-  {
-   "marca": "CHEVROLET",
-   "modelo": "CAPTIVA EV PREMIER",
-   "tipo": "BEV",
-   "potencia_kw": 150.0,
-   "bateria_kwh": 60.0,
-   "rendimiento_km_kwh": 6.0,
-   "consumo_kwh_100km": 16.7,
-   "autonomia_km": 415.0,
-   "registro": "RV-E00889"
-  },
-  {
    "marca": "KAIYI",
    "modelo": "E-QUTE 04 / 400",
    "tipo": "BEV",
@@ -3921,6 +3844,83 @@
    "registro": "RV-E01145"
   },
   {
+   "marca": "CHEVROLET",
+   "modelo": "Blazer EV eAWD RS",
+   "tipo": "BEV",
+   "potencia_kw": 207.0,
+   "bateria_kwh": 88.0,
+   "rendimiento_km_kwh": 6.0,
+   "consumo_kwh_100km": 16.7,
+   "autonomia_km": 628.0,
+   "registro": "RV-E01240"
+  },
+  {
+   "marca": "CHEVROLET",
+   "modelo": "EQUINOX EV eAWD LT",
+   "tipo": "BEV",
+   "potencia_kw": 224.0,
+   "bateria_kwh": 85.0,
+   "rendimiento_km_kwh": 7.0,
+   "consumo_kwh_100km": 14.3,
+   "autonomia_km": 671.0,
+   "registro": "RV-E00990"
+  },
+  {
+   "marca": "CHEVROLET",
+   "modelo": "Blazer EV RWD RS",
+   "tipo": "BEV",
+   "potencia_kw": 272.0,
+   "bateria_kwh": 105.0,
+   "rendimiento_km_kwh": 7.0,
+   "consumo_kwh_100km": 14.3,
+   "autonomia_km": 789.0,
+   "registro": "RV-E00991"
+  },
+  {
+   "marca": "CHEVROLET",
+   "modelo": "EQUINOX EV eAWD",
+   "tipo": "BEV",
+   "potencia_kw": 224.0,
+   "bateria_kwh": 85.0,
+   "rendimiento_km_kwh": 7.0,
+   "consumo_kwh_100km": 14.3,
+   "autonomia_km": 671.0,
+   "registro": "RV-E00990"
+  },
+  {
+   "marca": "CHEVROLET",
+   "modelo": "EQUINOX EV eAWD RS",
+   "tipo": "BEV",
+   "potencia_kw": 224.0,
+   "bateria_kwh": 85.0,
+   "rendimiento_km_kwh": 7.0,
+   "consumo_kwh_100km": 14.3,
+   "autonomia_km": 671.0,
+   "registro": "RV-E00990"
+  },
+  {
+   "marca": "CHEVROLET",
+   "modelo": "SPARK EUV ACTIV",
+   "tipo": "BEV",
+   "potencia_kw": 75.0,
+   "bateria_kwh": 42.0,
+   "rendimiento_km_kwh": 8.0,
+   "consumo_kwh_100km": 12.5,
+   "autonomia_km": 360.0,
+   "registro": "RV-E00890"
+  },
+  {
+   "marca": "CHEVROLET",
+   "modelo": "CAPTIVA EV PREMIER",
+   "tipo": "BEV",
+   "potencia_kw": 150.0,
+   "bateria_kwh": 60.0,
+   "rendimiento_km_kwh": 6.0,
+   "consumo_kwh_100km": 16.7,
+   "autonomia_km": 415.0,
+   "registro": "RV-E00889"
+  },
+  {
    "marca": "PEUGEOT",
    "modelo": "3008N GT 16EA8S HYB",
    "tipo": "PHEV",
@@ -4878,17 +4878,6 @@
    "registro": "RV-E01955"
   },
   {
-   "marca": "CHEVROLET",
-   "modelo": "Captiva PHEV Premier",
-   "tipo": "PHEV",
-   "potencia_kw": 101.0,
-   "bateria_kwh": 21.0,
-   "rendimiento_km_kwh": null,
-   "consumo_kwh_100km": null,
-   "autonomia_km": 109.0,
-   "registro": "RV-E00888"
-  },
-  {
    "marca": "KAIYI",
    "modelo": "X7 PHEV",
    "tipo": "PHEV",
@@ -4898,6 +4887,17 @@
    "consumo_kwh_100km": null,
    "autonomia_km": 105.0,
    "registro": "RV-E01444"
+  },
+  {
+   "marca": "LYNK & CO",
+   "modelo": "LINK & CO 900 ULTRA",
+   "tipo": "PHEV",
+   "potencia_kw": 235.0,
+   "bateria_kwh": 50.0,
+   "rendimiento_km_kwh": null,
+   "consumo_kwh_100km": null,
+   "autonomia_km": 170.0,
+   "registro": "RV-E02020"
   },
   {
    "marca": "LYNK & CO",
@@ -5283,6 +5283,17 @@
    "consumo_kwh_100km": null,
    "autonomia_km": 65.0,
    "registro": "RV-E01547"
+  },
+  {
+   "marca": "CHEVROLET",
+   "modelo": "Captiva PHEV Premier",
+   "tipo": "PHEV",
+   "potencia_kw": 101.0,
+   "bateria_kwh": 21.0,
+   "rendimiento_km_kwh": null,
+   "consumo_kwh_100km": null,
+   "autonomia_km": 109.0,
+   "registro": "RV-E00888"
   }
  ]
 }
