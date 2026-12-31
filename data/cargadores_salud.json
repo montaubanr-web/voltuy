@@ -1,18 +1,18 @@
 {
- "fecha": "2026-12-30",
+ "fecha": "2026-12-31",
  "estado_fuentes": {
   "UTE": "ok",
-  "Mapa interoperable de operadores": "ok",
+  "Mapa interoperable de operadores": "falló: HTTP Error 404: Not Found",
   "Open Charge Map": "ok",
   "OpenStreetMap": "ok"
  },
  "por_fuente": {
-  "UTE": 230,
+  "UTE": 232,
   "Mapa interoperable de operadores": 124,
   "Open Charge Map": 12
  },
  "por_operador": {
-  "UTE": 245,
+  "UTE": 247,
   "eOne": 36,
   "DMC Mobility": 23,
   "Eve Move": 23,
@@ -34,6 +34,7 @@
   "Plaza de Los Ninos"
  ],
  "problemas": [
+  "La fuente «Mapa interoperable de operadores» falló: HTTP Error 404: Not Found (se usaron sus datos del día anterior).",
   "Redes del mapa interoperable sin nombre asignado: 19, 28, 35 (completar agents/fuentes/redes_interop.json)."
  ],
  "historial": [
@@ -266,6 +267,11 @@
    "fecha": "2026-12-30",
    "total": 366,
    "puntos": 1037
+  },
+  {
+   "fecha": "2026-12-31",
+   "total": 368,
+   "puntos": 1043
   }
  ]
 }
