@@ -127,6 +127,7 @@ def pagina(ruta, titulo, descripcion, cuerpo, migas, jsonld=None):
 <p class="nota">Actualizado el {e(HOY)}. {NOMBRE} es un sitio independiente: los datos se actualizan todos los días desde fuentes públicas (importadores, URSEA, UTE, operadores de carga). Verificá precio y condiciones con el concesionario.</p>
 </main>
 <footer class="foot"><div class="wrap"><p class="muted small"><a href="/">{NOMBRE}</a> · Información independiente sobre movilidad eléctrica en Uruguay. · <a href="/privacidad/">Privacidad</a> · <a href="/terminos/">Términos de uso</a></p></div></footer>
+<!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{{"token": "a714eb748c204ef6928ce53a0494204a"}}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>
 """
