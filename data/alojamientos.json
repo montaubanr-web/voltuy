@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31",
+ "actualizado": "2027-01-01",
  "nota": "Lo arma agents/actualizar_alojamientos.py: cargadores públicos en hoteles y termas (UTE, Open Charge Map), alojamientos de OpenStreetMap con cargador propio o a menos de 300 m de uno, y altas enviadas por los propios alojamientos (verificadas).",
  "planes": [
   {
@@ -127,6 +127,22 @@
    "acceso": "Público, a pasos",
    "distancia_m": 210,
    "url": "https://www.hotelbahamas.com.uy/",
+   "fuente": "OpenStreetMap (ODbL)",
+   "origen": "osm",
+   "destacado": false
+  },
+  {
+   "id": "osm-n2321901541",
+   "nombre": "Hotel Lamas",
+   "tipo": "Hotel",
+   "localidad": "Santa Lucía",
+   "departamento": "Canelones",
+   "lat": -34.4598369,
+   "lon": -56.3851842,
+   "cargador": "UTE · hasta 60 kW",
+   "acceso": "Público, a pasos",
+   "distancia_m": 70,
+   "url": null,
    "fuente": "OpenStreetMap (ODbL)",
    "origen": "osm",
    "destacado": false
