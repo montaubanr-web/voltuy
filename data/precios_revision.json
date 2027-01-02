@@ -1,5 +1,5 @@
 {
- "fecha": "2027-01-01",
+ "fecha": "2027-01-02",
  "fuentes": {
   "importador": false,
   "mercadolibre": false,
@@ -9,36 +9,6 @@
  "alertas": [
   {
    "tipo": "diferencia_referencia",
-   "id": "bestune-xiaoma",
-   "modelo": "Bestune Xiaoma",
-   "actual": 11990,
-   "referencia": 11190,
-   "fuente": "https://mielectrico.uy/autos-electricos/bestune-xiaoma"
-  },
-  {
-   "tipo": "diferencia_referencia",
-   "id": "baw-mini-truck-pickup",
-   "modelo": "BAW Mini Truck Pickup",
-   "actual": 13990,
-   "referencia": 11467,
-   "fuente": "https://mielectrico.uy/autos-electricos/baw-mini-truck-pickup"
-  },
-  {
-   "tipo": "diferencia_referencia",
-   "id": "baw-mini-truck-box-furgon",
-   "modelo": "BAW Mini Truck Box (furgón)",
-   "actual": 14490,
-   "referencia": 11877,
-   "fuente": "https://mielectrico.uy/autos-electricos/baw-mini-truck-box-furgon"
-  },
-  {
-   "tipo": "posible_discontinuado",
-   "id": "wuling-macaron-youth",
-   "modelo": "Wuling Macaron",
-   "ultima_vez_visto": "2026-11-17"
-  },
-  {
-   "tipo": "diferencia_referencia",
    "id": "citroen-ami",
    "modelo": "Citroën Ami",
    "actual": 6990,
@@ -46,42 +16,12 @@
    "fuente": "https://mielectrico.uy/autos-electricos/citroen-ami"
   },
   {
-   "tipo": "posible_discontinuado",
-   "id": "wuling-mini-ev",
-   "modelo": "Wuling Mini EV",
-   "ultima_vez_visto": "2026-11-17"
-  },
-  {
    "tipo": "diferencia_referencia",
-   "id": "changan-lumin-35-kw",
-   "modelo": "Changan Lumin 35 kW",
-   "actual": 11990,
-   "referencia": 13990,
-   "fuente": "https://mielectrico.uy/autos-electricos/changan-lumin-35kw"
-  },
-  {
-   "tipo": "diferencia_referencia",
-   "id": "jmc-jmev-ev2-30-kw",
-   "modelo": "JMC JMEV EV2 30 kW",
-   "actual": 12990,
-   "referencia": 13990,
-   "fuente": "https://mielectrico.uy/autos-electricos/jmc-jmev-ev2-30-kw"
-  },
-  {
-   "tipo": "diferencia_referencia",
-   "id": "dongfeng-nammi-330",
-   "modelo": "Dongfeng Nammi 330",
-   "actual": 18990,
-   "referencia": 17990,
-   "fuente": "https://mielectrico.uy/autos-electricos/dongfeng-nammi-330"
-  },
-  {
-   "tipo": "diferencia_referencia",
-   "id": "chevrolet-spark-euv",
-   "modelo": "Chevrolet Spark EUV Activ",
-   "actual": 21990,
-   "referencia": 24990,
-   "fuente": "https://mielectrico.uy/autos-electricos/chevrolet-spark-euv"
+   "id": "bestune-nat",
+   "modelo": "Bestune Nat",
+   "actual": 23990,
+   "referencia": 25490,
+   "fuente": "https://mielectrico.uy/autos-electricos/bestune-nat-van"
   },
   {
    "tipo": "diferencia_referencia",
@@ -113,33 +53,19 @@
   },
   {
    "tipo": "diferencia_referencia",
-   "id": "foton-ewonder-box-furgon",
-   "modelo": "Foton eWonder Box (furgón)",
-   "actual": 31950,
-   "referencia": 26188,
-   "fuente": "https://mielectrico.uy/autos-electricos/foton-wonder-pickup-box"
-  },
-  {
-   "tipo": "posible_discontinuado",
-   "id": "mg-mgs5-comfort",
-   "modelo": "MG MGS5",
-   "ultima_vez_visto": "2026-11-18"
-  },
-  {
-   "tipo": "diferencia_referencia",
-   "id": "byd-yuan-pro-gs",
-   "modelo": "BYD Yuan Pro GS",
-   "actual": 25990,
-   "referencia": 27990,
-   "fuente": "https://mielectrico.uy/autos-electricos/byd-yuan-pro-gs-2026"
-  },
-  {
-   "tipo": "diferencia_referencia",
    "id": "mg4",
    "modelo": "MG MG4 Standard",
    "actual": 24900,
    "referencia": 29900,
    "fuente": "https://mielectrico.uy/autos-electricos/mg-4-standard"
+  },
+  {
+   "tipo": "diferencia_referencia",
+   "id": "byd-yuan-pro-gsx",
+   "modelo": "BYD Yuan Pro GSX",
+   "actual": 29990,
+   "referencia": 27990,
+   "fuente": "https://mielectrico.uy/autos-electricos/byd-yuan-pro-gsx-2026"
   },
   {
    "tipo": "posible_discontinuado",
@@ -148,24 +74,10 @@
    "ultima_vez_visto": "2026-11-17"
   },
   {
-   "tipo": "diferencia_referencia",
-   "id": "gonow-sy00",
-   "modelo": "Gonow SY00",
-   "actual": 35500,
-   "referencia": 30990,
-   "fuente": "https://mielectrico.uy/autos-electricos/gonow-sy00"
-  },
-  {
    "tipo": "posible_discontinuado",
    "id": "mg-zs-ev-comfort",
    "modelo": "MG ZS EV",
    "ultima_vez_visto": "2026-11-17"
-  },
-  {
-   "tipo": "posible_discontinuado",
-   "id": "omoda-e5-luxury-430",
-   "modelo": "Omoda E5",
-   "ultima_vez_visto": "2026-11-18"
   },
   {
    "tipo": "posible_discontinuado",
@@ -182,20 +94,6 @@
    "fuente": "https://mielectrico.uy/autos-electricos/chevrolet-captiva-ev-2026"
   },
   {
-   "tipo": "posible_discontinuado",
-   "id": "mg-mgs5-luxury-long-range",
-   "modelo": "MG MGS5",
-   "ultima_vez_visto": "2026-11-18"
-  },
-  {
-   "tipo": "diferencia_referencia",
-   "id": "bestune-joy-03-premium",
-   "modelo": "Bestune Joy 03 Premium",
-   "actual": 25900,
-   "referencia": 34900,
-   "fuente": "https://mielectrico.uy/autos-electricos/bestune-joy-03-premium"
-  },
-  {
    "tipo": "diferencia_referencia",
    "id": "farizon-v6e",
    "modelo": "Farizon V6E",
@@ -210,14 +108,6 @@
    "actual": 33990,
    "referencia": 36990,
    "fuente": "https://mielectrico.uy/autos-electricos/leapmotor-c10-reev"
-  },
-  {
-   "tipo": "diferencia_referencia",
-   "id": "maxus-edeliver-3-swb",
-   "modelo": "Maxus eDeliver 3 SWB",
-   "actual": 45567,
-   "referencia": 36990,
-   "fuente": "https://mielectrico.uy/autos-electricos/maxus-edeliver-3-swb"
   },
   {
    "tipo": "diferencia_referencia",
@@ -252,66 +142,10 @@
    "fuente": "https://mielectrico.uy/autos-electricos/leapmotor-c10-160kw-at"
   },
   {
-   "tipo": "diferencia_referencia",
-   "id": "maxus-edeliver-3-chasis",
-   "modelo": "Maxus eDeliver 3 Chasis",
-   "actual": 50000,
-   "referencia": 38990,
-   "fuente": "https://mielectrico.uy/autos-electricos/maxus-edeliver-3-chassis"
-  },
-  {
    "tipo": "posible_discontinuado",
    "id": "byd-song-plus-dmi",
    "modelo": "BYD Song Plus DM-i",
    "ultima_vez_visto": "2026-11-17"
-  },
-  {
-   "tipo": "diferencia_referencia",
-   "id": "deepal-s05-bev",
-   "modelo": "Deepal S05 BEV",
-   "actual": 34990,
-   "referencia": 39990,
-   "fuente": "https://mielectrico.uy/autos-electricos/deepal-so5-bev"
-  },
-  {
-   "tipo": "diferencia_referencia",
-   "id": "lynk-co-02-pro",
-   "modelo": "Lynk & Co 02 Pro",
-   "actual": 33990,
-   "referencia": 39990,
-   "fuente": "https://mielectrico.uy/autos-electricos/lynk-co-02-pro"
-  },
-  {
-   "tipo": "diferencia_referencia",
-   "id": "smart-1-pure",
-   "modelo": "Smart #1 Pure",
-   "actual": 34990,
-   "referencia": 39990,
-   "fuente": "https://mielectrico.uy/autos-electricos/smart-1-pure"
-  },
-  {
-   "tipo": "diferencia_referencia",
-   "id": "jeep-avenger",
-   "modelo": "Jeep Avenger",
-   "actual": 37990,
-   "referencia": 41990,
-   "fuente": "https://mielectrico.uy/autos-electricos/jeep-avenger"
-  },
-  {
-   "tipo": "diferencia_referencia",
-   "id": "citroen-e-berlingo",
-   "modelo": "Citroën ë-Berlingo",
-   "actual": 39990,
-   "referencia": 43990,
-   "fuente": "https://mielectrico.uy/autos-electricos/citroen-eberlingo"
-  },
-  {
-   "tipo": "diferencia_referencia",
-   "id": "kia-ev3-light",
-   "modelo": "Kia EV3 Light",
-   "actual": 39990,
-   "referencia": 44900,
-   "fuente": "https://mielectrico.uy/autos-electricos/kia-ev3-light"
   },
   {
    "tipo": "diferencia_referencia",
@@ -329,49 +163,27 @@
   },
   {
    "tipo": "diferencia_referencia",
-   "id": "smart-3-pro",
-   "modelo": "Smart #3 Pro",
-   "actual": 39990,
-   "referencia": 46990,
-   "fuente": "https://mielectrico.uy/autos-electricos/smart-3-pro"
+   "id": "deepal-s07-bev",
+   "modelo": "Deepal S07 BEV",
+   "actual": 47990,
+   "referencia": 42990,
+   "fuente": "https://mielectrico.uy/autos-electricos/deepal-s7-bev"
   },
   {
    "tipo": "diferencia_referencia",
-   "id": "kia-ev3",
-   "modelo": "Kia EV3 Light+ Long Range",
-   "actual": 45990,
-   "referencia": 49990,
-   "fuente": "https://mielectrico.uy/autos-electricos/kia-ev3-light-plus"
+   "id": "maxus-edeliver-9-l2h2",
+   "modelo": "Maxus eDeliver 9 L2H2",
+   "actual": 52490,
+   "referencia": 68307,
+   "fuente": "https://mielectrico.uy/autos-electricos/maxus-edeliver-9-l2h2"
   },
   {
    "tipo": "diferencia_referencia",
-   "id": "gac-hyptec-ht",
-   "modelo": "GAC Hyptec HT",
-   "actual": 36990,
-   "referencia": 49990,
-   "fuente": "https://mielectrico.uy/autos-electricos/gac-motor-hyptec"
-  },
-  {
-   "tipo": "posible_discontinuado",
-   "id": "toyota-bz4x-limited-2wd",
-   "modelo": "Toyota bZ4X",
-   "ultima_vez_visto": "2026-11-18"
-  },
-  {
-   "tipo": "diferencia_referencia",
-   "id": "smart-1-pro-plus",
-   "modelo": "Smart #1 Pro+",
-   "actual": 41990,
-   "referencia": 52990,
-   "fuente": "https://mielectrico.uy/autos-electricos/smart-1-pro-plus"
-  },
-  {
-   "tipo": "diferencia_referencia",
-   "id": "smart-3-pro-plus",
-   "modelo": "Smart #3 Pro+",
-   "actual": 46990,
-   "referencia": 54990,
-   "fuente": "https://mielectrico.uy/autos-electricos/smart-3-pro-plus"
+   "id": "xpeng-g6",
+   "modelo": "Xpeng G6 Performance 4x4",
+   "actual": 54990,
+   "referencia": 43990,
+   "fuente": "https://mielectrico.uy/autos-electricos/xpeng-g6-air-rwd-2026"
   },
   {
    "tipo": "posible_discontinuado",
@@ -381,51 +193,35 @@
   },
   {
    "tipo": "diferencia_referencia",
-   "id": "maxus-edeliver-9-l3h2",
-   "modelo": "Maxus eDeliver 9 L3H2",
-   "actual": 76847,
-   "referencia": 58990,
-   "fuente": "https://mielectrico.uy/autos-electricos/maxus-edeliver-9-l3h2"
+   "id": "maxus-eterron-9",
+   "modelo": "Maxus eTerron 9",
+   "actual": 78067,
+   "referencia": 62207,
+   "fuente": "https://mielectrico.uy/autos-electricos/maxus-eterron-9-elite"
   },
   {
    "tipo": "diferencia_referencia",
-   "id": "mini-aceman-jcw-e",
-   "modelo": "Mini Aceman JCW E",
-   "actual": 54990,
+   "id": "bmw-ix2-xdrive30",
+   "modelo": "BMW iX2 xDrive30",
+   "actual": 78990,
    "referencia": 59990,
-   "fuente": "https://mielectrico.uy/autos-electricos/mini-jcw-aceman-e"
+   "fuente": "https://mielectrico.uy/autos-electricos/bmw-ix2-edrive20-m-sport"
   },
   {
    "tipo": "diferencia_referencia",
-   "id": "volvo-ec40-p6-single-motor-rwd",
-   "modelo": "Volvo EC40 P6 Single Motor RWD",
-   "actual": 64900,
+   "id": "audi-q6-e-tron-performance",
+   "modelo": "Audi Q6 e-tron Performance",
+   "actual": 96000,
    "referencia": 69900,
-   "fuente": "https://mielectrico.uy/autos-electricos/volvo-ec40-recharge-0-0-p6-awd"
+   "fuente": "https://mielectrico.uy/autos-electricos/audi-q6-e-tron-advanced-83-kwh"
   },
   {
    "tipo": "diferencia_referencia",
-   "id": "volvo-ex40-p8-twin-motor-awd",
-   "modelo": "Volvo EX40 P8 Twin Motor AWD",
-   "actual": 69900,
-   "referencia": 74900,
-   "fuente": "https://mielectrico.uy/autos-electricos/volvo-ex40-recharge-0-0-p8-awd"
-  },
-  {
-   "tipo": "diferencia_referencia",
-   "id": "mercedes-benz-esprinter-314",
-   "modelo": "Mercedes-Benz eSprinter 314",
-   "actual": 95038,
-   "referencia": 77900,
-   "fuente": "https://mielectrico.uy/autos-electricos/mercedes-benz-esprinter-314"
-  },
-  {
-   "tipo": "diferencia_referencia",
-   "id": "mercedes-benz-eqe-350-plus",
-   "modelo": "Mercedes-Benz EQE 350+",
-   "actual": 129990,
-   "referencia": 139990,
-   "fuente": "https://mielectrico.uy/autos-electricos/mercedes-benz-eqe-350-plus"
+   "id": "audi-q6-e-tron-quattro-s-line",
+   "modelo": "Audi Q6 e-tron Quattro S Line",
+   "actual": 112000,
+   "referencia": 94900,
+   "fuente": "https://mielectrico.uy/autos-electricos/audi-q6-e-tron-quattro-100-kwh"
   },
   {
    "tipo": "diferencia_referencia",
@@ -449,6 +245,118 @@
    "tipo": "solo_en_referencia",
    "fuente": "mielectrico",
    "nombre": "mielectrico.uy",
+   "url": "https://mielectrico.uy/autos-electricos/avantier-ex-full",
+   "titulo": "Avantier EX Full",
+   "precio": 9990
+  },
+  {
+   "tipo": "solo_en_referencia",
+   "fuente": "mielectrico",
+   "nombre": "mielectrico.uy",
+   "url": "https://mielectrico.uy/autos-electricos/avantier-ex-extra-full",
+   "titulo": "Avantier EX Extra Full",
+   "precio": 10990
+  },
+  {
+   "tipo": "solo_en_referencia",
+   "fuente": "mielectrico",
+   "nombre": "mielectrico.uy",
+   "url": "https://mielectrico.uy/autos-electricos/audi-q6-e-tron-sportback-s",
+   "titulo": "Audi Q6 E-Tron Sportback S",
+   "precio": 118000
+  },
+  {
+   "tipo": "solo_en_referencia",
+   "fuente": "mielectrico",
+   "nombre": "mielectrico.uy",
+   "url": "https://mielectrico.uy/autos-electricos/avantier-ex-extra-full",
+   "titulo": "Avantier EX Extra Full",
+   "precio": 10990
+  },
+  {
+   "tipo": "solo_en_referencia",
+   "fuente": "mielectrico",
+   "nombre": "mielectrico.uy",
+   "url": "https://mielectrico.uy/autos-electricos/avantier-ex-full",
+   "titulo": "Avantier EX Full",
+   "precio": 9990
+  },
+  {
+   "tipo": "solo_en_referencia",
+   "fuente": "mielectrico",
+   "nombre": "mielectrico.uy",
+   "url": "https://mielectrico.uy/autos-electricos/avatr-11-long-range-rwd",
+   "titulo": "Avatr 11 Long Range RWD",
+   "precio": 69990
+  },
+  {
+   "tipo": "solo_en_referencia",
+   "fuente": "mielectrico",
+   "nombre": "mielectrico.uy",
+   "url": "https://mielectrico.uy/autos-electricos/avatr-11-ultra-long-range-awd-4-plazas",
+   "titulo": "Avatr 11 Ultra Long Range AWD (4 plazas)",
+   "precio": 79990
+  },
+  {
+   "tipo": "solo_en_referencia",
+   "fuente": "mielectrico",
+   "nombre": "mielectrico.uy",
+   "url": "https://mielectrico.uy/autos-electricos/avatr-11-ultra-long-range-awd-5-plazas",
+   "titulo": "Avatr 11 Ultra Long Range AWD (5 plazas)",
+   "precio": 78990
+  },
+  {
+   "tipo": "solo_en_referencia",
+   "fuente": "mielectrico",
+   "nombre": "mielectrico.uy",
+   "url": "https://mielectrico.uy/autos-electricos/baic-eu5-2026",
+   "titulo": "BAIC EU5",
+   "precio": 26990
+  },
+  {
+   "tipo": "solo_en_referencia",
+   "fuente": "mielectrico",
+   "nombre": "mielectrico.uy",
+   "url": "https://mielectrico.uy/autos-electricos/baw-mini-truck-long-range-pickup",
+   "titulo": "BAW Mini Truck Long Range (Pickup)",
+   "precio": 14990
+  },
+  {
+   "tipo": "solo_en_referencia",
+   "fuente": "mielectrico",
+   "nombre": "mielectrico.uy",
+   "url": "https://mielectrico.uy/autos-electricos/baw-mpv-ev-furgon",
+   "titulo": "BAW MPV EV Furgón",
+   "precio": 25990
+  },
+  {
+   "tipo": "solo_en_referencia",
+   "fuente": "mielectrico",
+   "nombre": "mielectrico.uy",
+   "url": "https://mielectrico.uy/autos-electricos/baw-t30-truck",
+   "titulo": "BAW T30 Truck",
+   "precio": 29900
+  },
+  {
+   "tipo": "solo_en_referencia",
+   "fuente": "mielectrico",
+   "nombre": "mielectrico.uy",
+   "url": "https://mielectrico.uy/autos-electricos/baw-t30-van-furgon",
+   "titulo": "BAW T30 Van (Furgón)",
+   "precio": 31900
+  },
+  {
+   "tipo": "solo_en_referencia",
+   "fuente": "mielectrico",
+   "nombre": "mielectrico.uy",
+   "url": "https://mielectrico.uy/autos-electricos/baw-v70",
+   "titulo": "BAW V70",
+   "precio": 29900
+  },
+  {
+   "tipo": "solo_en_referencia",
+   "fuente": "mielectrico",
+   "nombre": "mielectrico.uy",
    "url": "https://mielectrico.uy/autos-electricos/bmw-i7-m70-xdrive",
    "titulo": "BMW i7 M70 xDrive",
    "precio": 245990
@@ -457,9 +365,105 @@
    "tipo": "solo_en_referencia",
    "fuente": "mielectrico",
    "nombre": "mielectrico.uy",
+   "url": "https://mielectrico.uy/autos-electricos/bmw-ix2-edrive20-m-sport-plus",
+   "titulo": "BMW iX2 eDrive20 M Sport Plus",
+   "precio": 69990
+  },
+  {
+   "tipo": "solo_en_referencia",
+   "fuente": "mielectrico",
+   "nombre": "mielectrico.uy",
+   "url": "https://mielectrico.uy/autos-electricos/bmw-ix3-40-sdrive-design",
+   "titulo": "BMW iX3 40 sDrive Design",
+   "precio": 75990
+  },
+  {
+   "tipo": "solo_en_referencia",
+   "fuente": "mielectrico",
+   "nombre": "mielectrico.uy",
+   "url": "https://mielectrico.uy/autos-electricos/bmw-ix3-40-sdrive-design-plus",
+   "titulo": "BMW iX3 40 sDrive Design Plus",
+   "precio": 79990
+  },
+  {
+   "tipo": "solo_en_referencia",
+   "fuente": "mielectrico",
+   "nombre": "mielectrico.uy",
+   "url": "https://mielectrico.uy/autos-electricos/bmw-ix3-40-sdrive-luxury",
+   "titulo": "BMW iX3 40 sDrive Luxury",
+   "precio": 87990
+  },
+  {
+   "tipo": "solo_en_referencia",
+   "fuente": "mielectrico",
+   "nombre": "mielectrico.uy",
+   "url": "https://mielectrico.uy/autos-electricos/bmw-ix3-40-sdrive-m-sport",
+   "titulo": "BMW iX3 40 sDrive M Sport",
+   "precio": 94990
+  },
+  {
+   "tipo": "solo_en_referencia",
+   "fuente": "mielectrico",
+   "nombre": "mielectrico.uy",
+   "url": "https://mielectrico.uy/autos-electricos/bmw-ix3-40-sdrive-m-sport-pro",
+   "titulo": "BMW iX3 40 sDrive M Sport Pro",
+   "precio": 99990
+  },
+  {
+   "tipo": "solo_en_referencia",
+   "fuente": "mielectrico",
+   "nombre": "mielectrico.uy",
+   "url": "https://mielectrico.uy/autos-electricos/bmw-ix3-40-sdrive-urban",
+   "titulo": "BMW iX3 40 sDrive Urban",
+   "precio": 69990
+  },
+  {
+   "tipo": "solo_en_referencia",
+   "fuente": "mielectrico",
+   "nombre": "mielectrico.uy",
+   "url": "https://mielectrico.uy/autos-electricos/bmw-ix3-50-xdrive-luxury",
+   "titulo": "BMW iX3 50 xDrive Luxury",
+   "precio": 105990
+  },
+  {
+   "tipo": "solo_en_referencia",
+   "fuente": "mielectrico",
+   "nombre": "mielectrico.uy",
+   "url": "https://mielectrico.uy/autos-electricos/bmw-ix3-50-xdrive-m-sport",
+   "titulo": "BMW iX3 50 xDrive M Sport",
+   "precio": 111990
+  },
+  {
+   "tipo": "solo_en_referencia",
+   "fuente": "mielectrico",
+   "nombre": "mielectrico.uy",
+   "url": "https://mielectrico.uy/autos-electricos/bmw-ix3-50-xdrive-m-sport-pro",
+   "titulo": "BMW iX3 50 xDrive M Sport Pro",
+   "precio": 116990
+  },
+  {
+   "tipo": "solo_en_referencia",
+   "fuente": "mielectrico",
+   "nombre": "mielectrico.uy",
    "url": "https://mielectrico.uy/autos-electricos/byd-new-e2-x-2026",
    "titulo": "BYD New E2 X",
    "precio": 25990
+  },
+  {
+   "tipo": "solo_en_referencia",
+   "fuente": "mielectrico",
+   "nombre": "mielectrico.uy",
+   "url": "https://mielectrico.uy/autos-electricos/byd-yuan-plus-gl-2026",
+   "titulo": "BYD Yuan Plus GL",
+   "precio": 30990
+  },
+  {
+   "tipo": "solo_en_referencia",
+   "fuente": "mielectrico",
+   "nombre": "mielectrico.uy",
+   "url": "https://mielectrico.uy/autos-electricos/byd-yuan-pro-max-2027",
+   "titulo": "BYD Yuan Pro Max",
+   "precio": 29990
   },
   {
    "tipo": "solo_en_referencia",
@@ -481,9 +485,73 @@
    "tipo": "solo_en_referencia",
    "fuente": "mielectrico",
    "nombre": "mielectrico.uy",
+   "url": "https://mielectrico.uy/autos-electricos/forthing-friday-luxury",
+   "titulo": "Forthing Friday Luxury",
+   "precio": 27990
+  },
+  {
+   "tipo": "solo_en_referencia",
+   "fuente": "mielectrico",
+   "nombre": "mielectrico.uy",
+   "url": "https://mielectrico.uy/autos-electricos/forthing-friday-my2027-2027",
+   "titulo": "Forthing Friday MY2027",
+   "precio": 27990
+  },
+  {
+   "tipo": "solo_en_referencia",
+   "fuente": "mielectrico",
+   "nombre": "mielectrico.uy",
+   "url": "https://mielectrico.uy/autos-electricos/forthing-s7-exclusive",
+   "titulo": "Forthing S7 Exclusive",
+   "precio": 38990
+  },
+  {
+   "tipo": "solo_en_referencia",
+   "fuente": "mielectrico",
+   "nombre": "mielectrico.uy",
+   "url": "https://mielectrico.uy/autos-electricos/forthing-s7-luxury",
+   "titulo": "Forthing S7 Luxury",
+   "precio": 34990
+  },
+  {
+   "tipo": "solo_en_referencia",
+   "fuente": "mielectrico",
+   "nombre": "mielectrico.uy",
+   "url": "https://mielectrico.uy/autos-electricos/foton-e-view-connect-7-m3",
+   "titulo": "Foton E-view Connect 7 m3",
+   "precio": 33950
+  },
+  {
+   "tipo": "solo_en_referencia",
+   "fuente": "mielectrico",
+   "nombre": "mielectrico.uy",
+   "url": "https://mielectrico.uy/autos-electricos/foton-e-view-connect-8-m3",
+   "titulo": "Foton E-view Connect 8 m3",
+   "precio": 35450
+  },
+  {
+   "tipo": "solo_en_referencia",
+   "fuente": "mielectrico",
+   "nombre": "mielectrico.uy",
    "url": "https://mielectrico.uy/autos-electricos/foton-wonder-pickup",
    "titulo": "Foton Wonder Pickup",
-   "precio": 24549
+   "precio": 29950
+  },
+  {
+   "tipo": "solo_en_referencia",
+   "fuente": "mielectrico",
+   "nombre": "mielectrico.uy",
+   "url": "https://mielectrico.uy/autos-electricos/geely-ex5-urban",
+   "titulo": "Geely EX5 Urban",
+   "precio": 27990
+  },
+  {
+   "tipo": "solo_en_referencia",
+   "fuente": "mielectrico",
+   "nombre": "mielectrico.uy",
+   "url": "https://mielectrico.uy/autos-electricos/gonow-dm20",
+   "titulo": "Gonow DM20",
+   "precio": 35990
   },
   {
    "tipo": "solo_en_referencia",
@@ -513,9 +581,49 @@
    "tipo": "solo_en_referencia",
    "fuente": "mielectrico",
    "nombre": "mielectrico.uy",
+   "url": "https://mielectrico.uy/autos-electricos/hudson-ebuddy-box",
+   "titulo": "Hudson eBuddy Box",
+   "precio": 14490
+  },
+  {
+   "tipo": "solo_en_referencia",
+   "fuente": "mielectrico",
+   "nombre": "mielectrico.uy",
+   "url": "https://mielectrico.uy/autos-electricos/hudson-ebuddy-pick-up",
+   "titulo": "Hudson eBuddy Pick-Up",
+   "precio": 13990
+  },
+  {
+   "tipo": "solo_en_referencia",
+   "fuente": "mielectrico",
+   "nombre": "mielectrico.uy",
    "url": "https://mielectrico.uy/autos-electricos/hyundai-elexio-limited-fwd",
    "titulo": "Hyundai Elexio Limited FWD",
    "precio": 36990
+  },
+  {
+   "tipo": "solo_en_referencia",
+   "fuente": "mielectrico",
+   "nombre": "mielectrico.uy",
+   "url": "https://mielectrico.uy/autos-electricos/hyundai-ioniq-9-calligraphy-awd-6-plazas",
+   "titulo": "Hyundai Ioniq 9 Calligraphy AWD (6 plazas)",
+   "precio": 94990
+  },
+  {
+   "tipo": "solo_en_referencia",
+   "fuente": "mielectrico",
+   "nombre": "mielectrico.uy",
+   "url": "https://mielectrico.uy/autos-electricos/hyundai-ioniq-9-calligraphy-awd-7-plazas",
+   "titulo": "Hyundai Ioniq 9 Calligraphy AWD (7 plazas)",
+   "precio": 89990
+  },
+  {
+   "tipo": "solo_en_referencia",
+   "fuente": "mielectrico",
+   "nombre": "mielectrico.uy",
+   "url": "https://mielectrico.uy/autos-electricos/hyundai-ioniq-9-ultimate-rwd",
+   "titulo": "Hyundai Ioniq 9 Ultimate RWD",
+   "precio": 79990
   },
   {
    "tipo": "solo_en_referencia",
@@ -593,6 +701,30 @@
    "tipo": "solo_en_referencia",
    "fuente": "mielectrico",
    "nombre": "mielectrico.uy",
+   "url": "https://mielectrico.uy/autos-electricos/kaiyi-e-qute-04-28-kwh",
+   "titulo": "Kaiyi e-Qute 04 (28 kWh)",
+   "precio": 15900
+  },
+  {
+   "tipo": "solo_en_referencia",
+   "fuente": "mielectrico",
+   "nombre": "mielectrico.uy",
+   "url": "https://mielectrico.uy/autos-electricos/kaiyi-e-qute-04-40-kwh",
+   "titulo": "Kaiyi e-Qute 04 (40 kWh)",
+   "precio": 16900
+  },
+  {
+   "tipo": "solo_en_referencia",
+   "fuente": "mielectrico",
+   "nombre": "mielectrico.uy",
+   "url": "https://mielectrico.uy/autos-electricos/karry-kq53-furgon-ev",
+   "titulo": "Karry KQ53 Furgón EV",
+   "precio": 27990
+  },
+  {
+   "tipo": "solo_en_referencia",
+   "fuente": "mielectrico",
+   "nombre": "mielectrico.uy",
    "url": "https://mielectrico.uy/autos-electricos/kgm-musso-ev-high-2wd",
    "titulo": "KGM Musso EV High 2WD",
    "precio": 52950
@@ -617,6 +749,22 @@
    "tipo": "solo_en_referencia",
    "fuente": "mielectrico",
    "nombre": "mielectrico.uy",
+   "url": "https://mielectrico.uy/autos-electricos/kgm-torres-evx-2wd",
+   "titulo": "KGM Torres EVX 2WD",
+   "precio": 54950
+  },
+  {
+   "tipo": "solo_en_referencia",
+   "fuente": "mielectrico",
+   "nombre": "mielectrico.uy",
+   "url": "https://mielectrico.uy/autos-electricos/maxus-edeliver-9-chasis-cabina",
+   "titulo": "Maxus eDeliver 9 Chasis Cabina",
+   "precio": 73187
+  },
+  {
+   "tipo": "solo_en_referencia",
+   "fuente": "mielectrico",
+   "nombre": "mielectrico.uy",
    "url": "https://mielectrico.uy/autos-electricos/mcrown-mini-ev4",
    "titulo": "MCrown Mini EV4",
    "precio": 13490
@@ -625,9 +773,113 @@
    "tipo": "solo_en_referencia",
    "fuente": "mielectrico",
    "nombre": "mielectrico.uy",
+   "url": "https://mielectrico.uy/autos-electricos/mercedes-benz-cla-250-plus-eq-amg-line",
+   "titulo": "Mercedes-Benz CLA 250+ EQ AMG Line",
+   "precio": 84990
+  },
+  {
+   "tipo": "solo_en_referencia",
+   "fuente": "mielectrico",
+   "nombre": "mielectrico.uy",
+   "url": "https://mielectrico.uy/autos-electricos/mercedes-benz-eqa-250-plus",
+   "titulo": "Mercedes-Benz EQA 250+",
+   "precio": 62990
+  },
+  {
+   "tipo": "solo_en_referencia",
+   "fuente": "mielectrico",
+   "nombre": "mielectrico.uy",
+   "url": "https://mielectrico.uy/autos-electricos/mercedes-benz-glb-250-plus-eq",
+   "titulo": "Mercedes-Benz GLB 250+ EQ",
+   "precio": 89990
+  },
+  {
+   "tipo": "solo_en_referencia",
+   "fuente": "mielectrico",
+   "nombre": "mielectrico.uy",
+   "url": "https://mielectrico.uy/autos-electricos/mg-4-urban-comfort",
+   "titulo": "MG 4 Urban Comfort",
+   "precio": 21490
+  },
+  {
+   "tipo": "solo_en_referencia",
+   "fuente": "mielectrico",
+   "nombre": "mielectrico.uy",
+   "url": "https://mielectrico.uy/autos-electricos/mg-4-urban-deluxe",
+   "titulo": "MG 4 Urban Deluxe",
+   "precio": 23990
+  },
+  {
+   "tipo": "solo_en_referencia",
+   "fuente": "mielectrico",
+   "nombre": "mielectrico.uy",
+   "url": "https://mielectrico.uy/autos-electricos/mg-s5-ev-luxury",
+   "titulo": "MG S5 EV Luxury",
+   "precio": 29990
+  },
+  {
+   "tipo": "solo_en_referencia",
+   "fuente": "mielectrico",
+   "nombre": "mielectrico.uy",
+   "url": "https://mielectrico.uy/autos-electricos/microlino-long-range",
+   "titulo": "Microlino Long Range",
+   "precio": 33990
+  },
+  {
+   "tipo": "solo_en_referencia",
+   "fuente": "mielectrico",
+   "nombre": "mielectrico.uy",
+   "url": "https://mielectrico.uy/autos-electricos/microlino-medium-range-2026",
+   "titulo": "Microlino Medium Range",
+   "precio": 31990
+  },
+  {
+   "tipo": "solo_en_referencia",
+   "fuente": "mielectrico",
+   "nombre": "mielectrico.uy",
+   "url": "https://mielectrico.uy/autos-electricos/microlino-spiaggina",
+   "titulo": "Microlino Spiaggina",
+   "precio": 35990
+  },
+  {
+   "tipo": "solo_en_referencia",
+   "fuente": "mielectrico",
+   "nombre": "mielectrico.uy",
+   "url": "https://mielectrico.uy/autos-electricos/mini-countryman-e-classic-plus",
+   "titulo": "MINI Countryman E Classic Plus",
+   "precio": 61990
+  },
+  {
+   "tipo": "solo_en_referencia",
+   "fuente": "mielectrico",
+   "nombre": "mielectrico.uy",
    "url": "https://mielectrico.uy/autos-electricos/mini-jcw-e",
    "titulo": "MINI JCW E",
    "precio": 57990
+  },
+  {
+   "tipo": "solo_en_referencia",
+   "fuente": "mielectrico",
+   "nombre": "mielectrico.uy",
+   "url": "https://mielectrico.uy/autos-electricos/nevo-q05-comfort",
+   "titulo": "Nevo Q05 Comfort",
+   "precio": 22990
+  },
+  {
+   "tipo": "solo_en_referencia",
+   "fuente": "mielectrico",
+   "nombre": "mielectrico.uy",
+   "url": "https://mielectrico.uy/autos-electricos/nevo-q05-elite",
+   "titulo": "Nevo Q05 Elite",
+   "precio": 28990
+  },
+  {
+   "tipo": "solo_en_referencia",
+   "fuente": "mielectrico",
+   "nombre": "mielectrico.uy",
+   "url": "https://mielectrico.uy/autos-electricos/nevo-q05-luxury",
+   "titulo": "Nevo Q05 Luxury",
+   "precio": 26990
   },
   {
    "tipo": "solo_en_referencia",
@@ -649,9 +901,73 @@
    "tipo": "solo_en_referencia",
    "fuente": "mielectrico",
    "nombre": "mielectrico.uy",
+   "url": "https://mielectrico.uy/autos-electricos/peugeot-e-3008-gt-awd",
+   "titulo": "Peugeot e-3008 GT AWD",
+   "precio": 59990
+  },
+  {
+   "tipo": "solo_en_referencia",
+   "fuente": "mielectrico",
+   "nombre": "mielectrico.uy",
+   "url": "https://mielectrico.uy/autos-electricos/peugeot-e-expert-l3h1",
+   "titulo": "Peugeot e-Expert L3H1",
+   "precio": 47990
+  },
+  {
+   "tipo": "solo_en_referencia",
+   "fuente": "mielectrico",
+   "nombre": "mielectrico.uy",
+   "url": "https://mielectrico.uy/autos-electricos/renault-kangoo-e-tech-ev45-l2h1",
+   "titulo": "Renault Kangoo E-Tech EV45 L2H1",
+   "precio": 44900
+  },
+  {
+   "tipo": "solo_en_referencia",
+   "fuente": "mielectrico",
+   "nombre": "mielectrico.uy",
+   "url": "https://mielectrico.uy/autos-electricos/riddara-horizon-pro-4wd",
+   "titulo": "Riddara Horizon Pro 4WD",
+   "precio": 47990
+  },
+  {
+   "tipo": "solo_en_referencia",
+   "fuente": "mielectrico",
+   "nombre": "mielectrico.uy",
+   "url": "https://mielectrico.uy/autos-electricos/riddara-horizon-ultra-4wd",
+   "titulo": "Riddara Horizon Ultra 4WD",
+   "precio": 52990
+  },
+  {
+   "tipo": "solo_en_referencia",
+   "fuente": "mielectrico",
+   "nombre": "mielectrico.uy",
    "url": "https://mielectrico.uy/autos-electricos/riddara-rd6-eco-55-rwd",
    "titulo": "Riddara RD6 Eco 55 RWD",
    "precio": 29990
+  },
+  {
+   "tipo": "solo_en_referencia",
+   "fuente": "mielectrico",
+   "nombre": "mielectrico.uy",
+   "url": "https://mielectrico.uy/autos-electricos/riddara-rd6-luxury-2wd",
+   "titulo": "Riddara RD6 Luxury 2WD",
+   "precio": 49990
+  },
+  {
+   "tipo": "solo_en_referencia",
+   "fuente": "mielectrico",
+   "nombre": "mielectrico.uy",
+   "url": "https://mielectrico.uy/autos-electricos/smart-5-brabus",
+   "titulo": "Smart #5 Brabus",
+   "precio": 69990
+  },
+  {
+   "tipo": "solo_en_referencia",
+   "fuente": "mielectrico",
+   "nombre": "mielectrico.uy",
+   "url": "https://mielectrico.uy/autos-electricos/smart-5-pro-plus",
+   "titulo": "Smart #5 Pro+",
+   "precio": 54990
   },
   {
    "tipo": "solo_en_referencia",
@@ -668,6 +984,30 @@
    "url": "https://mielectrico.uy/autos-electricos/suzuki-e-vitara-glx",
    "titulo": "Suzuki e Vitara GLX",
    "precio": 37990
+  },
+  {
+   "tipo": "solo_en_referencia",
+   "fuente": "mielectrico",
+   "nombre": "mielectrico.uy",
+   "url": "https://mielectrico.uy/autos-electricos/volvo-ex90-plus-twin-motor-awd",
+   "titulo": "Volvo EX90 Plus Twin Motor AWD",
+   "precio": 144900
+  },
+  {
+   "tipo": "solo_en_referencia",
+   "fuente": "mielectrico",
+   "nombre": "mielectrico.uy",
+   "url": "https://mielectrico.uy/autos-electricos/wuling-bingo-s",
+   "titulo": "Wuling Bingo S",
+   "precio": 21990
+  },
+  {
+   "tipo": "solo_en_referencia",
+   "fuente": "mielectrico",
+   "nombre": "mielectrico.uy",
+   "url": "https://mielectrico.uy/autos-electricos/wuling-binguo-ev",
+   "titulo": "Wuling Binguo EV",
+   "precio": 18990
   },
   {
    "tipo": "solo_en_referencia",

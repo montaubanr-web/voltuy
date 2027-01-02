@@ -1,5 +1,5 @@
 {
- "fecha": "2027-01-01",
+ "fecha": "2027-01-02",
  "estado_fuentes": {
   "UTE": "ok",
   "Mapa interoperable de operadores": "falló: HTTP Error 404: Not Found",
@@ -275,6 +275,11 @@
   },
   {
    "fecha": "2027-01-01",
+   "total": 368,
+   "puntos": 1043
+  },
+  {
+   "fecha": "2027-01-02",
    "total": 368,
    "puntos": 1043
   }
